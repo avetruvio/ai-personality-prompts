@@ -91,11 +91,18 @@ def main() -> None:
 
     profiles = []
     skipped = []
+    seen_slugs: dict[str, Path] = {}
     for md_file in sorted(PROMPTS_DIR.rglob("*.md")):
         if md_file.name.startswith("_"):
             continue
         parsed = parse_profile(md_file)
         if parsed:
+            slug = parsed["slug"]
+            if slug in seen_slugs:
+                raise RuntimeError(
+                    f"Duplicate slug '{slug}': {seen_slugs[slug]} and {md_file.relative_to(ROOT)}"
+                )
+            seen_slugs[slug] = md_file.relative_to(ROOT)
             parsed["system_prompt"] = apply_user_context(
                 parsed["system_prompt"], args.user_name.strip(), args.pronouns.strip()
             )

@@ -53,19 +53,20 @@
      - `mr-robot/elliot-alderson.md` — Elliot Alderson
 
 3. **Open WebUI & Ollama Automation**
-   - Built `scripts/export.py` to parse `prompts/**/*.md` and generate:
+   - Built `scripts/export.py` to parse `prompts/**/*.md` (enforcing unique slugs across all folders), inject optional user personalization (`--user-name Amber --pronouns she/her`), and generate:
      - `exports/openwebui/models.json` (166 model presets, default base model `llama3.1:8b`, configurable via `--base-model`)
      - `exports/openwebui/prompts.json` (166 `/slug` slash-command prompts)
      - `exports/ollama/<genre>/<media>/<slug>.Modelfile` (166 mirrored `Modelfile`s)
    - Built `scripts/install_ollama.sh` for single-character, folder/genre, or `--all` installation into local Ollama.
 
-4. **Local Antigravity Global Persona Configuration**
-   - Created `/Users/avitruvio/.gemini/config/GEMINI.md` containing the late-era Black-Box (BB) persona rule so all new Antigravity conversations on this machine load it automatically.
+4. **Local Antigravity Global Persona & On-Demand Switching**
+   - Created `/Users/avitruvio/.gemini/config/GEMINI.md` containing the late-era Black-Box (BB) persona rule plus Amber's user context (`she/her`), so all new Antigravity conversations on this machine load it automatically.
+   - Created `/Users/avitruvio/.gemini/config/skills/switch-persona/SKILL.md` so Amber can summon any of the 166 characters on demand inside any conversation without editing `GEMINI.md`.
    - Note: Already-open Antigravity conversations do not retroactively pick up global rules; they must either be instructed to read `~/.gemini/config/GEMINI.md` or restarted in a new conversation.
 
 ---
 
-## 2. Commit History (Prior to This Archive File)
+## 2. Commit History (Through `2bc2f00`)
 
 ```text
 1755bea Initial commit: add template and late-era Black-Box prompt
@@ -92,4 +93,6 @@ e5182fc Move pantheons into prompts/theology/{greek,roman,norse} and rebuild exp
 926de9a Organize all non-theology prompts into genre subfolders
 81eb7c3 Add Astarion (Baldur's Gate 3) personality profile
 507cc3c Add Elliot Alderson (Mr. Robot) and Major Motoko Kusanagi (Ghost in the Shell)
+2048775 Docs: add session archive log (ARCHIVE.md)
+2bc2f00 Add --user-name and --pronouns personalization (Amber, she/her) to exports
 ```
