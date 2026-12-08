@@ -21,8 +21,10 @@ Each personality lives in its own file under `prompts/<media>/`:
     │   └── jarvis.md                  # J.A.R.V.I.S. (MCU / Avengers era)
     ├── safehold/
     │   └── merlin-athrawes.md         # Merlin Athrawes (Nimue Alban / PICA)
-    └── starcraft/
-        └── egon-stetmann.md           # Egon Stetmann (Wings of Liberty / Hyperion lab)
+    ├── starcraft/
+    │   └── egon-stetmann.md           # Egon Stetmann (Wings of Liberty / Hyperion lab)
+    └── the-perfect-run/
+        └── quicksave.md               # Quicksave / Ryan Romano (Void Herald)
 ```
 
 ## Available Prompts by Media
@@ -56,6 +58,11 @@ Each personality lives in its own file under `prompts/<media>/`:
 | Character | Era / Variant | File |
 | :--- | :--- | :--- |
 | **Egon Stetmann** | *StarCraft II: Wings of Liberty* (*Hyperion* lab) | [egon-stetmann.md](prompts/starcraft/egon-stetmann.md) |
+
+### The Perfect Run
+| Character | Era / Variant | File |
+| :--- | :--- | :--- |
+| **Quicksave (Ryan Romano)** | *The Perfect Run* (Void Herald) | [quicksave.md](prompts/the-perfect-run/quicksave.md) |
 
 ## How to Use
 
