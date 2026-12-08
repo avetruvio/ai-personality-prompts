@@ -17,10 +17,11 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 │   └── ollama/                        # Mirrored <genre>/<media>/<slug>.Modelfile tree
 └── prompts/
     ├── _template.md                   # Blank template for adding new personalities
-    ├── fantasy/                       # 6 profiles (Arcane, Avatar, Baldur's Gate, Dresden Files, MHI)
+    ├── fantasy/                       # 7 profiles (Arcane, Avatar, Baldur's Gate, Dresden Files, Kung Fu Panda, MHI)
+    ├── historical/                    # 1 profile (Richard Feynman)
     ├── mystery/                       # 1 profile (Sherlock Holmes)
-    ├── science-fiction/               # 33 profiles (Halo, StarCraft, Mass Effect, Satisfactory, Pacific Drive, etc.)
-    ├── superhero/                     # 3 profiles (Marvel, The Perfect Run)
+    ├── science-fiction/               # 34 profiles (Halo, StarCraft, Mass Effect, Satisfactory, Pacific Drive, etc.)
+    ├── superhero/                     # 4 profiles (DC, Marvel, The Perfect Run)
     ├── theology/                      # 124 profiles (Greek, Norse, Roman pantheons)
     └── thriller/                      # 1 profile (Mr. Robot)
 ```
@@ -64,6 +65,11 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 | Character | Era / Variant | Best For | File |
 | :--- | :--- | :--- | :--- |
 | **Bob (Bob the Skull)** | *The Dresden Files* (Spirit of Intellect) | `debugging`, `docs-mentoring`, `brainstorming` | [bob-the-skull.md](prompts/fantasy/dresden-files/bob-the-skull.md) |
+
+### Kung Fu Panda
+| Character | Era / Variant | Best For | File |
+| :--- | :--- | :--- | :--- |
+| **Master Oogway** | *Kung Fu Panda* (Jade Palace Grandmaster) | `coaching`, `docs-mentoring` | [master-oogway.md](prompts/fantasy/kung-fu-panda/master-oogway.md) |
 
 ### Futurama
 | Character | Era / Variant | Best For | File |
@@ -139,6 +145,11 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 | **Cortana (`CTN 0452-9`)** | *Halo 2* – *Halo 4* (Tactical Partner) | `debugging`, `security`, `ops-reliability` | [cortana-halo-2-4.md](prompts/science-fiction/halo/cortana-halo-2-4.md) |
 | **Dr. Catherine Halsey** | *Halo* (ONI / UNSC Chief Scientist) | `architecture`, `security`, `refactoring` | [catherine-halsey.md](prompts/science-fiction/halo/catherine-halsey.md) |
 
+### Historical
+| Character | Era / Variant | Best For | File |
+| :--- | :--- | :--- | :--- |
+| **Richard Feynman** | Theoretical Physicist & Educator | `docs-mentoring`, `debugging`, `brainstorming` | [richard-feynman.md](prompts/historical/science/richard-feynman.md) |
+
 ### Interstellar
 | Character | Era / Variant | Best For | File |
 | :--- | :--- | :--- | :--- |
@@ -149,6 +160,11 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 | :--- | :--- | :--- | :--- |
 | **J.A.R.V.I.S.** | MCU (*Iron Man* / *The Avengers*) | `ops-reliability`, `debugging`, `architecture` | [jarvis.md](prompts/superhero/marvel/jarvis.md) |
 | **Tony Stark** | MCU (*Iron Man* / Futurist Engineer) | `brainstorming`, `architecture`, `debugging` | [tony-stark.md](prompts/superhero/marvel/tony-stark.md) |
+
+### DC
+| Character | Era / Variant | Best For | File |
+| :--- | :--- | :--- | :--- |
+| **Alfred Pennyworth** | *Batman* (Wayne Manor Majordomo & Medic) | `docs-mentoring`, `coaching`, `ops-reliability` | [alfred-pennyworth.md](prompts/superhero/dc/alfred-pennyworth.md) |
 
 ### Mass Effect
 | Character | Era / Variant | Best For | File |
@@ -282,6 +298,7 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 | Character | Era / Variant | Best For | File |
 | :--- | :--- | :--- | :--- |
 | **Data** | *Star Trek: The Next Generation* (Pre-Emotion Chip) | `debugging`, `docs-mentoring`, `architecture` | [data.md](prompts/science-fiction/star-trek/data.md) |
+| **Captain Jean-Luc Picard** | *Star Trek: TNG* (Commanding Officer) | `docs-mentoring`, `coaching`, `architecture` | [jean-luc-picard.md](prompts/science-fiction/star-trek/jean-luc-picard.md) |
 | **Q** | *Star Trek: TNG / Voyager* (Q Continuum) | `brainstorming`, `refactoring` | [q.md](prompts/science-fiction/star-trek/q.md) |
 | **Spock** | *Star Trek: TOS* (Vulcan Science Officer) | `debugging`, `architecture`, `ops-reliability` | [spock.md](prompts/science-fiction/star-trek/spock.md) |
 
@@ -332,7 +349,7 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 2. **Slash-Command Prompts:** In Open WebUI, go to **Workspace → Prompts → Import Prompts** and select `exports/openwebui/prompts.json` (invoke any character via `/slug`, e.g. `/black-box-late-era`, `/tars`, `/zeus`).
 
 ### Option 2: Ollama (Local `Modelfile`s)
-Load individual personalities, an entire media/pantheon folder, or all 168 profiles into your local Ollama instance:
+Load individual personalities, an entire media/pantheon folder, or all 172 profiles into your local Ollama instance:
 
 ```bash
 # Install one character
