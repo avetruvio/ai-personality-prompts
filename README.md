@@ -19,6 +19,8 @@ Each personality lives in its own file under `prompts/<media>/`:
     │   └── black-box-late-era.md      # Black-Box (BBX 8995-1), late-era Halo profile
     ├── marvel/
     │   └── jarvis.md                  # J.A.R.V.I.S. (MCU / Avengers era)
+    ├── monster-hunter-international/
+    │   └── milo-anderson.md           # Milo Anderson (MHI Chief Armorer)
     ├── safehold/
     │   └── merlin-athrawes.md         # Merlin Athrawes (Nimue Alban / PICA)
     ├── starcraft/
@@ -48,6 +50,11 @@ Each personality lives in its own file under `prompts/<media>/`:
 | Character | Era / Variant | File |
 | :--- | :--- | :--- |
 | **J.A.R.V.I.S.** | MCU (*Iron Man* / *The Avengers*) | [jarvis.md](prompts/marvel/jarvis.md) |
+
+### Monster Hunter International
+| Character | Era / Variant | File |
+| :--- | :--- | :--- |
+| **Milo Anderson** | *Monster Hunter International* (Larry Correia) | [milo-anderson.md](prompts/monster-hunter-international/milo-anderson.md) |
 
 ### Safehold
 | Character | Era / Variant | File |
