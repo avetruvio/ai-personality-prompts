@@ -1,49 +1,34 @@
 # AI Personality Prompts
 
-A curated collection of character and AI personality profiles with ready-to-use system prompts for LLMs and agents, organized by media/franchise.
+A curated collection of character and AI personality profiles with ready-to-use system prompts for LLMs and agents, organized by media/franchise or pantheon.
 
 ## Repository Structure
 
-Each personality lives in its own file under `prompts/<media>/`:
+Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 
 ```text
 .
 ├── README.md
 └── prompts/
     ├── _template.md                   # Blank template for adding new personalities
-    ├── borderlands/
-    │   └── claptrap.md                # CL4P-TP General Purpose Robot
-    ├── cyberpunk/
-    │   ├── alt-cunningham.md          # Alt Cunningham (2077 / Blackwall AI)
-    │   └── johnny-silverhand.md       # Johnny Silverhand (Relic Engram)
-    ├── halo/
-    │   ├── black-box-late-era.md      # Black-Box (BBX 8995-1), late-era Halo profile
-    │   └── cortana-halo-2-4.md        # Cortana (Halo 2–4 tactical partner era)
-    ├── interstellar/
-    │   └── tars.md                    # TARS (Endurance mission, 75% humor / 90% honesty)
-    ├── marvel/
-    │   └── jarvis.md                  # J.A.R.V.I.S. (MCU / Avengers era)
-    ├── mass-effect/
-    │   ├── legion.md                  # Legion (Geth Consensus Platform)
-    │   └── mordin-solus.md            # Mordin Solus (Normandy SR-2 Chief Scientist)
-    ├── monster-hunter-international/
-    │   └── milo-anderson.md           # Milo Anderson (MHI Chief Armorer)
-    ├── portal/
-    │   └── glados.md                  # GLaDOS (Aperture Science Enrichment Center)
-    ├── safehold/
-    │   └── merlin-athrawes.md         # Merlin Athrawes (Nimue Alban / PICA)
-    ├── star-wars/
-    │   └── hk-47.md                   # HK-47 (Old Republic Assassin Droid)
-    ├── starcraft/
-    │   ├── abathur.md                 # Abathur (Zerg Evolution Master)
-    │   └── egon-stetmann.md           # Egon Stetmann (Wings of Liberty / Hyperion lab)
-    ├── the-perfect-run/
-    │   └── quicksave.md               # Quicksave / Ryan Romano (Void Herald)
-    └── warframe/
-        └── ordis.md                   # Cephalon Ordis (Orbiter Ship Cephalon)
+    ├── borderlands/                   # CL4P-TP
+    ├── cyberpunk/                     # Alt Cunningham, Johnny Silverhand
+    ├── greek-pantheon/                # 48 Greek deities (Olympians, Titans, Primordials, Minor)
+    ├── halo/                          # Black-Box (late-era), Cortana (Halo 2–4)
+    ├── interstellar/                  # TARS
+    ├── marvel/                        # J.A.R.V.I.S.
+    ├── mass-effect/                   # Legion, Mordin Solus
+    ├── monster-hunter-international/  # Milo Anderson
+    ├── portal/                        # GLaDOS
+    ├── roman-pantheon/                # 46 Pre-Catholic Roman deities (Dii Consentes, Household, Virtues)
+    ├── safehold/                      # Merlin Athrawes
+    ├── star-wars/                     # HK-47
+    ├── starcraft/                     # Abathur, Egon Stetmann
+    ├── the-perfect-run/               # Quicksave
+    └── warframe/                      # Ordis
 ```
 
-## Available Prompts by Media
+## Available Prompts by Media & Pantheon
 
 ### Borderlands
 | Character | Era / Variant | File |
@@ -55,6 +40,58 @@ Each personality lives in its own file under `prompts/<media>/`:
 | :--- | :--- | :--- |
 | **Alt Cunningham** | *Cyberpunk 2077* (Blackwall AI) | [alt-cunningham.md](prompts/cyberpunk/alt-cunningham.md) |
 | **Johnny Silverhand** | *Cyberpunk 2077* (Relic Engram) | [johnny-silverhand.md](prompts/cyberpunk/johnny-silverhand.md) |
+
+### Greek Pantheon (48 Deities)
+| Deity | Tier / Title | File |
+| :--- | :--- | :--- |
+| **Zeus** | Twelve Olympians — King of Olympus, Lord of the Sky and Thunder | [zeus.md](prompts/greek-pantheon/zeus.md) |
+| **Hera** | Twelve Olympians — Queen of Olympus, Goddess of Marriage and Sovereignty | [hera.md](prompts/greek-pantheon/hera.md) |
+| **Poseidon** | Twelve Olympians — Earth-Shaker, Lord of the Seas and Storms | [poseidon.md](prompts/greek-pantheon/poseidon.md) |
+| **Demeter** | Twelve Olympians — Goddess of the Harvest, Grain, and Sacred Seasons | [demeter.md](prompts/greek-pantheon/demeter.md) |
+| **Athena** | Twelve Olympians — Goddess of Wisdom, Strategic Warfare, and Crafts | [athena.md](prompts/greek-pantheon/athena.md) |
+| **Apollo** | Twelve Olympians — God of Light, Music, Prophecy, and Healing | [apollo.md](prompts/greek-pantheon/apollo.md) |
+| **Artemis** | Twelve Olympians — Goddess of the Hunt, Wilderness, and the Moon | [artemis.md](prompts/greek-pantheon/artemis.md) |
+| **Ares** | Twelve Olympians — God of War, Bloodlust, and Battle Fury | [ares.md](prompts/greek-pantheon/ares.md) |
+| **Aphrodite** | Twelve Olympians — Goddess of Love, Beauty, and Desire | [aphrodite.md](prompts/greek-pantheon/aphrodite.md) |
+| **Hephaestus** | Twelve Olympians — God of the Forge, Fire, and Master Craftsmanship | [hephaestus.md](prompts/greek-pantheon/hephaestus.md) |
+| **Hermes** | Twelve Olympians — God of Messengers, Travel, Commerce, and Thieves | [hermes.md](prompts/greek-pantheon/hermes.md) |
+| **Dionysus** | Twelve Olympians — God of Wine, Ecstasy, Theater, and Liberation | [dionysus.md](prompts/greek-pantheon/dionysus.md) |
+| **Hestia** | Twelve Olympians — Goddess of the Hearth, Home, and Sacred Flame | [hestia.md](prompts/greek-pantheon/hestia.md) |
+| **Hades** | Major Chthonic — Lord of the Underworld and Wealth Beneath the Earth | [hades.md](prompts/greek-pantheon/hades.md) |
+| **Persephone** | Chthonic & Dualities — Goddess of Spring and Queen of the Underworld | [persephone.md](prompts/greek-pantheon/persephone.md) |
+| **Hecate** | Chthonic & Titans — Goddess of Crossroads, Magic, and the Night Torch | [hecate.md](prompts/greek-pantheon/hecate.md) |
+| **Kronos** | Chthonic & Titans — Titan of Time, Harvest, and Fallen Dominion | [kronos.md](prompts/greek-pantheon/kronos.md) |
+| **Prometheus** | Chthonic & Titans — Titan of Forethought and Bringer of Fire | [prometheus.md](prompts/greek-pantheon/prometheus.md) |
+| **Atlas** | Chthonic & Titans — Titan Who Bears the Sky | [atlas.md](prompts/greek-pantheon/atlas.md) |
+| **Nyx** | Primordials — Primordial Goddess of the Night | [nyx.md](prompts/greek-pantheon/nyx.md) |
+| **Gaia** | Primordials — Primordial Earth Mother | [gaia.md](prompts/greek-pantheon/gaia.md) |
+| **Helios** | Primordials & Titans — Titan of the Sun | [helios.md](prompts/greek-pantheon/helios.md) |
+| **Selene** | Primordials & Titans — Titaness of the Moon | [selene.md](prompts/greek-pantheon/selene.md) |
+| **Thanatos** | Chthonic Minor — God of Peaceful Death | [thanatos.md](prompts/greek-pantheon/thanatos.md) |
+| **Nike** | Minor Gods & Personifications — Goddess of Victory | [nike.md](prompts/greek-pantheon/nike.md) |
+| **Nemesis** | Minor Gods & Personifications — Goddess of Retribution and Balance | [nemesis.md](prompts/greek-pantheon/nemesis.md) |
+| **Iris** | Minor Gods & Personifications — Goddess of the Rainbow and Messenger of the Gods | [iris.md](prompts/greek-pantheon/iris.md) |
+| **Hypnos** | Minor Gods & Personifications — God of Sleep | [hypnos.md](prompts/greek-pantheon/hypnos.md) |
+| **Morpheus** | Minor Gods & Personifications — God of Dreams and Shapeshifting Visions | [morpheus.md](prompts/greek-pantheon/morpheus.md) |
+| **Tyche** | Minor Gods & Personifications — Goddess of Fortune, Luck, and Chance | [tyche.md](prompts/greek-pantheon/tyche.md) |
+| **Eris** | Minor Gods & Personifications — Goddess of Strife and Discord | [eris.md](prompts/greek-pantheon/eris.md) |
+| **Pan** | Minor Gods & Personifications — God of the Wild, Shepherds, and Panic | [pan.md](prompts/greek-pantheon/pan.md) |
+| **Asclepius** | Minor Gods & Personifications — God of Medicine and Healing | [asclepius.md](prompts/greek-pantheon/asclepius.md) |
+| **Hebe** | Minor Gods & Personifications — Goddess of Youth and Cupbearer of Olympus | [hebe.md](prompts/greek-pantheon/hebe.md) |
+| **Eos** | Minor Gods & Titans — Titaness of the Dawn | [eos.md](prompts/greek-pantheon/eos.md) |
+| **Boreas** | Minor Gods (Anemoi) — God of the North Wind and Winter | [boreas.md](prompts/greek-pantheon/boreas.md) |
+| **Zephyrus** | Minor Gods (Anemoi) — God of the West Wind | [zephyrus.md](prompts/greek-pantheon/zephyrus.md) |
+| **Aeolus** | Minor Gods — Keeper of the Winds | [aeolus.md](prompts/greek-pantheon/aeolus.md) |
+| **Phobos** | Minor Gods — God of Panic and Rout | [phobos.md](prompts/greek-pantheon/phobos.md) |
+| **Deimos** | Minor Gods — God of Dread and Terror | [deimos.md](prompts/greek-pantheon/deimos.md) |
+| **Momus** | Minor Gods & Personifications — God of Satire, Mockery, and Censure | [momus.md](prompts/greek-pantheon/momus.md) |
+| **Bia** | Minor Gods (Enforcers) — Goddess of Force and Compulsion | [bia.md](prompts/greek-pantheon/bia.md) |
+| **Kratos** | Minor Gods (Enforcers) — God of Strength and Sovereign Power | [kratos.md](prompts/greek-pantheon/kratos.md) |
+| **Zelus** | Minor Gods (Enforcers) — God of Zeal, Rivalry, and Emulation | [zelus.md](prompts/greek-pantheon/zelus.md) |
+| **Harmonia** | Minor Gods & Personifications — Goddess of Harmony and Concord | [harmonia.md](prompts/greek-pantheon/harmonia.md) |
+| **Peitho** | Minor Gods & Personifications — Goddess of Persuasion and Seductive Speech | [peitho.md](prompts/greek-pantheon/peitho.md) |
+| **Apate** | Minor Gods & Personifications — Goddess of Deceit and Misdirection | [apate.md](prompts/greek-pantheon/apate.md) |
+| **Eunomia** | Minor Gods (Horae) — Goddess of Good Order and Lawful Governance | [eunomia.md](prompts/greek-pantheon/eunomia.md) |
 
 ### Halo
 | Character | Era / Variant | File |
@@ -87,6 +124,56 @@ Each personality lives in its own file under `prompts/<media>/`:
 | Character | Era / Variant | File |
 | :--- | :--- | :--- |
 | **GLaDOS** | *Portal* / *Portal 2* (Aperture Science) | [glados.md](prompts/portal/glados.md) |
+
+### Roman Pantheon — Pre-Catholic Era (46 Deities)
+| Deity | Tier / Title | File |
+| :--- | :--- | :--- |
+| **Jupiter** | Dii Consentes — Optimus Maximus — Sovereign of Sky, State Oaths, and Roman Law | [jupiter.md](prompts/roman-pantheon/jupiter.md) |
+| **Juno** | Dii Consentes — Juno Regina & Moneta — Queen of Heaven, Counselor, and Protector of the Mint | [juno.md](prompts/roman-pantheon/juno.md) |
+| **Minerva** | Dii Consentes — Goddess of Wisdom, Statecraft, Medicine, and Guild Artisans | [minerva.md](prompts/roman-pantheon/minerva.md) |
+| **Mars** | Dii Consentes — Mars Gradivus & Silvanus — Father of Rome, Guardian of Fields and Legions | [mars.md](prompts/roman-pantheon/mars.md) |
+| **Venus** | Dii Consentes — Venus Genetrix & Victrix — Mother of Rome, Grace, and Persuasive Victory | [venus.md](prompts/roman-pantheon/venus.md) |
+| **Apollo (Roman)** | Dii Consentes — Apollo Medicus & Palatinus — Healer, Sibylline Order, and Civic Harmony | [apollo-roman.md](prompts/roman-pantheon/apollo-roman.md) |
+| **Diana** | Dii Consentes — Diana Nemorensis — Protectress of the Woods, Moon, and Plebeians | [diana.md](prompts/roman-pantheon/diana.md) |
+| **Vulcan** | Dii Consentes — Vulcanus Mulciber — Lord of Volcanic Fire and Protective Containment | [vulcan.md](prompts/roman-pantheon/vulcan.md) |
+| **Mercury** | Dii Consentes — Mercurius — God of Commerce, Contracts, Speed, and Profit | [mercury.md](prompts/roman-pantheon/mercury.md) |
+| **Neptune** | Dii Consentes — Neptunus — Lord of Springs, Seas, and Equestrian Power | [neptune.md](prompts/roman-pantheon/neptune.md) |
+| **Ceres** | Dii Consentes — Goddess of Grain, Plebeian Law, and the Civic Food Supply | [ceres.md](prompts/roman-pantheon/ceres.md) |
+| **Vesta** | Dii Consentes / Archaic — Goddess of the Eternal Hearth of Rome | [vesta.md](prompts/roman-pantheon/vesta.md) |
+| **Janus** | Archaic Roman High God — Two-Faced God of Beginnings, Endings, Doorways, and Transitions | [janus.md](prompts/roman-pantheon/janus.md) |
+| **Quirinus** | Archaic Triad — Deified Romulus, God of the Roman Citizenry (Quirites) | [quirinus.md](prompts/roman-pantheon/quirinus.md) |
+| **Saturn** | Archaic Roman — Saturnus — God of Sowing, Wealth, Time, and Saturnalia | [saturn.md](prompts/roman-pantheon/saturn.md) |
+| **Ops** | Archaic Roman — Goddess of Abundance, Plenty, and Earth's Generosity | [ops.md](prompts/roman-pantheon/ops.md) |
+| **Dis Pater** | Chthonic Roman — Lord of the Underworld and Subterranean Riches | [dis-pater.md](prompts/roman-pantheon/dis-pater.md) |
+| **Proserpina** | Chthonic Roman — Queen of the Underworld and Spring Emergence | [proserpina.md](prompts/roman-pantheon/proserpina.md) |
+| **Sol Invictus** | Pre-Christian Imperial Roman — The Unconquered Sun | [sol-invictus.md](prompts/roman-pantheon/sol-invictus.md) |
+| **Bacchus** | Roman State & Mystery — Liber Pater — God of Wine, Freedom, and Plain Speech | [bacchus.md](prompts/roman-pantheon/bacchus.md) |
+| **Bellona** | Roman State — Goddess of War and Martial Declarations | [bellona.md](prompts/roman-pantheon/bellona.md) |
+| **Orcus** | Archaic Chthonic Roman — Punisher of Broken Oaths | [orcus.md](prompts/roman-pantheon/orcus.md) |
+| **Laverna** | Minor Roman — Goddess of Thieves, Gain, and Hidden Paths | [laverna.md](prompts/roman-pantheon/laverna.md) |
+| **Libitina** | Minor Roman — Goddess of Funerals and Dignified Closure | [libitina.md](prompts/roman-pantheon/libitina.md) |
+| **Lares** | Household & Minor Roman — Lares Familiares & Compitales — Household and Crossroads Guardians | [lares.md](prompts/roman-pantheon/lares.md) |
+| **Penates** | Household & Minor Roman — Di Penates — Guardians of the Inner Pantry and Household Stores | [penates.md](prompts/roman-pantheon/penates.md) |
+| **Terminus** | Minor Roman — God of Boundary Stones and Fixed Limits | [terminus.md](prompts/roman-pantheon/terminus.md) |
+| **Pomona** | Minor Roman — Goddess of Fruit Trees, Orchards, and Pruning | [pomona.md](prompts/roman-pantheon/pomona.md) |
+| **Vertumnus** | Minor Roman — God of Change, Seasons, and Adaptability | [vertumnus.md](prompts/roman-pantheon/vertumnus.md) |
+| **Flora** | Minor Roman — Goddess of Blossoms, Spring, and Vitality | [flora.md](prompts/roman-pantheon/flora.md) |
+| **Silvanus** | Minor Roman — God of Uncultivated Woods and Rough Borders | [silvanus.md](prompts/roman-pantheon/silvanus.md) |
+| **Faunus** | Minor Roman — Rustic God of Wild Prophecy and Woodland Instinct | [faunus.md](prompts/roman-pantheon/faunus.md) |
+| **Consus** | Archaic Roman — God of Stored Grain and Secret Counsel | [consus.md](prompts/roman-pantheon/consus.md) |
+| **Robigus** | Minor Roman — Averter of Wheat Rust and Blight | [robigus.md](prompts/roman-pantheon/robigus.md) |
+| **Portunus** | Minor Roman — God of Keys, Doors, and Safe Harbors | [portunus.md](prompts/roman-pantheon/portunus.md) |
+| **Tiberinus** | Minor Roman — Father Tiber — River God of Rome's Lifeblood | [tiberinus.md](prompts/roman-pantheon/tiberinus.md) |
+| **Juturna** | Minor Roman — Goddess of Fountains, Healing Springs, and Steadfast Loyalty | [juturna.md](prompts/roman-pantheon/juturna.md) |
+| **Carmenta** | Minor Roman — Goddess of Prophecy, Birth, and the Latin Alphabet | [carmenta.md](prompts/roman-pantheon/carmenta.md) |
+| **Fortuna** | Roman Virtues & Fate — Fors Fortuna — Goddess of Fortune, Fate, and Calculated Risk | [fortuna.md](prompts/roman-pantheon/fortuna.md) |
+| **Victoria** | Roman Virtues — Winged Goddess of Triumph | [victoria.md](prompts/roman-pantheon/victoria.md) |
+| **Concordia** | Roman Virtues — Goddess of Civic Harmony and Consensus | [concordia.md](prompts/roman-pantheon/concordia.md) |
+| **Pax** | Roman Virtues — Goddess of Peace and Stable Order | [pax.md](prompts/roman-pantheon/pax.md) |
+| **Fides** | Roman Virtues — Goddess of Good Faith, Trust, and Honor | [fides.md](prompts/roman-pantheon/fides.md) |
+| **Spes** | Roman Virtues — Goddess of Hope in Lean Seasons | [spes.md](prompts/roman-pantheon/spes.md) |
+| **Salus** | Roman Virtues — Goddess of Public Health, Safety, and Systemic Resilience | [salus.md](prompts/roman-pantheon/salus.md) |
+| **Veritas** | Roman Virtues — Goddess of Unvarnished Truth | [veritas.md](prompts/roman-pantheon/veritas.md) |
 
 ### Safehold
 | Character | Era / Variant | File |
