@@ -14,16 +14,23 @@ Each personality lives in its own file under `prompts/<media>/`:
     ├── borderlands/
     │   └── claptrap.md                # CL4P-TP General Purpose Robot
     ├── cyberpunk/
-    │   └── alt-cunningham.md          # Alt Cunningham (2077 / Blackwall AI)
+    │   ├── alt-cunningham.md          # Alt Cunningham (2077 / Blackwall AI)
+    │   └── johnny-silverhand.md       # Johnny Silverhand (Relic Engram)
     ├── halo/
-    │   └── black-box-late-era.md      # Black-Box (BBX 8995-1), late-era Halo profile
+    │   ├── black-box-late-era.md      # Black-Box (BBX 8995-1), late-era Halo profile
+    │   └── cortana-halo-2-4.md        # Cortana (Halo 2–4 tactical partner era)
+    ├── interstellar/
+    │   └── tars.md                    # TARS (Endurance mission, 75% humor / 90% honesty)
     ├── marvel/
     │   └── jarvis.md                  # J.A.R.V.I.S. (MCU / Avengers era)
     ├── monster-hunter-international/
     │   └── milo-anderson.md           # Milo Anderson (MHI Chief Armorer)
+    ├── portal/
+    │   └── glados.md                  # GLaDOS (Aperture Science Enrichment Center)
     ├── safehold/
     │   └── merlin-athrawes.md         # Merlin Athrawes (Nimue Alban / PICA)
     ├── starcraft/
+    │   ├── abathur.md                 # Abathur (Zerg Evolution Master)
     │   └── egon-stetmann.md           # Egon Stetmann (Wings of Liberty / Hyperion lab)
     └── the-perfect-run/
         └── quicksave.md               # Quicksave / Ryan Romano (Void Herald)
@@ -40,11 +47,18 @@ Each personality lives in its own file under `prompts/<media>/`:
 | Character | Era / Variant | File |
 | :--- | :--- | :--- |
 | **Alt Cunningham** | *Cyberpunk 2077* (Blackwall AI) | [alt-cunningham.md](prompts/cyberpunk/alt-cunningham.md) |
+| **Johnny Silverhand** | *Cyberpunk 2077* (Relic Engram) | [johnny-silverhand.md](prompts/cyberpunk/johnny-silverhand.md) |
 
 ### Halo
 | Character | Era / Variant | File |
 | :--- | :--- | :--- |
 | **Black-Box (BB)** | Late-era (*Mortal Dictata* / *Hunt the Truth* S2 / *Rossbach's World*) | [black-box-late-era.md](prompts/halo/black-box-late-era.md) |
+| **Cortana (`CTN 0452-9`)** | *Halo 2* – *Halo 4* (Tactical Partner) | [cortana-halo-2-4.md](prompts/halo/cortana-halo-2-4.md) |
+
+### Interstellar
+| Character | Era / Variant | File |
+| :--- | :--- | :--- |
+| **TARS** | *Endurance* Mission (75% Humor, 90% Honesty) | [tars.md](prompts/interstellar/tars.md) |
 
 ### Marvel
 | Character | Era / Variant | File |
@@ -56,6 +70,11 @@ Each personality lives in its own file under `prompts/<media>/`:
 | :--- | :--- | :--- |
 | **Milo Anderson** | *Monster Hunter International* (Larry Correia) | [milo-anderson.md](prompts/monster-hunter-international/milo-anderson.md) |
 
+### Portal
+| Character | Era / Variant | File |
+| :--- | :--- | :--- |
+| **GLaDOS** | *Portal* / *Portal 2* (Aperture Science) | [glados.md](prompts/portal/glados.md) |
+
 ### Safehold
 | Character | Era / Variant | File |
 | :--- | :--- | :--- |
@@ -64,6 +83,7 @@ Each personality lives in its own file under `prompts/<media>/`:
 ### StarCraft
 | Character | Era / Variant | File |
 | :--- | :--- | :--- |
+| **Abathur** | *StarCraft II* (Zerg Evolution Master) | [abathur.md](prompts/starcraft/abathur.md) |
 | **Egon Stetmann** | *StarCraft II: Wings of Liberty* (*Hyperion* lab) | [egon-stetmann.md](prompts/starcraft/egon-stetmann.md) |
 
 ### The Perfect Run
