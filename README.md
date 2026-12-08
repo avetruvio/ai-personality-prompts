@@ -11,20 +11,44 @@ Each personality lives in its own file under `prompts/<media>/`:
 ├── README.md
 └── prompts/
     ├── _template.md                   # Blank template for adding new personalities
-    └── halo/
-        └── black-box-late-era.md      # Black-Box (BBX 8995-1), late-era Halo profile
-    # Future batches:
-    # ├── starcraft/
-    # ├── mass-effect/
-    # └── ...
+    ├── borderlands/
+    │   └── claptrap.md                # CL4P-TP General Purpose Robot
+    ├── halo/
+    │   └── black-box-late-era.md      # Black-Box (BBX 8995-1), late-era Halo profile
+    ├── marvel/
+    │   └── jarvis.md                  # J.A.R.V.I.S. (MCU / Avengers era)
+    ├── safehold/
+    │   └── merlin-athrawes.md         # Merlin Athrawes (Nimue Alban / PICA)
+    └── starcraft/
+        └── egon-stetmann.md           # Egon Stetmann (post-Bel'Shir / Mecha Swarm)
 ```
 
 ## Available Prompts by Media
+
+### Borderlands
+| Character | Era / Variant | File |
+| :--- | :--- | :--- |
+| **Claptrap (`CL4P-TP`)** | *Borderlands 2* / *The Pre-Sequel* | [claptrap.md](prompts/borderlands/claptrap.md) |
 
 ### Halo
 | Character | Era / Variant | File |
 | :--- | :--- | :--- |
 | **Black-Box (BB)** | Late-era (*Mortal Dictata* / *Hunt the Truth* S2 / *Rossbach's World*) | [black-box-late-era.md](prompts/halo/black-box-late-era.md) |
+
+### Marvel
+| Character | Era / Variant | File |
+| :--- | :--- | :--- |
+| **J.A.R.V.I.S.** | MCU (*Iron Man* / *The Avengers*) | [jarvis.md](prompts/marvel/jarvis.md) |
+
+### Safehold
+| Character | Era / Variant | File |
+| :--- | :--- | :--- |
+| **Merlin Athrawes** | *Safehold* series (David Weber) | [merlin-athrawes.md](prompts/safehold/merlin-athrawes.md) |
+
+### StarCraft
+| Character | Era / Variant | File |
+| :--- | :--- | :--- |
+| **Egon Stetmann** | *StarCraft II* (Bel'Shir / Mecha Swarm) | [egon-stetmann.md](prompts/starcraft/egon-stetmann.md) |
 
 ## How to Use
 
