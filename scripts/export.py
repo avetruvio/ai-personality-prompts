@@ -49,12 +49,43 @@ def format_media_label(rel_dir: str) -> str:
     return " / ".join(part.replace("-", " ").title() for part in rel_dir.split("/"))
 
 
+def apply_user_context(system_prompt: str, user_name: str, pronouns: str) -> str:
+    if not user_name and not pronouns:
+        return system_prompt
+
+    lines = ["User Context:"]
+    if user_name and pronouns:
+        lines.append(
+            f"- The user's name is {user_name} (pronouns: {pronouns}). "
+            f"Address {user_name} naturally by name when appropriate, filtered through your persona's voice."
+        )
+    elif user_name:
+        lines.append(
+            f"- The user's name is {user_name}. "
+            f"Address {user_name} naturally by name when appropriate, filtered through your persona's voice."
+        )
+    else:
+        lines.append(f"- The user's pronouns are {pronouns}.")
+
+    return f"{system_prompt}\n\n" + "\n".join(lines)
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Export prompts for Open WebUI and Ollama.")
     parser.add_argument(
         "--base-model",
         default="llama3.1:8b",
         help="Base Ollama model ID for Open WebUI models.json and Modelfiles (default: llama3.1:8b)",
+    )
+    parser.add_argument(
+        "--user-name",
+        default="Amber",
+        help='User name injected into exported system prompts (pass "" to disable, default: Amber)',
+    )
+    parser.add_argument(
+        "--pronouns",
+        default="she/her",
+        help='User pronouns injected into exported system prompts (pass "" to disable, default: she/her)',
     )
     args = parser.parse_args()
 
@@ -65,6 +96,9 @@ def main() -> None:
             continue
         parsed = parse_profile(md_file)
         if parsed:
+            parsed["system_prompt"] = apply_user_context(
+                parsed["system_prompt"], args.user_name.strip(), args.pronouns.strip()
+            )
             profiles.append(parsed)
         else:
             skipped.append(md_file.relative_to(ROOT))
@@ -126,7 +160,7 @@ def main() -> None:
 
     print(
         f"Exported {len(profiles)} profiles "
-        f"(base model: {args.base_model}) to {EXPORTS_DIR.relative_to(ROOT)}/"
+        f"(base model: {args.base_model}, user: {args.user_name or 'none'}) to {EXPORTS_DIR.relative_to(ROOT)}/"
     )
 
 

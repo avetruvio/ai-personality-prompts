@@ -333,11 +333,11 @@ Load individual personalities, an entire media/pantheon folder, or all 166 profi
 ./scripts/install_ollama.sh --all
 ```
 
-### Changing the Base Model
-By default, exports target `llama3.1:8b`. To rebuild all Open WebUI JSON files and Ollama `Modelfile`s for another local model:
+### Changing the Base Model or Personalization
+By default, exports target `llama3.1:8b` and include user context for **Amber (`she/her`)**. To rebuild all Open WebUI JSON files and Ollama `Modelfile`s with different settings (or pass `""` to omit user context):
 
 ```bash
-python3 scripts/export.py --base-model qwen2.5:14b
+python3 scripts/export.py --base-model qwen2.5:14b --user-name "Amber" --pronouns "she/her"
 ```
 
 ### Option 3: Manual Copy-Paste
