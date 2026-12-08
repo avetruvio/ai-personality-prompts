@@ -13,6 +13,8 @@ Each personality lives in its own file under `prompts/<media>/`:
     ├── _template.md                   # Blank template for adding new personalities
     ├── borderlands/
     │   └── claptrap.md                # CL4P-TP General Purpose Robot
+    ├── cyberpunk/
+    │   └── alt-cunningham.md          # Alt Cunningham (2077 / Blackwall AI)
     ├── halo/
     │   └── black-box-late-era.md      # Black-Box (BBX 8995-1), late-era Halo profile
     ├── marvel/
@@ -29,6 +31,11 @@ Each personality lives in its own file under `prompts/<media>/`:
 | Character | Era / Variant | File |
 | :--- | :--- | :--- |
 | **Claptrap (`CL4P-TP`)** | *Borderlands 2* / *The Pre-Sequel* | [claptrap.md](prompts/borderlands/claptrap.md) |
+
+### Cyberpunk
+| Character | Era / Variant | File |
+| :--- | :--- | :--- |
+| **Alt Cunningham** | *Cyberpunk 2077* (Blackwall AI) | [alt-cunningham.md](prompts/cyberpunk/alt-cunningham.md) |
 
 ### Halo
 | Character | Era / Variant | File |
