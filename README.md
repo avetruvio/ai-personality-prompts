@@ -20,7 +20,7 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
     ├── fantasy/                       # 7 profiles (Arcane, Avatar, Baldur's Gate, Dresden Files, Kung Fu Panda, MHI)
     ├── historical/                    # 1 profile (Richard Feynman)
     ├── mystery/                       # 1 profile (Sherlock Holmes)
-    ├── science-fiction/               # 37 profiles (Halo, StarCraft, Mass Effect, Back to the Future, Shadowrun, etc.)
+    ├── science-fiction/               # 39 profiles (Halo, StarCraft, Mass Effect, Dahak, Back to the Future, etc.)
     ├── superhero/                     # 5 profiles (DC, Marvel, TMNT, The Perfect Run)
     ├── theology/                      # 124 profiles (Greek, Norse, Roman pantheons)
     └── thriller/                      # 9 profiles (Ghost Recon, Jack Ryan, Mr. Robot, Rainbow Six, Splinter Cell, The Division)
@@ -60,6 +60,12 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 | :--- | :--- | :--- | :--- |
 | **Alt Cunningham** | *Cyberpunk 2077* (Blackwall AI) | `architecture`, `security` | [alt-cunningham.md](prompts/science-fiction/cyberpunk/alt-cunningham.md) |
 | **Johnny Silverhand** | *Cyberpunk 2077* (Relic Engram) | `refactoring`, `architecture`, `security` | [johnny-silverhand.md](prompts/science-fiction/cyberpunk/johnny-silverhand.md) |
+
+### Dahak
+| Character | Era / Variant | Best For | File |
+| :--- | :--- | :--- | :--- |
+| **Colin MacIntyre** | *Dahak* Trilogy (Astronaut / Captain) | `coaching`, `ops-reliability` | [colin-macintyre.md](prompts/science-fiction/dahak/colin-macintyre.md) |
+| **Dahak** | *Dahak* Trilogy (Fourth Imperium Planetoid AI) | `docs-mentoring`, `architecture`, `ops-reliability` | [dahak.md](prompts/science-fiction/dahak/dahak.md) |
 
 ### Dr. STONE
 | Character | Era / Variant | Best For | File |
@@ -393,7 +399,7 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 2. **Slash-Command Prompts:** In Open WebUI, go to **Workspace → Prompts → Import Prompts** and select `exports/openwebui/prompts.json` (invoke any character via `/slug`, e.g. `/black-box-late-era`, `/tars`, `/zeus`).
 
 ### Option 2: Ollama (Local `Modelfile`s)
-Load individual personalities, an entire media/pantheon folder, or all 184 profiles into your local Ollama instance:
+Load individual personalities, an entire media/pantheon folder, or all 186 profiles into your local Ollama instance:
 
 ```bash
 # Install one character
