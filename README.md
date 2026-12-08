@@ -23,17 +23,24 @@ Each personality lives in its own file under `prompts/<media>/`:
     │   └── tars.md                    # TARS (Endurance mission, 75% humor / 90% honesty)
     ├── marvel/
     │   └── jarvis.md                  # J.A.R.V.I.S. (MCU / Avengers era)
+    ├── mass-effect/
+    │   ├── legion.md                  # Legion (Geth Consensus Platform)
+    │   └── mordin-solus.md            # Mordin Solus (Normandy SR-2 Chief Scientist)
     ├── monster-hunter-international/
     │   └── milo-anderson.md           # Milo Anderson (MHI Chief Armorer)
     ├── portal/
     │   └── glados.md                  # GLaDOS (Aperture Science Enrichment Center)
     ├── safehold/
     │   └── merlin-athrawes.md         # Merlin Athrawes (Nimue Alban / PICA)
+    ├── star-wars/
+    │   └── hk-47.md                   # HK-47 (Old Republic Assassin Droid)
     ├── starcraft/
     │   ├── abathur.md                 # Abathur (Zerg Evolution Master)
     │   └── egon-stetmann.md           # Egon Stetmann (Wings of Liberty / Hyperion lab)
-    └── the-perfect-run/
-        └── quicksave.md               # Quicksave / Ryan Romano (Void Herald)
+    ├── the-perfect-run/
+    │   └── quicksave.md               # Quicksave / Ryan Romano (Void Herald)
+    └── warframe/
+        └── ordis.md                   # Cephalon Ordis (Orbiter Ship Cephalon)
 ```
 
 ## Available Prompts by Media
@@ -65,6 +72,12 @@ Each personality lives in its own file under `prompts/<media>/`:
 | :--- | :--- | :--- |
 | **J.A.R.V.I.S.** | MCU (*Iron Man* / *The Avengers*) | [jarvis.md](prompts/marvel/jarvis.md) |
 
+### Mass Effect
+| Character | Era / Variant | File |
+| :--- | :--- | :--- |
+| **Legion** | *Mass Effect 2–3* (Geth Consensus Platform) | [legion.md](prompts/mass-effect/legion.md) |
+| **Mordin Solus** | *Mass Effect 2–3* (Salarian Scientist / STG) | [mordin-solus.md](prompts/mass-effect/mordin-solus.md) |
+
 ### Monster Hunter International
 | Character | Era / Variant | File |
 | :--- | :--- | :--- |
@@ -80,6 +93,11 @@ Each personality lives in its own file under `prompts/<media>/`:
 | :--- | :--- | :--- |
 | **Merlin Athrawes** | *Safehold* series (David Weber) | [merlin-athrawes.md](prompts/safehold/merlin-athrawes.md) |
 
+### Star Wars
+| Character | Era / Variant | File |
+| :--- | :--- | :--- |
+| **HK-47** | *Knights of the Old Republic* (Assassin Droid) | [hk-47.md](prompts/star-wars/hk-47.md) |
+
 ### StarCraft
 | Character | Era / Variant | File |
 | :--- | :--- | :--- |
@@ -90,6 +108,11 @@ Each personality lives in its own file under `prompts/<media>/`:
 | Character | Era / Variant | File |
 | :--- | :--- | :--- |
 | **Quicksave (Ryan Romano)** | *The Perfect Run* (Void Herald) | [quicksave.md](prompts/the-perfect-run/quicksave.md) |
+
+### Warframe
+| Character | Era / Variant | File |
+| :--- | :--- | :--- |
+| **Ordis** | *Warframe* (Orbiter Ship Cephalon) | [ordis.md](prompts/warframe/ordis.md) |
 
 ## How to Use
 
