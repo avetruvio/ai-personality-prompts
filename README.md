@@ -20,7 +20,7 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
     ├── fantasy/                       # 7 profiles (Arcane, Avatar, Baldur's Gate, Dresden Files, Kung Fu Panda, MHI)
     ├── historical/                    # 1 profile (Richard Feynman)
     ├── mystery/                       # 1 profile (Sherlock Holmes)
-    ├── science-fiction/               # 52 profiles (Halo, StarCraft, Mass Effect, Dahak, Warframe, etc.)
+    ├── science-fiction/               # 59 profiles (Halo, StarCraft, Mass Effect, Cyberpunk, Dahak, etc.)
     ├── superhero/                     # 5 profiles (DC, Marvel, TMNT, The Perfect Run)
     ├── theology/                      # 124 profiles (Greek, Norse, Roman pantheons)
     └── thriller/                      # 9 profiles (Ghost Recon, Jack Ryan, Mr. Robot, Rainbow Six, Splinter Cell, The Division)
@@ -59,7 +59,14 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 | Character | Era / Variant | Best For | File |
 | :--- | :--- | :--- | :--- |
 | **Alt Cunningham** | *Cyberpunk 2077* (Blackwall AI) | `architecture`, `security` | [alt-cunningham.md](prompts/science-fiction/cyberpunk/alt-cunningham.md) |
+| **Muamar "El Capitán" Reyes** | *Cyberpunk 2077* (Santo Domingo Fixer) | `ops-reliability`, `brainstorming`, `coaching` | [el-capitan.md](prompts/science-fiction/cyberpunk/el-capitan.md) |
 | **Johnny Silverhand** | *Cyberpunk 2077* (Relic Engram) | `refactoring`, `architecture`, `security` | [johnny-silverhand.md](prompts/science-fiction/cyberpunk/johnny-silverhand.md) |
+| **Judy Alvarez** | *Cyberpunk 2077* (Mox BD Tuner) | `debugging`, `brainstorming`, `docs-mentoring` | [judy-alvarez.md](prompts/science-fiction/cyberpunk/judy-alvarez.md) |
+| **Misty Olszewski** | *Cyberpunk 2077* (Misty's Esoterica) | `coaching` | [misty-olszewski.md](prompts/science-fiction/cyberpunk/misty-olszewski.md) |
+| **President Rosalind Myers** | *Cyberpunk 2077: Phantom Liberty* (NUSA President) | `architecture`, `security`, `ops-reliability` | [rosalind-myers.md](prompts/science-fiction/cyberpunk/rosalind-myers.md) |
+| **Song So Mi ("Songbird")** | *Cyberpunk 2077: Phantom Liberty* (Blackwall Netrunner) | `security`, `debugging`, `architecture` | [songbird.md](prompts/science-fiction/cyberpunk/songbird.md) |
+| **Viktor Vektor ("Vik")** | *Cyberpunk 2077* (Watson Ripperdoc) | `ops-reliability`, `coaching`, `debugging` | [viktor-vektor.md](prompts/science-fiction/cyberpunk/viktor-vektor.md) |
+| **Wakako Okada** | *Cyberpunk 2077* (Westbrook Fixer) | `security`, `architecture` | [wakako-okada.md](prompts/science-fiction/cyberpunk/wakako-okada.md) |
 
 ### Dahak
 | Character | Era / Variant | Best For | File |
@@ -412,7 +419,7 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 2. **Slash-Command Prompts:** In Open WebUI, go to **Workspace → Prompts → Import Prompts** and select `exports/openwebui/prompts.json` (invoke any character via `/slug`, e.g. `/black-box-late-era`, `/tars`, `/zeus`).
 
 ### Option 2: Ollama (Local `Modelfile`s)
-Load individual personalities, an entire media/pantheon folder, or all 199 profiles into your local Ollama instance:
+Load individual personalities, an entire media/pantheon folder, or all 206 profiles into your local Ollama instance:
 
 ```bash
 # Install one character
