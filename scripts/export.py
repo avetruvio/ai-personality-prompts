@@ -6,6 +6,7 @@ from __future__ import annotations
 import argparse
 import json
 import re
+import shutil
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -28,14 +29,15 @@ def parse_profile(path: Path) -> dict | None:
         return None
 
     archetype_m = ARCHETYPE_RE.search(text)
-    media = path.parent.name
+    rel_dir = path.parent.relative_to(PROMPTS_DIR).as_posix()
     slug = path.stem
     name = title_m.group(1).strip()
-    description = archetype_m.group(1).strip() if archetype_m else f"{name} ({media})"
+    description = archetype_m.group(1).strip() if archetype_m else f"{name} ({rel_dir})"
     system_prompt = prompt_m.group(1).strip()
 
     return {
-        "media": media,
+        "rel_dir": rel_dir,
+        "tags": rel_dir.split("/"),
         "slug": slug,
         "name": name,
         "description": description,
@@ -43,8 +45,8 @@ def parse_profile(path: Path) -> dict | None:
     }
 
 
-def format_media_label(media: str) -> str:
-    return media.replace("-", " ").title()
+def format_media_label(rel_dir: str) -> str:
+    return " / ".join(part.replace("-", " ").title() for part in rel_dir.split("/"))
 
 
 def main() -> None:
@@ -77,7 +79,7 @@ def main() -> None:
     prompts_json = [
         {
             "command": f"/{p['slug']}",
-            "title": f"{p['name']} ({format_media_label(p['media'])})",
+            "title": f"{p['name']} ({format_media_label(p['rel_dir'])})",
             "content": p["system_prompt"],
         }
         for p in profiles
@@ -91,10 +93,10 @@ def main() -> None:
         {
             "id": p["slug"],
             "base_model_id": args.base_model,
-            "name": f"{p['name']} ({format_media_label(p['media'])})",
+            "name": f"{p['name']} ({format_media_label(p['rel_dir'])})",
             "meta": {
                 "description": p["description"],
-                "tags": [{"name": p["media"]}],
+                "tags": [{"name": t} for t in p["tags"]],
             },
             "params": {
                 "system": p["system_prompt"],
@@ -107,10 +109,13 @@ def main() -> None:
         json.dumps(models_json, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
     )
 
-    # 3. Ollama Modelfiles
+    # 3. Ollama Modelfiles (clean rebuild so moved folders don't leave stale files)
     ollama_dir = EXPORTS_DIR / "ollama"
+    if ollama_dir.exists():
+        shutil.rmtree(ollama_dir)
+
     for p in profiles:
-        target_dir = ollama_dir / p["media"]
+        target_dir = ollama_dir / p["rel_dir"]
         target_dir.mkdir(parents=True, exist_ok=True)
         escaped_system = p["system_prompt"].replace('"""', '\\"\\"\\"')
         modelfile = (

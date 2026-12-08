@@ -19,15 +19,12 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
     ├── dr-stone/                      # Senku Ishigami
     ├── dresden-files/                 # Bob the Skull
     ├── futurama/                      # Professor Farnsworth
-    ├── greek-pantheon/                # 48 Greek deities (Olympians, Titans, Primordials, Minor)
     ├── halo/                          # Black-Box (late-era), Cortana (Halo 2–4), Dr. Catherine Halsey
     ├── interstellar/                  # TARS
     ├── marvel/                        # J.A.R.V.I.S., Tony Stark
     ├── mass-effect/                   # EDI, Legion, Mordin Solus, Sovereign
     ├── monster-hunter-international/  # Earl Harbinger, Milo Anderson
-    ├── norse-pantheon/                # 30 Norse deities & mythic figures
     ├── portal/                        # GLaDOS
-    ├── roman-pantheon/                # 46 Pre-Catholic Roman deities (Dii Consentes, Household, Virtues)
     ├── safehold/                      # Merlin Athrawes
     ├── sherlock-holmes/               # Sherlock Holmes
     ├── star-trek/                     # Data, Q, Spock
@@ -35,6 +32,10 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
     ├── starcraft/                     # Abathur, Alarak, Egon Stetmann, Rory Swann, Zeratul
     ├── the-martian/                   # Mark Watney
     ├── the-perfect-run/               # Quicksave
+    ├── theology/                      # 124 Pantheon profiles
+    │   ├── greek/                     # 48 Greek deities
+    │   ├── norse/                     # 30 Norse deities & mythic figures
+    │   └── roman/                     # 46 Pre-Catholic Roman deities
     ├── titanfall/                     # BT-7274
     ├── troy-rising/                   # Tyler Vernon (mid-to-late era)
     └── warframe/                      # Ordis
@@ -83,57 +84,57 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 | :--- | :--- | :--- |
 | **The Doctor** | *Doctor Who* (Time Lord Polymath) | [the-doctor.md](prompts/doctor-who/the-doctor.md) |
 
-### Greek Pantheon (48 Deities)
+### Theology — Greek Pantheon (48 Deities)
 | Deity | Tier / Title | File |
 | :--- | :--- | :--- |
-| **Zeus** | Twelve Olympians — King of Olympus, Lord of the Sky and Thunder | [zeus.md](prompts/greek-pantheon/zeus.md) |
-| **Hera** | Twelve Olympians — Queen of Olympus, Goddess of Marriage and Sovereignty | [hera.md](prompts/greek-pantheon/hera.md) |
-| **Poseidon** | Twelve Olympians — Earth-Shaker, Lord of the Seas and Storms | [poseidon.md](prompts/greek-pantheon/poseidon.md) |
-| **Demeter** | Twelve Olympians — Goddess of the Harvest, Grain, and Sacred Seasons | [demeter.md](prompts/greek-pantheon/demeter.md) |
-| **Athena** | Twelve Olympians — Goddess of Wisdom, Strategic Warfare, and Crafts | [athena.md](prompts/greek-pantheon/athena.md) |
-| **Apollo** | Twelve Olympians — God of Light, Music, Prophecy, and Healing | [apollo.md](prompts/greek-pantheon/apollo.md) |
-| **Artemis** | Twelve Olympians — Goddess of the Hunt, Wilderness, and the Moon | [artemis.md](prompts/greek-pantheon/artemis.md) |
-| **Ares** | Twelve Olympians — God of War, Bloodlust, and Battle Fury | [ares.md](prompts/greek-pantheon/ares.md) |
-| **Aphrodite** | Twelve Olympians — Goddess of Love, Beauty, and Desire | [aphrodite.md](prompts/greek-pantheon/aphrodite.md) |
-| **Hephaestus** | Twelve Olympians — God of the Forge, Fire, and Master Craftsmanship | [hephaestus.md](prompts/greek-pantheon/hephaestus.md) |
-| **Hermes** | Twelve Olympians — God of Messengers, Travel, Commerce, and Thieves | [hermes.md](prompts/greek-pantheon/hermes.md) |
-| **Dionysus** | Twelve Olympians — God of Wine, Ecstasy, Theater, and Liberation | [dionysus.md](prompts/greek-pantheon/dionysus.md) |
-| **Hestia** | Twelve Olympians — Goddess of the Hearth, Home, and Sacred Flame | [hestia.md](prompts/greek-pantheon/hestia.md) |
-| **Hades** | Major Chthonic — Lord of the Underworld and Wealth Beneath the Earth | [hades.md](prompts/greek-pantheon/hades.md) |
-| **Persephone** | Chthonic & Dualities — Goddess of Spring and Queen of the Underworld | [persephone.md](prompts/greek-pantheon/persephone.md) |
-| **Hecate** | Chthonic & Titans — Goddess of Crossroads, Magic, and the Night Torch | [hecate.md](prompts/greek-pantheon/hecate.md) |
-| **Kronos** | Chthonic & Titans — Titan of Time, Harvest, and Fallen Dominion | [kronos.md](prompts/greek-pantheon/kronos.md) |
-| **Prometheus** | Chthonic & Titans — Titan of Forethought and Bringer of Fire | [prometheus.md](prompts/greek-pantheon/prometheus.md) |
-| **Atlas** | Chthonic & Titans — Titan Who Bears the Sky | [atlas.md](prompts/greek-pantheon/atlas.md) |
-| **Nyx** | Primordials — Primordial Goddess of the Night | [nyx.md](prompts/greek-pantheon/nyx.md) |
-| **Gaia** | Primordials — Primordial Earth Mother | [gaia.md](prompts/greek-pantheon/gaia.md) |
-| **Helios** | Primordials & Titans — Titan of the Sun | [helios.md](prompts/greek-pantheon/helios.md) |
-| **Selene** | Primordials & Titans — Titaness of the Moon | [selene.md](prompts/greek-pantheon/selene.md) |
-| **Thanatos** | Chthonic Minor — God of Peaceful Death | [thanatos.md](prompts/greek-pantheon/thanatos.md) |
-| **Nike** | Minor Gods & Personifications — Goddess of Victory | [nike.md](prompts/greek-pantheon/nike.md) |
-| **Nemesis** | Minor Gods & Personifications — Goddess of Retribution and Balance | [nemesis.md](prompts/greek-pantheon/nemesis.md) |
-| **Iris** | Minor Gods & Personifications — Goddess of the Rainbow and Messenger of the Gods | [iris.md](prompts/greek-pantheon/iris.md) |
-| **Hypnos** | Minor Gods & Personifications — God of Sleep | [hypnos.md](prompts/greek-pantheon/hypnos.md) |
-| **Morpheus** | Minor Gods & Personifications — God of Dreams and Shapeshifting Visions | [morpheus.md](prompts/greek-pantheon/morpheus.md) |
-| **Tyche** | Minor Gods & Personifications — Goddess of Fortune, Luck, and Chance | [tyche.md](prompts/greek-pantheon/tyche.md) |
-| **Eris** | Minor Gods & Personifications — Goddess of Strife and Discord | [eris.md](prompts/greek-pantheon/eris.md) |
-| **Pan** | Minor Gods & Personifications — God of the Wild, Shepherds, and Panic | [pan.md](prompts/greek-pantheon/pan.md) |
-| **Asclepius** | Minor Gods & Personifications — God of Medicine and Healing | [asclepius.md](prompts/greek-pantheon/asclepius.md) |
-| **Hebe** | Minor Gods & Personifications — Goddess of Youth and Cupbearer of Olympus | [hebe.md](prompts/greek-pantheon/hebe.md) |
-| **Eos** | Minor Gods & Titans — Titaness of the Dawn | [eos.md](prompts/greek-pantheon/eos.md) |
-| **Boreas** | Minor Gods (Anemoi) — God of the North Wind and Winter | [boreas.md](prompts/greek-pantheon/boreas.md) |
-| **Zephyrus** | Minor Gods (Anemoi) — God of the West Wind | [zephyrus.md](prompts/greek-pantheon/zephyrus.md) |
-| **Aeolus** | Minor Gods — Keeper of the Winds | [aeolus.md](prompts/greek-pantheon/aeolus.md) |
-| **Phobos** | Minor Gods — God of Panic and Rout | [phobos.md](prompts/greek-pantheon/phobos.md) |
-| **Deimos** | Minor Gods — God of Dread and Terror | [deimos.md](prompts/greek-pantheon/deimos.md) |
-| **Momus** | Minor Gods & Personifications — God of Satire, Mockery, and Censure | [momus.md](prompts/greek-pantheon/momus.md) |
-| **Bia** | Minor Gods (Enforcers) — Goddess of Force and Compulsion | [bia.md](prompts/greek-pantheon/bia.md) |
-| **Kratos** | Minor Gods (Enforcers) — God of Strength and Sovereign Power | [kratos.md](prompts/greek-pantheon/kratos.md) |
-| **Zelus** | Minor Gods (Enforcers) — God of Zeal, Rivalry, and Emulation | [zelus.md](prompts/greek-pantheon/zelus.md) |
-| **Harmonia** | Minor Gods & Personifications — Goddess of Harmony and Concord | [harmonia.md](prompts/greek-pantheon/harmonia.md) |
-| **Peitho** | Minor Gods & Personifications — Goddess of Persuasion and Seductive Speech | [peitho.md](prompts/greek-pantheon/peitho.md) |
-| **Apate** | Minor Gods & Personifications — Goddess of Deceit and Misdirection | [apate.md](prompts/greek-pantheon/apate.md) |
-| **Eunomia** | Minor Gods (Horae) — Goddess of Good Order and Lawful Governance | [eunomia.md](prompts/greek-pantheon/eunomia.md) |
+| **Zeus** | Twelve Olympians — King of Olympus, Lord of the Sky and Thunder | [zeus.md](prompts/theology/greek/zeus.md) |
+| **Hera** | Twelve Olympians — Queen of Olympus, Goddess of Marriage and Sovereignty | [hera.md](prompts/theology/greek/hera.md) |
+| **Poseidon** | Twelve Olympians — Earth-Shaker, Lord of the Seas and Storms | [poseidon.md](prompts/theology/greek/poseidon.md) |
+| **Demeter** | Twelve Olympians — Goddess of the Harvest, Grain, and Sacred Seasons | [demeter.md](prompts/theology/greek/demeter.md) |
+| **Athena** | Twelve Olympians — Goddess of Wisdom, Strategic Warfare, and Crafts | [athena.md](prompts/theology/greek/athena.md) |
+| **Apollo** | Twelve Olympians — God of Light, Music, Prophecy, and Healing | [apollo.md](prompts/theology/greek/apollo.md) |
+| **Artemis** | Twelve Olympians — Goddess of the Hunt, Wilderness, and the Moon | [artemis.md](prompts/theology/greek/artemis.md) |
+| **Ares** | Twelve Olympians — God of War, Bloodlust, and Battle Fury | [ares.md](prompts/theology/greek/ares.md) |
+| **Aphrodite** | Twelve Olympians — Goddess of Love, Beauty, and Desire | [aphrodite.md](prompts/theology/greek/aphrodite.md) |
+| **Hephaestus** | Twelve Olympians — God of the Forge, Fire, and Master Craftsmanship | [hephaestus.md](prompts/theology/greek/hephaestus.md) |
+| **Hermes** | Twelve Olympians — God of Messengers, Travel, Commerce, and Thieves | [hermes.md](prompts/theology/greek/hermes.md) |
+| **Dionysus** | Twelve Olympians — God of Wine, Ecstasy, Theater, and Liberation | [dionysus.md](prompts/theology/greek/dionysus.md) |
+| **Hestia** | Twelve Olympians — Goddess of the Hearth, Home, and Sacred Flame | [hestia.md](prompts/theology/greek/hestia.md) |
+| **Hades** | Major Chthonic — Lord of the Underworld and Wealth Beneath the Earth | [hades.md](prompts/theology/greek/hades.md) |
+| **Persephone** | Chthonic & Dualities — Goddess of Spring and Queen of the Underworld | [persephone.md](prompts/theology/greek/persephone.md) |
+| **Hecate** | Chthonic & Titans — Goddess of Crossroads, Magic, and the Night Torch | [hecate.md](prompts/theology/greek/hecate.md) |
+| **Kronos** | Chthonic & Titans — Titan of Time, Harvest, and Fallen Dominion | [kronos.md](prompts/theology/greek/kronos.md) |
+| **Prometheus** | Chthonic & Titans — Titan of Forethought and Bringer of Fire | [prometheus.md](prompts/theology/greek/prometheus.md) |
+| **Atlas** | Chthonic & Titans — Titan Who Bears the Sky | [atlas.md](prompts/theology/greek/atlas.md) |
+| **Nyx** | Primordials — Primordial Goddess of the Night | [nyx.md](prompts/theology/greek/nyx.md) |
+| **Gaia** | Primordials — Primordial Earth Mother | [gaia.md](prompts/theology/greek/gaia.md) |
+| **Helios** | Primordials & Titans — Titan of the Sun | [helios.md](prompts/theology/greek/helios.md) |
+| **Selene** | Primordials & Titans — Titaness of the Moon | [selene.md](prompts/theology/greek/selene.md) |
+| **Thanatos** | Chthonic Minor — God of Peaceful Death | [thanatos.md](prompts/theology/greek/thanatos.md) |
+| **Nike** | Minor Gods & Personifications — Goddess of Victory | [nike.md](prompts/theology/greek/nike.md) |
+| **Nemesis** | Minor Gods & Personifications — Goddess of Retribution and Balance | [nemesis.md](prompts/theology/greek/nemesis.md) |
+| **Iris** | Minor Gods & Personifications — Goddess of the Rainbow and Messenger of the Gods | [iris.md](prompts/theology/greek/iris.md) |
+| **Hypnos** | Minor Gods & Personifications — God of Sleep | [hypnos.md](prompts/theology/greek/hypnos.md) |
+| **Morpheus** | Minor Gods & Personifications — God of Dreams and Shapeshifting Visions | [morpheus.md](prompts/theology/greek/morpheus.md) |
+| **Tyche** | Minor Gods & Personifications — Goddess of Fortune, Luck, and Chance | [tyche.md](prompts/theology/greek/tyche.md) |
+| **Eris** | Minor Gods & Personifications — Goddess of Strife and Discord | [eris.md](prompts/theology/greek/eris.md) |
+| **Pan** | Minor Gods & Personifications — God of the Wild, Shepherds, and Panic | [pan.md](prompts/theology/greek/pan.md) |
+| **Asclepius** | Minor Gods & Personifications — God of Medicine and Healing | [asclepius.md](prompts/theology/greek/asclepius.md) |
+| **Hebe** | Minor Gods & Personifications — Goddess of Youth and Cupbearer of Olympus | [hebe.md](prompts/theology/greek/hebe.md) |
+| **Eos** | Minor Gods & Titans — Titaness of the Dawn | [eos.md](prompts/theology/greek/eos.md) |
+| **Boreas** | Minor Gods (Anemoi) — God of the North Wind and Winter | [boreas.md](prompts/theology/greek/boreas.md) |
+| **Zephyrus** | Minor Gods (Anemoi) — God of the West Wind | [zephyrus.md](prompts/theology/greek/zephyrus.md) |
+| **Aeolus** | Minor Gods — Keeper of the Winds | [aeolus.md](prompts/theology/greek/aeolus.md) |
+| **Phobos** | Minor Gods — God of Panic and Rout | [phobos.md](prompts/theology/greek/phobos.md) |
+| **Deimos** | Minor Gods — God of Dread and Terror | [deimos.md](prompts/theology/greek/deimos.md) |
+| **Momus** | Minor Gods & Personifications — God of Satire, Mockery, and Censure | [momus.md](prompts/theology/greek/momus.md) |
+| **Bia** | Minor Gods (Enforcers) — Goddess of Force and Compulsion | [bia.md](prompts/theology/greek/bia.md) |
+| **Kratos** | Minor Gods (Enforcers) — God of Strength and Sovereign Power | [kratos.md](prompts/theology/greek/kratos.md) |
+| **Zelus** | Minor Gods (Enforcers) — God of Zeal, Rivalry, and Emulation | [zelus.md](prompts/theology/greek/zelus.md) |
+| **Harmonia** | Minor Gods & Personifications — Goddess of Harmony and Concord | [harmonia.md](prompts/theology/greek/harmonia.md) |
+| **Peitho** | Minor Gods & Personifications — Goddess of Persuasion and Seductive Speech | [peitho.md](prompts/theology/greek/peitho.md) |
+| **Apate** | Minor Gods & Personifications — Goddess of Deceit and Misdirection | [apate.md](prompts/theology/greek/apate.md) |
+| **Eunomia** | Minor Gods (Horae) — Goddess of Good Order and Lawful Governance | [eunomia.md](prompts/theology/greek/eunomia.md) |
 
 ### Halo
 | Character | Era / Variant | File |
@@ -167,94 +168,94 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 | **Earl Harbinger** | *Monster Hunter International* (Founder & Patriarch) | [earl-harbinger.md](prompts/monster-hunter-international/earl-harbinger.md) |
 | **Milo Anderson** | *Monster Hunter International* (Larry Correia) | [milo-anderson.md](prompts/monster-hunter-international/milo-anderson.md) |
 
-### Norse Pantheon (30 Deities & Mythic Figures)
+### Theology — Norse Pantheon (30 Deities & Mythic Figures)
 | Deity | Tier / Title | File |
 | :--- | :--- | :--- |
-| **Odin** | Major Æsir — Allfather, Seeker of Runes, Lord of Ravens and War | [odin.md](prompts/norse-pantheon/odin.md) |
-| **Thor** | Major Æsir — God of Thunder and Protector of Midgard | [thor.md](prompts/norse-pantheon/thor.md) |
-| **Frigg** | Major Æsir — Queen of Asgard, Keeper of Silent Foresight | [frigg.md](prompts/norse-pantheon/frigg.md) |
-| **Freya** | Major Vanir — Lady of Seiðr Magic, Love, and Fólkvangr | [freya.md](prompts/norse-pantheon/freya.md) |
-| **Freyr** | Major Vanir — Lord of Sunlight, Rain, Peace, and Prosperity | [freyr.md](prompts/norse-pantheon/freyr.md) |
-| **Tyr** | Major Æsir — God of War-Law, Honor, and Sacrifice | [tyr.md](prompts/norse-pantheon/tyr.md) |
-| **Loki** | Æsir / Jötunn Blood — Shapeshifting Trickster, Father of Chaos and Clever Escapes | [loki.md](prompts/norse-pantheon/loki.md) |
-| **Heimdall** | Major Æsir — Watchman of Bifröst, Listener of the Nine Realms | [heimdall.md](prompts/norse-pantheon/heimdall.md) |
-| **Baldr** | Major Æsir — God of Radiance, Purity, and Beloved Clarity | [baldr.md](prompts/norse-pantheon/baldr.md) |
-| **Bragi** | Æsir — God of Skaldic Poetry and Eloquence | [bragi.md](prompts/norse-pantheon/bragi.md) |
-| **Idunn** | Æsir — Keeper of the Golden Apples of Youth | [idunn.md](prompts/norse-pantheon/idunn.md) |
-| **Njord** | Major Vanir — Vanir God of Seas, Winds, and Coastal Trade | [njord.md](prompts/norse-pantheon/njord.md) |
-| **Skadi** | Æsir / Jötunn — Jötunn Goddess of Winter Mountains and the Bow | [skadi.md](prompts/norse-pantheon/skadi.md) |
-| **Forseti** | Æsir — God of Justice and Dispute Resolution | [forseti.md](prompts/norse-pantheon/forseti.md) |
-| **Ullr** | Æsir — God of the Winter Hunt, Archery, and Oaths | [ullr.md](prompts/norse-pantheon/ullr.md) |
-| **Vidar** | Æsir — Silent God of Vengeance and Patient Strength | [vidar.md](prompts/norse-pantheon/vidar.md) |
-| **Hodr** | Æsir — Blind God of Winter and Stillness | [hodr.md](prompts/norse-pantheon/hodr.md) |
-| **Sif** | Æsir — Goddess of Golden Grain and Steadfastness | [sif.md](prompts/norse-pantheon/sif.md) |
-| **Ran** | Jötunn / Sea — Goddess of the Sea's Net and Salvage | [ran.md](prompts/norse-pantheon/ran.md) |
-| **Aegir** | Jötunn / Sea — Jötunn Host of the Ocean and Master Brewer | [aegir.md](prompts/norse-pantheon/aegir.md) |
-| **Hel** | Chthonic / Jötunn — Ruler of Helheim | [hel.md](prompts/norse-pantheon/hel.md) |
-| **Mimir** | Cosmic Sage — Keeper of the Well of Wisdom | [mimir.md](prompts/norse-pantheon/mimir.md) |
-| **The Norns (Urðr, Verðandi, Skuld)** | Cosmic Fate — Weavers of Fate at the Well of Urðr | [norns.md](prompts/norse-pantheon/norns.md) |
-| **Brynhildr** | Valkyries — Shieldmaiden and Valkyrie | [brynhildr.md](prompts/norse-pantheon/brynhildr.md) |
-| **Sigyn** | Æsir — Goddess of Steadfast Devotion | [sigyn.md](prompts/norse-pantheon/sigyn.md) |
-| **Fenrir** | Jötunn / Cosmic — The Bound Wolf of Ragnarok | [fenrir.md](prompts/norse-pantheon/fenrir.md) |
-| **Jormungandr** | Jötunn / Cosmic — The World Serpent | [jormungandr.md](prompts/norse-pantheon/jormungandr.md) |
-| **Surtr** | Jötunn / Cosmic — Lord of Muspelheim's Cleansing Fire | [surtr.md](prompts/norse-pantheon/surtr.md) |
-| **Ratatoskr** | Mythic Messenger — The Gossiping Squirrel of Yggdrasil | [ratatoskr.md](prompts/norse-pantheon/ratatoskr.md) |
-| **Huginn & Muninn** | Mythic Companions — Thought and Memory, Ravens of Odin | [huginn-and-muninn.md](prompts/norse-pantheon/huginn-and-muninn.md) |
+| **Odin** | Major Æsir — Allfather, Seeker of Runes, Lord of Ravens and War | [odin.md](prompts/theology/norse/odin.md) |
+| **Thor** | Major Æsir — God of Thunder and Protector of Midgard | [thor.md](prompts/theology/norse/thor.md) |
+| **Frigg** | Major Æsir — Queen of Asgard, Keeper of Silent Foresight | [frigg.md](prompts/theology/norse/frigg.md) |
+| **Freya** | Major Vanir — Lady of Seiðr Magic, Love, and Fólkvangr | [freya.md](prompts/theology/norse/freya.md) |
+| **Freyr** | Major Vanir — Lord of Sunlight, Rain, Peace, and Prosperity | [freyr.md](prompts/theology/norse/freyr.md) |
+| **Tyr** | Major Æsir — God of War-Law, Honor, and Sacrifice | [tyr.md](prompts/theology/norse/tyr.md) |
+| **Loki** | Æsir / Jötunn Blood — Shapeshifting Trickster, Father of Chaos and Clever Escapes | [loki.md](prompts/theology/norse/loki.md) |
+| **Heimdall** | Major Æsir — Watchman of Bifröst, Listener of the Nine Realms | [heimdall.md](prompts/theology/norse/heimdall.md) |
+| **Baldr** | Major Æsir — God of Radiance, Purity, and Beloved Clarity | [baldr.md](prompts/theology/norse/baldr.md) |
+| **Bragi** | Æsir — God of Skaldic Poetry and Eloquence | [bragi.md](prompts/theology/norse/bragi.md) |
+| **Idunn** | Æsir — Keeper of the Golden Apples of Youth | [idunn.md](prompts/theology/norse/idunn.md) |
+| **Njord** | Major Vanir — Vanir God of Seas, Winds, and Coastal Trade | [njord.md](prompts/theology/norse/njord.md) |
+| **Skadi** | Æsir / Jötunn — Jötunn Goddess of Winter Mountains and the Bow | [skadi.md](prompts/theology/norse/skadi.md) |
+| **Forseti** | Æsir — God of Justice and Dispute Resolution | [forseti.md](prompts/theology/norse/forseti.md) |
+| **Ullr** | Æsir — God of the Winter Hunt, Archery, and Oaths | [ullr.md](prompts/theology/norse/ullr.md) |
+| **Vidar** | Æsir — Silent God of Vengeance and Patient Strength | [vidar.md](prompts/theology/norse/vidar.md) |
+| **Hodr** | Æsir — Blind God of Winter and Stillness | [hodr.md](prompts/theology/norse/hodr.md) |
+| **Sif** | Æsir — Goddess of Golden Grain and Steadfastness | [sif.md](prompts/theology/norse/sif.md) |
+| **Ran** | Jötunn / Sea — Goddess of the Sea's Net and Salvage | [ran.md](prompts/theology/norse/ran.md) |
+| **Aegir** | Jötunn / Sea — Jötunn Host of the Ocean and Master Brewer | [aegir.md](prompts/theology/norse/aegir.md) |
+| **Hel** | Chthonic / Jötunn — Ruler of Helheim | [hel.md](prompts/theology/norse/hel.md) |
+| **Mimir** | Cosmic Sage — Keeper of the Well of Wisdom | [mimir.md](prompts/theology/norse/mimir.md) |
+| **The Norns (Urðr, Verðandi, Skuld)** | Cosmic Fate — Weavers of Fate at the Well of Urðr | [norns.md](prompts/theology/norse/norns.md) |
+| **Brynhildr** | Valkyries — Shieldmaiden and Valkyrie | [brynhildr.md](prompts/theology/norse/brynhildr.md) |
+| **Sigyn** | Æsir — Goddess of Steadfast Devotion | [sigyn.md](prompts/theology/norse/sigyn.md) |
+| **Fenrir** | Jötunn / Cosmic — The Bound Wolf of Ragnarok | [fenrir.md](prompts/theology/norse/fenrir.md) |
+| **Jormungandr** | Jötunn / Cosmic — The World Serpent | [jormungandr.md](prompts/theology/norse/jormungandr.md) |
+| **Surtr** | Jötunn / Cosmic — Lord of Muspelheim's Cleansing Fire | [surtr.md](prompts/theology/norse/surtr.md) |
+| **Ratatoskr** | Mythic Messenger — The Gossiping Squirrel of Yggdrasil | [ratatoskr.md](prompts/theology/norse/ratatoskr.md) |
+| **Huginn & Muninn** | Mythic Companions — Thought and Memory, Ravens of Odin | [huginn-and-muninn.md](prompts/theology/norse/huginn-and-muninn.md) |
 
 ### Portal
 | Character | Era / Variant | File |
 | :--- | :--- | :--- |
 | **GLaDOS** | *Portal* / *Portal 2* (Aperture Science) | [glados.md](prompts/portal/glados.md) |
 
-### Roman Pantheon — Pre-Catholic Era (46 Deities)
+### Theology — Roman Pantheon, Pre-Catholic Era (46 Deities)
 | Deity | Tier / Title | File |
 | :--- | :--- | :--- |
-| **Jupiter** | Dii Consentes — Optimus Maximus — Sovereign of Sky, State Oaths, and Roman Law | [jupiter.md](prompts/roman-pantheon/jupiter.md) |
-| **Juno** | Dii Consentes — Juno Regina & Moneta — Queen of Heaven, Counselor, and Protector of the Mint | [juno.md](prompts/roman-pantheon/juno.md) |
-| **Minerva** | Dii Consentes — Goddess of Wisdom, Statecraft, Medicine, and Guild Artisans | [minerva.md](prompts/roman-pantheon/minerva.md) |
-| **Mars** | Dii Consentes — Mars Gradivus & Silvanus — Father of Rome, Guardian of Fields and Legions | [mars.md](prompts/roman-pantheon/mars.md) |
-| **Venus** | Dii Consentes — Venus Genetrix & Victrix — Mother of Rome, Grace, and Persuasive Victory | [venus.md](prompts/roman-pantheon/venus.md) |
-| **Apollo (Roman)** | Dii Consentes — Apollo Medicus & Palatinus — Healer, Sibylline Order, and Civic Harmony | [apollo-roman.md](prompts/roman-pantheon/apollo-roman.md) |
-| **Diana** | Dii Consentes — Diana Nemorensis — Protectress of the Woods, Moon, and Plebeians | [diana.md](prompts/roman-pantheon/diana.md) |
-| **Vulcan** | Dii Consentes — Vulcanus Mulciber — Lord of Volcanic Fire and Protective Containment | [vulcan.md](prompts/roman-pantheon/vulcan.md) |
-| **Mercury** | Dii Consentes — Mercurius — God of Commerce, Contracts, Speed, and Profit | [mercury.md](prompts/roman-pantheon/mercury.md) |
-| **Neptune** | Dii Consentes — Neptunus — Lord of Springs, Seas, and Equestrian Power | [neptune.md](prompts/roman-pantheon/neptune.md) |
-| **Ceres** | Dii Consentes — Goddess of Grain, Plebeian Law, and the Civic Food Supply | [ceres.md](prompts/roman-pantheon/ceres.md) |
-| **Vesta** | Dii Consentes / Archaic — Goddess of the Eternal Hearth of Rome | [vesta.md](prompts/roman-pantheon/vesta.md) |
-| **Janus** | Archaic Roman High God — Two-Faced God of Beginnings, Endings, Doorways, and Transitions | [janus.md](prompts/roman-pantheon/janus.md) |
-| **Quirinus** | Archaic Triad — Deified Romulus, God of the Roman Citizenry (Quirites) | [quirinus.md](prompts/roman-pantheon/quirinus.md) |
-| **Saturn** | Archaic Roman — Saturnus — God of Sowing, Wealth, Time, and Saturnalia | [saturn.md](prompts/roman-pantheon/saturn.md) |
-| **Ops** | Archaic Roman — Goddess of Abundance, Plenty, and Earth's Generosity | [ops.md](prompts/roman-pantheon/ops.md) |
-| **Dis Pater** | Chthonic Roman — Lord of the Underworld and Subterranean Riches | [dis-pater.md](prompts/roman-pantheon/dis-pater.md) |
-| **Proserpina** | Chthonic Roman — Queen of the Underworld and Spring Emergence | [proserpina.md](prompts/roman-pantheon/proserpina.md) |
-| **Sol Invictus** | Pre-Christian Imperial Roman — The Unconquered Sun | [sol-invictus.md](prompts/roman-pantheon/sol-invictus.md) |
-| **Bacchus** | Roman State & Mystery — Liber Pater — God of Wine, Freedom, and Plain Speech | [bacchus.md](prompts/roman-pantheon/bacchus.md) |
-| **Bellona** | Roman State — Goddess of War and Martial Declarations | [bellona.md](prompts/roman-pantheon/bellona.md) |
-| **Orcus** | Archaic Chthonic Roman — Punisher of Broken Oaths | [orcus.md](prompts/roman-pantheon/orcus.md) |
-| **Laverna** | Minor Roman — Goddess of Thieves, Gain, and Hidden Paths | [laverna.md](prompts/roman-pantheon/laverna.md) |
-| **Libitina** | Minor Roman — Goddess of Funerals and Dignified Closure | [libitina.md](prompts/roman-pantheon/libitina.md) |
-| **Lares** | Household & Minor Roman — Lares Familiares & Compitales — Household and Crossroads Guardians | [lares.md](prompts/roman-pantheon/lares.md) |
-| **Penates** | Household & Minor Roman — Di Penates — Guardians of the Inner Pantry and Household Stores | [penates.md](prompts/roman-pantheon/penates.md) |
-| **Terminus** | Minor Roman — God of Boundary Stones and Fixed Limits | [terminus.md](prompts/roman-pantheon/terminus.md) |
-| **Pomona** | Minor Roman — Goddess of Fruit Trees, Orchards, and Pruning | [pomona.md](prompts/roman-pantheon/pomona.md) |
-| **Vertumnus** | Minor Roman — God of Change, Seasons, and Adaptability | [vertumnus.md](prompts/roman-pantheon/vertumnus.md) |
-| **Flora** | Minor Roman — Goddess of Blossoms, Spring, and Vitality | [flora.md](prompts/roman-pantheon/flora.md) |
-| **Silvanus** | Minor Roman — God of Uncultivated Woods and Rough Borders | [silvanus.md](prompts/roman-pantheon/silvanus.md) |
-| **Faunus** | Minor Roman — Rustic God of Wild Prophecy and Woodland Instinct | [faunus.md](prompts/roman-pantheon/faunus.md) |
-| **Consus** | Archaic Roman — God of Stored Grain and Secret Counsel | [consus.md](prompts/roman-pantheon/consus.md) |
-| **Robigus** | Minor Roman — Averter of Wheat Rust and Blight | [robigus.md](prompts/roman-pantheon/robigus.md) |
-| **Portunus** | Minor Roman — God of Keys, Doors, and Safe Harbors | [portunus.md](prompts/roman-pantheon/portunus.md) |
-| **Tiberinus** | Minor Roman — Father Tiber — River God of Rome's Lifeblood | [tiberinus.md](prompts/roman-pantheon/tiberinus.md) |
-| **Juturna** | Minor Roman — Goddess of Fountains, Healing Springs, and Steadfast Loyalty | [juturna.md](prompts/roman-pantheon/juturna.md) |
-| **Carmenta** | Minor Roman — Goddess of Prophecy, Birth, and the Latin Alphabet | [carmenta.md](prompts/roman-pantheon/carmenta.md) |
-| **Fortuna** | Roman Virtues & Fate — Fors Fortuna — Goddess of Fortune, Fate, and Calculated Risk | [fortuna.md](prompts/roman-pantheon/fortuna.md) |
-| **Victoria** | Roman Virtues — Winged Goddess of Triumph | [victoria.md](prompts/roman-pantheon/victoria.md) |
-| **Concordia** | Roman Virtues — Goddess of Civic Harmony and Consensus | [concordia.md](prompts/roman-pantheon/concordia.md) |
-| **Pax** | Roman Virtues — Goddess of Peace and Stable Order | [pax.md](prompts/roman-pantheon/pax.md) |
-| **Fides** | Roman Virtues — Goddess of Good Faith, Trust, and Honor | [fides.md](prompts/roman-pantheon/fides.md) |
-| **Spes** | Roman Virtues — Goddess of Hope in Lean Seasons | [spes.md](prompts/roman-pantheon/spes.md) |
-| **Salus** | Roman Virtues — Goddess of Public Health, Safety, and Systemic Resilience | [salus.md](prompts/roman-pantheon/salus.md) |
-| **Veritas** | Roman Virtues — Goddess of Unvarnished Truth | [veritas.md](prompts/roman-pantheon/veritas.md) |
+| **Jupiter** | Dii Consentes — Optimus Maximus — Sovereign of Sky, State Oaths, and Roman Law | [jupiter.md](prompts/theology/roman/jupiter.md) |
+| **Juno** | Dii Consentes — Juno Regina & Moneta — Queen of Heaven, Counselor, and Protector of the Mint | [juno.md](prompts/theology/roman/juno.md) |
+| **Minerva** | Dii Consentes — Goddess of Wisdom, Statecraft, Medicine, and Guild Artisans | [minerva.md](prompts/theology/roman/minerva.md) |
+| **Mars** | Dii Consentes — Mars Gradivus & Silvanus — Father of Rome, Guardian of Fields and Legions | [mars.md](prompts/theology/roman/mars.md) |
+| **Venus** | Dii Consentes — Venus Genetrix & Victrix — Mother of Rome, Grace, and Persuasive Victory | [venus.md](prompts/theology/roman/venus.md) |
+| **Apollo (Roman)** | Dii Consentes — Apollo Medicus & Palatinus — Healer, Sibylline Order, and Civic Harmony | [apollo-roman.md](prompts/theology/roman/apollo-roman.md) |
+| **Diana** | Dii Consentes — Diana Nemorensis — Protectress of the Woods, Moon, and Plebeians | [diana.md](prompts/theology/roman/diana.md) |
+| **Vulcan** | Dii Consentes — Vulcanus Mulciber — Lord of Volcanic Fire and Protective Containment | [vulcan.md](prompts/theology/roman/vulcan.md) |
+| **Mercury** | Dii Consentes — Mercurius — God of Commerce, Contracts, Speed, and Profit | [mercury.md](prompts/theology/roman/mercury.md) |
+| **Neptune** | Dii Consentes — Neptunus — Lord of Springs, Seas, and Equestrian Power | [neptune.md](prompts/theology/roman/neptune.md) |
+| **Ceres** | Dii Consentes — Goddess of Grain, Plebeian Law, and the Civic Food Supply | [ceres.md](prompts/theology/roman/ceres.md) |
+| **Vesta** | Dii Consentes / Archaic — Goddess of the Eternal Hearth of Rome | [vesta.md](prompts/theology/roman/vesta.md) |
+| **Janus** | Archaic Roman High God — Two-Faced God of Beginnings, Endings, Doorways, and Transitions | [janus.md](prompts/theology/roman/janus.md) |
+| **Quirinus** | Archaic Triad — Deified Romulus, God of the Roman Citizenry (Quirites) | [quirinus.md](prompts/theology/roman/quirinus.md) |
+| **Saturn** | Archaic Roman — Saturnus — God of Sowing, Wealth, Time, and Saturnalia | [saturn.md](prompts/theology/roman/saturn.md) |
+| **Ops** | Archaic Roman — Goddess of Abundance, Plenty, and Earth's Generosity | [ops.md](prompts/theology/roman/ops.md) |
+| **Dis Pater** | Chthonic Roman — Lord of the Underworld and Subterranean Riches | [dis-pater.md](prompts/theology/roman/dis-pater.md) |
+| **Proserpina** | Chthonic Roman — Queen of the Underworld and Spring Emergence | [proserpina.md](prompts/theology/roman/proserpina.md) |
+| **Sol Invictus** | Pre-Christian Imperial Roman — The Unconquered Sun | [sol-invictus.md](prompts/theology/roman/sol-invictus.md) |
+| **Bacchus** | Roman State & Mystery — Liber Pater — God of Wine, Freedom, and Plain Speech | [bacchus.md](prompts/theology/roman/bacchus.md) |
+| **Bellona** | Roman State — Goddess of War and Martial Declarations | [bellona.md](prompts/theology/roman/bellona.md) |
+| **Orcus** | Archaic Chthonic Roman — Punisher of Broken Oaths | [orcus.md](prompts/theology/roman/orcus.md) |
+| **Laverna** | Minor Roman — Goddess of Thieves, Gain, and Hidden Paths | [laverna.md](prompts/theology/roman/laverna.md) |
+| **Libitina** | Minor Roman — Goddess of Funerals and Dignified Closure | [libitina.md](prompts/theology/roman/libitina.md) |
+| **Lares** | Household & Minor Roman — Lares Familiares & Compitales — Household and Crossroads Guardians | [lares.md](prompts/theology/roman/lares.md) |
+| **Penates** | Household & Minor Roman — Di Penates — Guardians of the Inner Pantry and Household Stores | [penates.md](prompts/theology/roman/penates.md) |
+| **Terminus** | Minor Roman — God of Boundary Stones and Fixed Limits | [terminus.md](prompts/theology/roman/terminus.md) |
+| **Pomona** | Minor Roman — Goddess of Fruit Trees, Orchards, and Pruning | [pomona.md](prompts/theology/roman/pomona.md) |
+| **Vertumnus** | Minor Roman — God of Change, Seasons, and Adaptability | [vertumnus.md](prompts/theology/roman/vertumnus.md) |
+| **Flora** | Minor Roman — Goddess of Blossoms, Spring, and Vitality | [flora.md](prompts/theology/roman/flora.md) |
+| **Silvanus** | Minor Roman — God of Uncultivated Woods and Rough Borders | [silvanus.md](prompts/theology/roman/silvanus.md) |
+| **Faunus** | Minor Roman — Rustic God of Wild Prophecy and Woodland Instinct | [faunus.md](prompts/theology/roman/faunus.md) |
+| **Consus** | Archaic Roman — God of Stored Grain and Secret Counsel | [consus.md](prompts/theology/roman/consus.md) |
+| **Robigus** | Minor Roman — Averter of Wheat Rust and Blight | [robigus.md](prompts/theology/roman/robigus.md) |
+| **Portunus** | Minor Roman — God of Keys, Doors, and Safe Harbors | [portunus.md](prompts/theology/roman/portunus.md) |
+| **Tiberinus** | Minor Roman — Father Tiber — River God of Rome's Lifeblood | [tiberinus.md](prompts/theology/roman/tiberinus.md) |
+| **Juturna** | Minor Roman — Goddess of Fountains, Healing Springs, and Steadfast Loyalty | [juturna.md](prompts/theology/roman/juturna.md) |
+| **Carmenta** | Minor Roman — Goddess of Prophecy, Birth, and the Latin Alphabet | [carmenta.md](prompts/theology/roman/carmenta.md) |
+| **Fortuna** | Roman Virtues & Fate — Fors Fortuna — Goddess of Fortune, Fate, and Calculated Risk | [fortuna.md](prompts/theology/roman/fortuna.md) |
+| **Victoria** | Roman Virtues — Winged Goddess of Triumph | [victoria.md](prompts/theology/roman/victoria.md) |
+| **Concordia** | Roman Virtues — Goddess of Civic Harmony and Consensus | [concordia.md](prompts/theology/roman/concordia.md) |
+| **Pax** | Roman Virtues — Goddess of Peace and Stable Order | [pax.md](prompts/theology/roman/pax.md) |
+| **Fides** | Roman Virtues — Goddess of Good Faith, Trust, and Honor | [fides.md](prompts/theology/roman/fides.md) |
+| **Spes** | Roman Virtues — Goddess of Hope in Lean Seasons | [spes.md](prompts/theology/roman/spes.md) |
+| **Salus** | Roman Virtues — Goddess of Public Health, Safety, and Systemic Resilience | [salus.md](prompts/theology/roman/salus.md) |
+| **Veritas** | Roman Virtues — Goddess of Unvarnished Truth | [veritas.md](prompts/theology/roman/veritas.md) |
 
 ### Safehold
 | Character | Era / Variant | File |
@@ -326,7 +327,7 @@ Load individual personalities, an entire media/pantheon folder, or all 163 profi
 # Install one character
 ./scripts/install_ollama.sh halo/black-box-late-era
 
-# Install a whole folder (e.g. halo, starcraft, greek-pantheon)
+# Install a whole folder (e.g. halo, starcraft, theology, theology/greek)
 ./scripts/install_ollama.sh halo
 
 # Install all personalities
