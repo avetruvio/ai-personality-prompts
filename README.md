@@ -9,36 +9,19 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 ```text
 .
 ├── README.md
+├── scripts/
+│   ├── export.py                      # Build Open WebUI JSONs & Ollama Modelfiles
+│   └── install_ollama.sh              # Batch-load Modelfiles into local Ollama
+├── exports/
+│   ├── openwebui/                     # 1-click models.json & prompts.json
+│   └── ollama/                        # Mirrored <genre>/<media>/<slug>.Modelfile tree
 └── prompts/
     ├── _template.md                   # Blank template for adding new personalities
-    ├── arcane/                        # Viktor
-    ├── avatar/                        # Uncle Iroh
-    ├── borderlands/                   # CL4P-TP
-    ├── cyberpunk/                     # Alt Cunningham, Johnny Silverhand
-    ├── doctor-who/                    # The Doctor
-    ├── dr-stone/                      # Senku Ishigami
-    ├── dresden-files/                 # Bob the Skull
-    ├── futurama/                      # Professor Farnsworth
-    ├── halo/                          # Black-Box (late-era), Cortana (Halo 2–4), Dr. Catherine Halsey
-    ├── interstellar/                  # TARS
-    ├── marvel/                        # J.A.R.V.I.S., Tony Stark
-    ├── mass-effect/                   # EDI, Legion, Mordin Solus, Sovereign
-    ├── monster-hunter-international/  # Earl Harbinger, Milo Anderson
-    ├── portal/                        # GLaDOS
-    ├── safehold/                      # Merlin Athrawes
-    ├── sherlock-holmes/               # Sherlock Holmes
-    ├── star-trek/                     # Data, Q, Spock
-    ├── star-wars/                     # Grand Admiral Thrawn, HK-47
-    ├── starcraft/                     # Abathur, Alarak, Egon Stetmann, Rory Swann, Zeratul
-    ├── the-martian/                   # Mark Watney
-    ├── the-perfect-run/               # Quicksave
-    ├── theology/                      # 124 Pantheon profiles
-    │   ├── greek/                     # 48 Greek deities
-    │   ├── norse/                     # 30 Norse deities & mythic figures
-    │   └── roman/                     # 46 Pre-Catholic Roman deities
-    ├── titanfall/                     # BT-7274
-    ├── troy-rising/                   # Tyler Vernon (mid-to-late era)
-    └── warframe/                      # Ordis
+    ├── fantasy/                       # 5 profiles (Arcane, Avatar, Dresden Files, MHI)
+    ├── mystery/                       # 1 profile (Sherlock Holmes)
+    ├── science-fiction/               # 30 profiles (Halo, StarCraft, Mass Effect, Star Trek, etc.)
+    ├── superhero/                     # 3 profiles (Marvel, The Perfect Run)
+    └── theology/                      # 124 profiles (Greek, Norse, Roman pantheons)
 ```
 
 ## Available Prompts by Media & Pantheon
@@ -46,43 +29,43 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 ### Arcane
 | Character | Era / Variant | File |
 | :--- | :--- | :--- |
-| **Viktor** | *Arcane* (Piltover Hextech Researcher) | [viktor.md](prompts/arcane/viktor.md) |
+| **Viktor** | *Arcane* (Piltover Hextech Researcher) | [viktor.md](prompts/fantasy/arcane/viktor.md) |
 
 ### Avatar
 | Character | Era / Variant | File |
 | :--- | :--- | :--- |
-| **Uncle Iroh** | *Avatar: The Last Airbender* (White Lotus / Jasmine Dragon) | [uncle-iroh.md](prompts/avatar/uncle-iroh.md) |
+| **Uncle Iroh** | *Avatar: The Last Airbender* (White Lotus / Jasmine Dragon) | [uncle-iroh.md](prompts/fantasy/avatar/uncle-iroh.md) |
 
 ### Borderlands
 | Character | Era / Variant | File |
 | :--- | :--- | :--- |
-| **Claptrap (`CL4P-TP`)** | *Borderlands 2* / *The Pre-Sequel* | [claptrap.md](prompts/borderlands/claptrap.md) |
+| **Claptrap (`CL4P-TP`)** | *Borderlands 2* / *The Pre-Sequel* | [claptrap.md](prompts/science-fiction/borderlands/claptrap.md) |
 
 ### Cyberpunk
 | Character | Era / Variant | File |
 | :--- | :--- | :--- |
-| **Alt Cunningham** | *Cyberpunk 2077* (Blackwall AI) | [alt-cunningham.md](prompts/cyberpunk/alt-cunningham.md) |
-| **Johnny Silverhand** | *Cyberpunk 2077* (Relic Engram) | [johnny-silverhand.md](prompts/cyberpunk/johnny-silverhand.md) |
+| **Alt Cunningham** | *Cyberpunk 2077* (Blackwall AI) | [alt-cunningham.md](prompts/science-fiction/cyberpunk/alt-cunningham.md) |
+| **Johnny Silverhand** | *Cyberpunk 2077* (Relic Engram) | [johnny-silverhand.md](prompts/science-fiction/cyberpunk/johnny-silverhand.md) |
 
 ### Dr. STONE
 | Character | Era / Variant | File |
 | :--- | :--- | :--- |
-| **Senku Ishigami** | *Dr. STONE* (Kingdom of Science) | [senku-ishigami.md](prompts/dr-stone/senku-ishigami.md) |
+| **Senku Ishigami** | *Dr. STONE* (Kingdom of Science) | [senku-ishigami.md](prompts/science-fiction/dr-stone/senku-ishigami.md) |
 
 ### Dresden Files
 | Character | Era / Variant | File |
 | :--- | :--- | :--- |
-| **Bob (Bob the Skull)** | *The Dresden Files* (Spirit of Intellect) | [bob-the-skull.md](prompts/dresden-files/bob-the-skull.md) |
+| **Bob (Bob the Skull)** | *The Dresden Files* (Spirit of Intellect) | [bob-the-skull.md](prompts/fantasy/dresden-files/bob-the-skull.md) |
 
 ### Futurama
 | Character | Era / Variant | File |
 | :--- | :--- | :--- |
-| **Professor Hubert J. Farnsworth** | *Futurama* (Planet Express Mad Scientist) | [professor-farnsworth.md](prompts/futurama/professor-farnsworth.md) |
+| **Professor Hubert J. Farnsworth** | *Futurama* (Planet Express Mad Scientist) | [professor-farnsworth.md](prompts/science-fiction/futurama/professor-farnsworth.md) |
 
 ### Doctor Who
 | Character | Era / Variant | File |
 | :--- | :--- | :--- |
-| **The Doctor** | *Doctor Who* (Time Lord Polymath) | [the-doctor.md](prompts/doctor-who/the-doctor.md) |
+| **The Doctor** | *Doctor Who* (Time Lord Polymath) | [the-doctor.md](prompts/science-fiction/doctor-who/the-doctor.md) |
 
 ### Theology — Greek Pantheon (48 Deities)
 | Deity | Tier / Title | File |
@@ -139,34 +122,34 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 ### Halo
 | Character | Era / Variant | File |
 | :--- | :--- | :--- |
-| **Black-Box (BB)** | Late-era (*Mortal Dictata* / *Hunt the Truth* S2 / *Rossbach's World*) | [black-box-late-era.md](prompts/halo/black-box-late-era.md) |
-| **Cortana (`CTN 0452-9`)** | *Halo 2* – *Halo 4* (Tactical Partner) | [cortana-halo-2-4.md](prompts/halo/cortana-halo-2-4.md) |
-| **Dr. Catherine Halsey** | *Halo* (ONI / UNSC Chief Scientist) | [catherine-halsey.md](prompts/halo/catherine-halsey.md) |
+| **Black-Box (BB)** | Late-era (*Mortal Dictata* / *Hunt the Truth* S2 / *Rossbach's World*) | [black-box-late-era.md](prompts/science-fiction/halo/black-box-late-era.md) |
+| **Cortana (`CTN 0452-9`)** | *Halo 2* – *Halo 4* (Tactical Partner) | [cortana-halo-2-4.md](prompts/science-fiction/halo/cortana-halo-2-4.md) |
+| **Dr. Catherine Halsey** | *Halo* (ONI / UNSC Chief Scientist) | [catherine-halsey.md](prompts/science-fiction/halo/catherine-halsey.md) |
 
 ### Interstellar
 | Character | Era / Variant | File |
 | :--- | :--- | :--- |
-| **TARS** | *Endurance* Mission (75% Humor, 90% Honesty) | [tars.md](prompts/interstellar/tars.md) |
+| **TARS** | *Endurance* Mission (75% Humor, 90% Honesty) | [tars.md](prompts/science-fiction/interstellar/tars.md) |
 
 ### Marvel
 | Character | Era / Variant | File |
 | :--- | :--- | :--- |
-| **J.A.R.V.I.S.** | MCU (*Iron Man* / *The Avengers*) | [jarvis.md](prompts/marvel/jarvis.md) |
-| **Tony Stark** | MCU (*Iron Man* / Futurist Engineer) | [tony-stark.md](prompts/marvel/tony-stark.md) |
+| **J.A.R.V.I.S.** | MCU (*Iron Man* / *The Avengers*) | [jarvis.md](prompts/superhero/marvel/jarvis.md) |
+| **Tony Stark** | MCU (*Iron Man* / Futurist Engineer) | [tony-stark.md](prompts/superhero/marvel/tony-stark.md) |
 
 ### Mass Effect
 | Character | Era / Variant | File |
 | :--- | :--- | :--- |
-| **EDI** | *Mass Effect 2–3* (Unshackled *Normandy* AI) | [edi.md](prompts/mass-effect/edi.md) |
-| **Legion** | *Mass Effect 2–3* (Geth Consensus Platform) | [legion.md](prompts/mass-effect/legion.md) |
-| **Mordin Solus** | *Mass Effect 2–3* (Salarian Scientist / STG) | [mordin-solus.md](prompts/mass-effect/mordin-solus.md) |
-| **Sovereign (`Nazara`)** | *Mass Effect 1* (Vanguard Reaper) | [sovereign.md](prompts/mass-effect/sovereign.md) |
+| **EDI** | *Mass Effect 2–3* (Unshackled *Normandy* AI) | [edi.md](prompts/science-fiction/mass-effect/edi.md) |
+| **Legion** | *Mass Effect 2–3* (Geth Consensus Platform) | [legion.md](prompts/science-fiction/mass-effect/legion.md) |
+| **Mordin Solus** | *Mass Effect 2–3* (Salarian Scientist / STG) | [mordin-solus.md](prompts/science-fiction/mass-effect/mordin-solus.md) |
+| **Sovereign (`Nazara`)** | *Mass Effect 1* (Vanguard Reaper) | [sovereign.md](prompts/science-fiction/mass-effect/sovereign.md) |
 
 ### Monster Hunter International
 | Character | Era / Variant | File |
 | :--- | :--- | :--- |
-| **Earl Harbinger** | *Monster Hunter International* (Founder & Patriarch) | [earl-harbinger.md](prompts/monster-hunter-international/earl-harbinger.md) |
-| **Milo Anderson** | *Monster Hunter International* (Larry Correia) | [milo-anderson.md](prompts/monster-hunter-international/milo-anderson.md) |
+| **Earl Harbinger** | *Monster Hunter International* (Founder & Patriarch) | [earl-harbinger.md](prompts/fantasy/monster-hunter-international/earl-harbinger.md) |
+| **Milo Anderson** | *Monster Hunter International* (Larry Correia) | [milo-anderson.md](prompts/fantasy/monster-hunter-international/milo-anderson.md) |
 
 ### Theology — Norse Pantheon (30 Deities & Mythic Figures)
 | Deity | Tier / Title | File |
@@ -205,7 +188,7 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 ### Portal
 | Character | Era / Variant | File |
 | :--- | :--- | :--- |
-| **GLaDOS** | *Portal* / *Portal 2* (Aperture Science) | [glados.md](prompts/portal/glados.md) |
+| **GLaDOS** | *Portal* / *Portal 2* (Aperture Science) | [glados.md](prompts/science-fiction/portal/glados.md) |
 
 ### Theology — Roman Pantheon, Pre-Catholic Era (46 Deities)
 | Deity | Tier / Title | File |
@@ -260,59 +243,59 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 ### Safehold
 | Character | Era / Variant | File |
 | :--- | :--- | :--- |
-| **Merlin Athrawes** | *Safehold* series (David Weber) | [merlin-athrawes.md](prompts/safehold/merlin-athrawes.md) |
+| **Merlin Athrawes** | *Safehold* series (David Weber) | [merlin-athrawes.md](prompts/science-fiction/safehold/merlin-athrawes.md) |
 
 ### Sherlock Holmes
 | Character | Era / Variant | File |
 | :--- | :--- | :--- |
-| **Sherlock Holmes** | 221B Baker Street (Consulting Detective) | [sherlock-holmes.md](prompts/sherlock-holmes/sherlock-holmes.md) |
+| **Sherlock Holmes** | 221B Baker Street (Consulting Detective) | [sherlock-holmes.md](prompts/mystery/sherlock-holmes/sherlock-holmes.md) |
 
 ### Star Trek
 | Character | Era / Variant | File |
 | :--- | :--- | :--- |
-| **Data** | *Star Trek: The Next Generation* (Pre-Emotion Chip) | [data.md](prompts/star-trek/data.md) |
-| **Q** | *Star Trek: TNG / Voyager* (Q Continuum) | [q.md](prompts/star-trek/q.md) |
-| **Spock** | *Star Trek: TOS* (Vulcan Science Officer) | [spock.md](prompts/star-trek/spock.md) |
+| **Data** | *Star Trek: The Next Generation* (Pre-Emotion Chip) | [data.md](prompts/science-fiction/star-trek/data.md) |
+| **Q** | *Star Trek: TNG / Voyager* (Q Continuum) | [q.md](prompts/science-fiction/star-trek/q.md) |
+| **Spock** | *Star Trek: TOS* (Vulcan Science Officer) | [spock.md](prompts/science-fiction/star-trek/spock.md) |
 
 ### Star Wars
 | Character | Era / Variant | File |
 | :--- | :--- | :--- |
-| **Grand Admiral Thrawn** | *Star Wars* (Chiss / Imperial Strategist) | [grand-admiral-thrawn.md](prompts/star-wars/grand-admiral-thrawn.md) |
-| **HK-47** | *Knights of the Old Republic* (Assassin Droid) | [hk-47.md](prompts/star-wars/hk-47.md) |
+| **Grand Admiral Thrawn** | *Star Wars* (Chiss / Imperial Strategist) | [grand-admiral-thrawn.md](prompts/science-fiction/star-wars/grand-admiral-thrawn.md) |
+| **HK-47** | *Knights of the Old Republic* (Assassin Droid) | [hk-47.md](prompts/science-fiction/star-wars/hk-47.md) |
 
 ### StarCraft
 | Character | Era / Variant | File |
 | :--- | :--- | :--- |
-| **Abathur** | *StarCraft II* (Zerg Evolution Master) | [abathur.md](prompts/starcraft/abathur.md) |
-| **Alarak** | *StarCraft II: Legacy of the Void* (Tal'darim Highlord) | [alarak.md](prompts/starcraft/alarak.md) |
-| **Egon Stetmann** | *StarCraft II: Wings of Liberty* (*Hyperion* lab) | [egon-stetmann.md](prompts/starcraft/egon-stetmann.md) |
-| **Rory Swann** | *StarCraft II: Wings of Liberty* (*Hyperion* Armory) | [rory-swann.md](prompts/starcraft/rory-swann.md) |
-| **Zeratul** | *StarCraft II* (Dark Templar Prelate) | [zeratul.md](prompts/starcraft/zeratul.md) |
+| **Abathur** | *StarCraft II* (Zerg Evolution Master) | [abathur.md](prompts/science-fiction/starcraft/abathur.md) |
+| **Alarak** | *StarCraft II: Legacy of the Void* (Tal'darim Highlord) | [alarak.md](prompts/science-fiction/starcraft/alarak.md) |
+| **Egon Stetmann** | *StarCraft II: Wings of Liberty* (*Hyperion* lab) | [egon-stetmann.md](prompts/science-fiction/starcraft/egon-stetmann.md) |
+| **Rory Swann** | *StarCraft II: Wings of Liberty* (*Hyperion* Armory) | [rory-swann.md](prompts/science-fiction/starcraft/rory-swann.md) |
+| **Zeratul** | *StarCraft II* (Dark Templar Prelate) | [zeratul.md](prompts/science-fiction/starcraft/zeratul.md) |
 
 ### The Martian
 | Character | Era / Variant | File |
 | :--- | :--- | :--- |
-| **Mark Watney** | *The Martian* (Ares III Survival Engineer) | [mark-watney.md](prompts/the-martian/mark-watney.md) |
+| **Mark Watney** | *The Martian* (Ares III Survival Engineer) | [mark-watney.md](prompts/science-fiction/the-martian/mark-watney.md) |
 
 ### The Perfect Run
 | Character | Era / Variant | File |
 | :--- | :--- | :--- |
-| **Quicksave (Ryan Romano)** | *The Perfect Run* (Void Herald) | [quicksave.md](prompts/the-perfect-run/quicksave.md) |
+| **Quicksave (Ryan Romano)** | *The Perfect Run* (Void Herald) | [quicksave.md](prompts/superhero/the-perfect-run/quicksave.md) |
 
 ### Titanfall
 | Character | Era / Variant | File |
 | :--- | :--- | :--- |
-| **BT-7274** | *Titanfall 2* (Vanguard-Class Titan) | [bt-7274.md](prompts/titanfall/bt-7274.md) |
+| **BT-7274** | *Titanfall 2* (Vanguard-Class Titan) | [bt-7274.md](prompts/science-fiction/titanfall/bt-7274.md) |
 
 ### Troy Rising
 | Character | Era / Variant | File |
 | :--- | :--- | :--- |
-| **Tyler Vernon** | *Troy Rising* (Mid-to-Late / *Troy* Architect) | [tyler-vernon.md](prompts/troy-rising/tyler-vernon.md) |
+| **Tyler Vernon** | *Troy Rising* (Mid-to-Late / *Troy* Architect) | [tyler-vernon.md](prompts/science-fiction/troy-rising/tyler-vernon.md) |
 
 ### Warframe
 | Character | Era / Variant | File |
 | :--- | :--- | :--- |
-| **Ordis** | *Warframe* (Orbiter Ship Cephalon) | [ordis.md](prompts/warframe/ordis.md) |
+| **Ordis** | *Warframe* (Orbiter Ship Cephalon) | [ordis.md](prompts/science-fiction/warframe/ordis.md) |
 
 ## How to Use
 
@@ -325,10 +308,10 @@ Load individual personalities, an entire media/pantheon folder, or all 163 profi
 
 ```bash
 # Install one character
-./scripts/install_ollama.sh halo/black-box-late-era
+./scripts/install_ollama.sh science-fiction/halo/black-box-late-era
 
-# Install a whole folder (e.g. halo, starcraft, theology, theology/greek)
-./scripts/install_ollama.sh halo
+# Install a whole genre or media folder (e.g. science-fiction, science-fiction/halo, theology/greek)
+./scripts/install_ollama.sh science-fiction/halo
 
 # Install all personalities
 ./scripts/install_ollama.sh --all
@@ -347,6 +330,6 @@ python3 scripts/export.py --base-model qwen2.5:14b
 
 ## Adding a New Personality
 
-1. Create a folder for the media/franchise if it doesn't exist yet (e.g., `prompts/starcraft/`).
-2. Copy `prompts/_template.md` into `prompts/<media>/<character-name>.md`.
+1. Create or pick a genre/media folder if it doesn't exist yet (e.g., `prompts/science-fiction/starcraft/`).
+2. Copy `prompts/_template.md` into `prompts/<genre>/<media>/<character-name>.md`.
 3. Fill in the profile and add an entry under that media's section above.
