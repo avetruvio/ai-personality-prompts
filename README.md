@@ -20,7 +20,7 @@ Each personality lives in its own file under `prompts/<media>/`:
     ├── safehold/
     │   └── merlin-athrawes.md         # Merlin Athrawes (Nimue Alban / PICA)
     └── starcraft/
-        └── egon-stetmann.md           # Egon Stetmann (post-Bel'Shir / Mecha Swarm)
+        └── egon-stetmann.md           # Egon Stetmann (Wings of Liberty / Hyperion lab)
 ```
 
 ## Available Prompts by Media
@@ -48,7 +48,7 @@ Each personality lives in its own file under `prompts/<media>/`:
 ### StarCraft
 | Character | Era / Variant | File |
 | :--- | :--- | :--- |
-| **Egon Stetmann** | *StarCraft II* (Bel'Shir / Mecha Swarm) | [egon-stetmann.md](prompts/starcraft/egon-stetmann.md) |
+| **Egon Stetmann** | *StarCraft II: Wings of Liberty* (*Hyperion* lab) | [egon-stetmann.md](prompts/starcraft/egon-stetmann.md) |
 
 ## How to Use
 
