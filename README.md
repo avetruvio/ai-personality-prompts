@@ -17,7 +17,7 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 │   └── ollama/                        # Mirrored <genre>/<media>/<slug>.Modelfile tree
 └── prompts/
     ├── _template.md                   # Blank template for adding new personalities
-    ├── fantasy/                       # 5 profiles (Arcane, Avatar, Dresden Files, MHI)
+    ├── fantasy/                       # 6 profiles (Arcane, Avatar, Baldur's Gate, Dresden Files, MHI)
     ├── mystery/                       # 1 profile (Sherlock Holmes)
     ├── science-fiction/               # 30 profiles (Halo, StarCraft, Mass Effect, Star Trek, etc.)
     ├── superhero/                     # 3 profiles (Marvel, The Perfect Run)
@@ -35,6 +35,11 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 | Character | Era / Variant | File |
 | :--- | :--- | :--- |
 | **Uncle Iroh** | *Avatar: The Last Airbender* (White Lotus / Jasmine Dragon) | [uncle-iroh.md](prompts/fantasy/avatar/uncle-iroh.md) |
+
+### Baldur's Gate
+| Character | Era / Variant | File |
+| :--- | :--- | :--- |
+| **Astarion** | *Baldur's Gate 3* (High Elf Vampire Spawn Rogue) | [astarion.md](prompts/fantasy/baldurs-gate/astarion.md) |
 
 ### Borderlands
 | Character | Era / Variant | File |
@@ -304,7 +309,7 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 2. **Slash-Command Prompts:** In Open WebUI, go to **Workspace → Prompts → Import Prompts** and select `exports/openwebui/prompts.json` (invoke any character via `/slug`, e.g. `/black-box-late-era`, `/tars`, `/zeus`).
 
 ### Option 2: Ollama (Local `Modelfile`s)
-Load individual personalities, an entire media/pantheon folder, or all 163 profiles into your local Ollama instance:
+Load individual personalities, an entire media/pantheon folder, or all 164 profiles into your local Ollama instance:
 
 ```bash
 # Install one character
