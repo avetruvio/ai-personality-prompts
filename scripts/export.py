@@ -1,0 +1,129 @@
+#!/usr/bin/env python3
+"""Export personality profiles from prompts/**/*.md to Open WebUI and Ollama formats."""
+
+from __future__ import annotations
+
+import argparse
+import json
+import re
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+PROMPTS_DIR = ROOT / "prompts"
+EXPORTS_DIR = ROOT / "exports"
+
+TITLE_RE = re.compile(r"^#\s+(.+)$", re.MULTILINE)
+ARCHETYPE_RE = re.compile(r"^\s*[-*]\s*\*\*Archetype:\*\*\s*(.+)$", re.MULTILINE)
+PROMPT_RE = re.compile(
+    r"##\s*5\.\s*Ready-to-Use System Prompt\s*```text\s*\n(.*?)\n```",
+    re.DOTALL,
+)
+
+
+def parse_profile(path: Path) -> dict | None:
+    text = path.read_text(encoding="utf-8")
+    title_m = TITLE_RE.search(text)
+    prompt_m = PROMPT_RE.search(text)
+    if not title_m or not prompt_m:
+        return None
+
+    archetype_m = ARCHETYPE_RE.search(text)
+    media = path.parent.name
+    slug = path.stem
+    name = title_m.group(1).strip()
+    description = archetype_m.group(1).strip() if archetype_m else f"{name} ({media})"
+    system_prompt = prompt_m.group(1).strip()
+
+    return {
+        "media": media,
+        "slug": slug,
+        "name": name,
+        "description": description,
+        "system_prompt": system_prompt,
+    }
+
+
+def format_media_label(media: str) -> str:
+    return media.replace("-", " ").title()
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description="Export prompts for Open WebUI and Ollama.")
+    parser.add_argument(
+        "--base-model",
+        default="llama3.1:8b",
+        help="Base Ollama model ID for Open WebUI models.json and Modelfiles (default: llama3.1:8b)",
+    )
+    args = parser.parse_args()
+
+    profiles = []
+    skipped = []
+    for md_file in sorted(PROMPTS_DIR.rglob("*.md")):
+        if md_file.name.startswith("_"):
+            continue
+        parsed = parse_profile(md_file)
+        if parsed:
+            profiles.append(parsed)
+        else:
+            skipped.append(md_file.relative_to(ROOT))
+
+    if skipped:
+        raise RuntimeError(f"Failed to parse profiles: {skipped}")
+
+    # 1. Open WebUI Prompts JSON
+    openwebui_dir = EXPORTS_DIR / "openwebui"
+    openwebui_dir.mkdir(parents=True, exist_ok=True)
+
+    prompts_json = [
+        {
+            "command": f"/{p['slug']}",
+            "title": f"{p['name']} ({format_media_label(p['media'])})",
+            "content": p["system_prompt"],
+        }
+        for p in profiles
+    ]
+    (openwebui_dir / "prompts.json").write_text(
+        json.dumps(prompts_json, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
+    )
+
+    # 2. Open WebUI Models JSON
+    models_json = [
+        {
+            "id": p["slug"],
+            "base_model_id": args.base_model,
+            "name": f"{p['name']} ({format_media_label(p['media'])})",
+            "meta": {
+                "description": p["description"],
+                "tags": [{"name": p["media"]}],
+            },
+            "params": {
+                "system": p["system_prompt"],
+            },
+            "is_active": True,
+        }
+        for p in profiles
+    ]
+    (openwebui_dir / "models.json").write_text(
+        json.dumps(models_json, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
+    )
+
+    # 3. Ollama Modelfiles
+    ollama_dir = EXPORTS_DIR / "ollama"
+    for p in profiles:
+        target_dir = ollama_dir / p["media"]
+        target_dir.mkdir(parents=True, exist_ok=True)
+        escaped_system = p["system_prompt"].replace('"""', '\\"\\"\\"')
+        modelfile = (
+            f"FROM {args.base_model}\n\n"
+            f'SYSTEM """\n{escaped_system}\n"""\n'
+        )
+        (target_dir / f"{p['slug']}.Modelfile").write_text(modelfile, encoding="utf-8")
+
+    print(
+        f"Exported {len(profiles)} profiles "
+        f"(base model: {args.base_model}) to {EXPORTS_DIR.relative_to(ROOT)}/"
+    )
+
+
+if __name__ == "__main__":
+    main()

@@ -212,9 +212,34 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 
 ## How to Use
 
+### Option 1: Open WebUI (1-Click Import)
+1. **Model Presets:** In Open WebUI, go to **Workspace → Models → Import Models** and select `exports/openwebui/models.json`.
+2. **Slash-Command Prompts:** In Open WebUI, go to **Workspace → Prompts → Import Prompts** and select `exports/openwebui/prompts.json` (invoke any character via `/slug`, e.g. `/black-box-late-era`, `/tars`, `/zeus`).
+
+### Option 2: Ollama (Local `Modelfile`s)
+Load individual personalities, an entire media/pantheon folder, or all 115 profiles into your local Ollama instance:
+
+```bash
+# Install one character
+./scripts/install_ollama.sh halo/black-box-late-era
+
+# Install a whole folder (e.g. halo, starcraft, greek-pantheon)
+./scripts/install_ollama.sh halo
+
+# Install all personalities
+./scripts/install_ollama.sh --all
+```
+
+### Changing the Base Model
+By default, exports target `llama3.1:8b`. To rebuild all Open WebUI JSON files and Ollama `Modelfile`s for another local model:
+
+```bash
+python3 scripts/export.py --base-model qwen2.5:14b
+```
+
+### Option 3: Manual Copy-Paste
 1. Browse `prompts/<media>/` and open a character file.
-2. Copy the **Ready-to-Use System Prompt** block.
-3. Paste it into your model's System Prompt, Custom Instructions, or agent configuration.
+2. Copy the **Ready-to-Use System Prompt** block into any LLM or agent.
 
 ## Adding a New Personality
 
