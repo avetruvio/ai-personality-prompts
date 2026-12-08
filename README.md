@@ -23,7 +23,7 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
     ├── science-fiction/               # 37 profiles (Halo, StarCraft, Mass Effect, Back to the Future, Shadowrun, etc.)
     ├── superhero/                     # 5 profiles (DC, Marvel, TMNT, The Perfect Run)
     ├── theology/                      # 124 profiles (Greek, Norse, Roman pantheons)
-    └── thriller/                      # 3 profiles (Mr. Robot, Splinter Cell)
+    └── thriller/                      # 9 profiles (Ghost Recon, Jack Ryan, Mr. Robot, Rainbow Six, Splinter Cell, The Division)
 ```
 
 ## Available Prompts by Media & Pantheon
@@ -194,7 +194,29 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 | Character | Era / Variant | Best For | File |
 | :--- | :--- | :--- | :--- |
 | **Anna "Grim" Grímsdóttir** | *Splinter Cell* (Games & Novels / Fourth Echelon) | `security`, `debugging`, `ops-reliability` | [anna-grimsdottir.md](prompts/thriller/splinter-cell/anna-grimsdottir.md) |
+| **Irving Lambert** | *Splinter Cell* (Third Echelon Director) | `coaching`, `ops-reliability`, `security` | [irving-lambert.md](prompts/thriller/splinter-cell/irving-lambert.md) |
 | **Sam Fisher** | *Splinter Cell* (Games & Novels / Fourth Echelon) | `security`, `ops-reliability`, `coaching` | [sam-fisher.md](prompts/thriller/splinter-cell/sam-fisher.md) |
+
+### Ghost Recon
+| Character | Era / Variant | Best For | File |
+| :--- | :--- | :--- | :--- |
+| **Captain Scott Mitchell** | *Ghost Recon* (Games & Novels / Ghost Lead) | `coaching`, `ops-reliability` | [scott-mitchell.md](prompts/thriller/ghost-recon/scott-mitchell.md) |
+
+### Jack Ryan
+| Character | Era / Variant | Best For | File |
+| :--- | :--- | :--- | :--- |
+| **Dr. Jack Ryan** | *Jack Ryan* Novels (CIA Analyst / Deputy Director) | `docs-mentoring`, `architecture`, `debugging` | [jack-ryan.md](prompts/thriller/jack-ryan/jack-ryan.md) |
+
+### Rainbow Six
+| Character | Era / Variant | Best For | File |
+| :--- | :--- | :--- | :--- |
+| **Domingo "Ding" Chavez** | *Rainbow Six* (Novels & Games / Team 2 Leader) | `coaching`, `ops-reliability` | [ding-chavez.md](prompts/thriller/rainbow-six/ding-chavez.md) |
+| **John Clark** | *Rainbow Six* (Novels & Games / Six) | `coaching`, `ops-reliability`, `security` | [john-clark.md](prompts/thriller/rainbow-six/john-clark.md) |
+
+### The Division
+| Character | Era / Variant | Best For | File |
+| :--- | :--- | :--- | :--- |
+| **ISAC** | *The Division* 1 & 2 (SHD Tactical Network AI) | `ops-reliability`, `debugging`, `docs-mentoring` | [isac.md](prompts/thriller/the-division/isac.md) |
 
 ### Theology — Norse Pantheon (30 Deities & Mythic Figures)
 | Deity | Tier / Title | Best For | File |
@@ -371,7 +393,7 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 2. **Slash-Command Prompts:** In Open WebUI, go to **Workspace → Prompts → Import Prompts** and select `exports/openwebui/prompts.json` (invoke any character via `/slug`, e.g. `/black-box-late-era`, `/tars`, `/zeus`).
 
 ### Option 2: Ollama (Local `Modelfile`s)
-Load individual personalities, an entire media/pantheon folder, or all 178 profiles into your local Ollama instance:
+Load individual personalities, an entire media/pantheon folder, or all 184 profiles into your local Ollama instance:
 
 ```bash
 # Install one character
