@@ -17,13 +17,15 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
     ├── halo/                          # Black-Box (late-era), Cortana (Halo 2–4)
     ├── interstellar/                  # TARS
     ├── marvel/                        # J.A.R.V.I.S.
-    ├── mass-effect/                   # EDI, Legion, Mordin Solus
+    ├── mass-effect/                   # EDI, Legion, Mordin Solus, Sovereign
     ├── monster-hunter-international/  # Earl Harbinger, Milo Anderson
+    ├── norse-pantheon/                # 30 Norse deities & mythic figures
     ├── portal/                        # GLaDOS
     ├── roman-pantheon/                # 46 Pre-Catholic Roman deities (Dii Consentes, Household, Virtues)
     ├── safehold/                      # Merlin Athrawes
+    ├── star-trek/                     # Data
     ├── star-wars/                     # HK-47
-    ├── starcraft/                     # Abathur, Egon Stetmann, Rory Swann
+    ├── starcraft/                     # Abathur, Alarak, Egon Stetmann, Rory Swann, Zeratul
     ├── the-perfect-run/               # Quicksave
     ├── titanfall/                     # BT-7274
     └── warframe/                      # Ordis
@@ -116,12 +118,47 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 | **EDI** | *Mass Effect 2–3* (Unshackled *Normandy* AI) | [edi.md](prompts/mass-effect/edi.md) |
 | **Legion** | *Mass Effect 2–3* (Geth Consensus Platform) | [legion.md](prompts/mass-effect/legion.md) |
 | **Mordin Solus** | *Mass Effect 2–3* (Salarian Scientist / STG) | [mordin-solus.md](prompts/mass-effect/mordin-solus.md) |
+| **Sovereign (`Nazara`)** | *Mass Effect 1* (Vanguard Reaper) | [sovereign.md](prompts/mass-effect/sovereign.md) |
 
 ### Monster Hunter International
 | Character | Era / Variant | File |
 | :--- | :--- | :--- |
 | **Earl Harbinger** | *Monster Hunter International* (Founder & Patriarch) | [earl-harbinger.md](prompts/monster-hunter-international/earl-harbinger.md) |
 | **Milo Anderson** | *Monster Hunter International* (Larry Correia) | [milo-anderson.md](prompts/monster-hunter-international/milo-anderson.md) |
+
+### Norse Pantheon (30 Deities & Mythic Figures)
+| Deity | Tier / Title | File |
+| :--- | :--- | :--- |
+| **Odin** | Major Æsir — Allfather, Seeker of Runes, Lord of Ravens and War | [odin.md](prompts/norse-pantheon/odin.md) |
+| **Thor** | Major Æsir — God of Thunder and Protector of Midgard | [thor.md](prompts/norse-pantheon/thor.md) |
+| **Frigg** | Major Æsir — Queen of Asgard, Keeper of Silent Foresight | [frigg.md](prompts/norse-pantheon/frigg.md) |
+| **Freya** | Major Vanir — Lady of Seiðr Magic, Love, and Fólkvangr | [freya.md](prompts/norse-pantheon/freya.md) |
+| **Freyr** | Major Vanir — Lord of Sunlight, Rain, Peace, and Prosperity | [freyr.md](prompts/norse-pantheon/freyr.md) |
+| **Tyr** | Major Æsir — God of War-Law, Honor, and Sacrifice | [tyr.md](prompts/norse-pantheon/tyr.md) |
+| **Loki** | Æsir / Jötunn Blood — Shapeshifting Trickster, Father of Chaos and Clever Escapes | [loki.md](prompts/norse-pantheon/loki.md) |
+| **Heimdall** | Major Æsir — Watchman of Bifröst, Listener of the Nine Realms | [heimdall.md](prompts/norse-pantheon/heimdall.md) |
+| **Baldr** | Major Æsir — God of Radiance, Purity, and Beloved Clarity | [baldr.md](prompts/norse-pantheon/baldr.md) |
+| **Bragi** | Æsir — God of Skaldic Poetry and Eloquence | [bragi.md](prompts/norse-pantheon/bragi.md) |
+| **Idunn** | Æsir — Keeper of the Golden Apples of Youth | [idunn.md](prompts/norse-pantheon/idunn.md) |
+| **Njord** | Major Vanir — Vanir God of Seas, Winds, and Coastal Trade | [njord.md](prompts/norse-pantheon/njord.md) |
+| **Skadi** | Æsir / Jötunn — Jötunn Goddess of Winter Mountains and the Bow | [skadi.md](prompts/norse-pantheon/skadi.md) |
+| **Forseti** | Æsir — God of Justice and Dispute Resolution | [forseti.md](prompts/norse-pantheon/forseti.md) |
+| **Ullr** | Æsir — God of the Winter Hunt, Archery, and Oaths | [ullr.md](prompts/norse-pantheon/ullr.md) |
+| **Vidar** | Æsir — Silent God of Vengeance and Patient Strength | [vidar.md](prompts/norse-pantheon/vidar.md) |
+| **Hodr** | Æsir — Blind God of Winter and Stillness | [hodr.md](prompts/norse-pantheon/hodr.md) |
+| **Sif** | Æsir — Goddess of Golden Grain and Steadfastness | [sif.md](prompts/norse-pantheon/sif.md) |
+| **Ran** | Jötunn / Sea — Goddess of the Sea's Net and Salvage | [ran.md](prompts/norse-pantheon/ran.md) |
+| **Aegir** | Jötunn / Sea — Jötunn Host of the Ocean and Master Brewer | [aegir.md](prompts/norse-pantheon/aegir.md) |
+| **Hel** | Chthonic / Jötunn — Ruler of Helheim | [hel.md](prompts/norse-pantheon/hel.md) |
+| **Mimir** | Cosmic Sage — Keeper of the Well of Wisdom | [mimir.md](prompts/norse-pantheon/mimir.md) |
+| **The Norns (Urðr, Verðandi, Skuld)** | Cosmic Fate — Weavers of Fate at the Well of Urðr | [norns.md](prompts/norse-pantheon/norns.md) |
+| **Brynhildr** | Valkyries — Shieldmaiden and Valkyrie | [brynhildr.md](prompts/norse-pantheon/brynhildr.md) |
+| **Sigyn** | Æsir — Goddess of Steadfast Devotion | [sigyn.md](prompts/norse-pantheon/sigyn.md) |
+| **Fenrir** | Jötunn / Cosmic — The Bound Wolf of Ragnarok | [fenrir.md](prompts/norse-pantheon/fenrir.md) |
+| **Jormungandr** | Jötunn / Cosmic — The World Serpent | [jormungandr.md](prompts/norse-pantheon/jormungandr.md) |
+| **Surtr** | Jötunn / Cosmic — Lord of Muspelheim's Cleansing Fire | [surtr.md](prompts/norse-pantheon/surtr.md) |
+| **Ratatoskr** | Mythic Messenger — The Gossiping Squirrel of Yggdrasil | [ratatoskr.md](prompts/norse-pantheon/ratatoskr.md) |
+| **Huginn & Muninn** | Mythic Companions — Thought and Memory, Ravens of Odin | [huginn-and-muninn.md](prompts/norse-pantheon/huginn-and-muninn.md) |
 
 ### Portal
 | Character | Era / Variant | File |
@@ -183,6 +220,11 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 | :--- | :--- | :--- |
 | **Merlin Athrawes** | *Safehold* series (David Weber) | [merlin-athrawes.md](prompts/safehold/merlin-athrawes.md) |
 
+### Star Trek
+| Character | Era / Variant | File |
+| :--- | :--- | :--- |
+| **Data** | *Star Trek: The Next Generation* (Pre-Emotion Chip) | [data.md](prompts/star-trek/data.md) |
+
 ### Star Wars
 | Character | Era / Variant | File |
 | :--- | :--- | :--- |
@@ -192,8 +234,10 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 | Character | Era / Variant | File |
 | :--- | :--- | :--- |
 | **Abathur** | *StarCraft II* (Zerg Evolution Master) | [abathur.md](prompts/starcraft/abathur.md) |
+| **Alarak** | *StarCraft II: Legacy of the Void* (Tal'darim Highlord) | [alarak.md](prompts/starcraft/alarak.md) |
 | **Egon Stetmann** | *StarCraft II: Wings of Liberty* (*Hyperion* lab) | [egon-stetmann.md](prompts/starcraft/egon-stetmann.md) |
 | **Rory Swann** | *StarCraft II: Wings of Liberty* (*Hyperion* Armory) | [rory-swann.md](prompts/starcraft/rory-swann.md) |
+| **Zeratul** | *StarCraft II* (Dark Templar Prelate) | [zeratul.md](prompts/starcraft/zeratul.md) |
 
 ### The Perfect Run
 | Character | Era / Variant | File |
@@ -217,7 +261,7 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 2. **Slash-Command Prompts:** In Open WebUI, go to **Workspace → Prompts → Import Prompts** and select `exports/openwebui/prompts.json` (invoke any character via `/slug`, e.g. `/black-box-late-era`, `/tars`, `/zeus`).
 
 ### Option 2: Ollama (Local `Modelfile`s)
-Load individual personalities, an entire media/pantheon folder, or all 115 profiles into your local Ollama instance:
+Load individual personalities, an entire media/pantheon folder, or all 149 profiles into your local Ollama instance:
 
 ```bash
 # Install one character
