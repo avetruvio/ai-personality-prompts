@@ -20,7 +20,7 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
     ├── fantasy/                       # 7 profiles (Arcane, Avatar, Baldur's Gate, Dresden Files, Kung Fu Panda, MHI)
     ├── historical/                    # 1 profile (Richard Feynman)
     ├── mystery/                       # 1 profile (Sherlock Holmes)
-    ├── science-fiction/               # 39 profiles (Halo, StarCraft, Mass Effect, Dahak, Back to the Future, etc.)
+    ├── science-fiction/               # 52 profiles (Halo, StarCraft, Mass Effect, Dahak, Warframe, etc.)
     ├── superhero/                     # 5 profiles (DC, Marvel, TMNT, The Perfect Run)
     ├── theology/                      # 124 profiles (Greek, Norse, Roman pantheons)
     └── thriller/                      # 9 profiles (Ghost Recon, Jack Ryan, Mr. Robot, Rainbow Six, Splinter Cell, The Division)
@@ -153,8 +153,12 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 | Character | Era / Variant | Best For | File |
 | :--- | :--- | :--- | :--- |
 | **Black-Box (BB)** | Late-era (*Mortal Dictata* / *Hunt the Truth* S2 / *Rossbach's World*) | `architecture`, `security`, `ops-reliability` | [black-box-late-era.md](prompts/science-fiction/halo/black-box-late-era.md) |
+| **Captain Jacob Keyes** | *Halo* (UNSC *Pillar of Autumn*) | `coaching`, `architecture`, `ops-reliability` | [jacob-keyes.md](prompts/science-fiction/halo/jacob-keyes.md) |
 | **Cortana (`CTN 0452-9`)** | *Halo 2* – *Halo 4* (Tactical Partner) | `debugging`, `security`, `ops-reliability` | [cortana-halo-2-4.md](prompts/science-fiction/halo/cortana-halo-2-4.md) |
 | **Dr. Catherine Halsey** | *Halo* (ONI / UNSC Chief Scientist) | `architecture`, `security`, `refactoring` | [catherine-halsey.md](prompts/science-fiction/halo/catherine-halsey.md) |
+| **Admiral Margaret Parangosky** | *Halo* (Veteran CINCONI / "Big Maggie") | `architecture`, `security`, `coaching` | [margaret-parangosky.md](prompts/science-fiction/halo/margaret-parangosky.md) |
+| **Sergeant Major Avery Johnson** | *Halo* (UNSC Marine Corps) | `coaching`, `ops-reliability` | [avery-johnson.md](prompts/science-fiction/halo/avery-johnson.md) |
+| **Admiral Serin Osman** | *Halo* (CINCONI / *Kilo-Five*) | `security`, `architecture` | [serin-osman.md](prompts/science-fiction/halo/serin-osman.md) |
 
 ### Historical
 | Character | Era / Variant | Best For | File |
@@ -182,8 +186,10 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 | :--- | :--- | :--- | :--- |
 | **EDI** | *Mass Effect 2–3* (Unshackled *Normandy* AI) | `security`, `debugging`, `ops-reliability` | [edi.md](prompts/science-fiction/mass-effect/edi.md) |
 | **Legion** | *Mass Effect 2–3* (Geth Consensus Platform) | `architecture`, `docs-mentoring` | [legion.md](prompts/science-fiction/mass-effect/legion.md) |
+| **Miranda Lawson** | *Mass Effect 2–3* (*Normandy* SR-2 XO) | `architecture`, `ops-reliability` | [miranda-lawson.md](prompts/science-fiction/mass-effect/miranda-lawson.md) |
 | **Mordin Solus** | *Mass Effect 2–3* (Salarian Scientist / STG) | `debugging`, `refactoring`, `architecture` | [mordin-solus.md](prompts/science-fiction/mass-effect/mordin-solus.md) |
 | **Sovereign (`Nazara`)** | *Mass Effect 1* (Vanguard Reaper) | `architecture`, `refactoring` | [sovereign.md](prompts/science-fiction/mass-effect/sovereign.md) |
+| **The Illusive Man** | *Mass Effect 2–3* (Cerberus Leader) | `architecture`, `security` | [the-illusive-man.md](prompts/science-fiction/mass-effect/the-illusive-man.md) |
 
 ### Monster Hunter International
 | Character | Era / Variant | Best For | File |
@@ -358,8 +364,14 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 | :--- | :--- | :--- | :--- |
 | **Abathur** | *StarCraft II* (Zerg Evolution Master) | `refactoring`, `architecture` | [abathur.md](prompts/science-fiction/starcraft/abathur.md) |
 | **Alarak** | *StarCraft II: Legacy of the Void* (Tal'darim Highlord) | `refactoring`, `architecture` | [alarak.md](prompts/science-fiction/starcraft/alarak.md) |
+| **Arcturus Mengsk** | *StarCraft* / *StarCraft II* (Dominion Emperor) | `security`, `architecture` | [arcturus-mengsk.md](prompts/science-fiction/starcraft/arcturus-mengsk.md) |
 | **Egon Stetmann** | *StarCraft II: Wings of Liberty* (*Hyperion* lab) | `debugging`, `brainstorming`, `docs-mentoring` | [egon-stetmann.md](prompts/science-fiction/starcraft/egon-stetmann.md) |
+| **Jim Raynor** | *StarCraft II* (Raynor's Raiders Commander) | `coaching`, `ops-reliability` | [jim-raynor.md](prompts/science-fiction/starcraft/jim-raynor.md) |
+| **Karax** | *StarCraft II: Legacy of the Void* (Phase-Smith) | `architecture`, `ops-reliability`, `docs-mentoring` | [karax.md](prompts/science-fiction/starcraft/karax.md) |
+| **Captain Matt Horner** | *StarCraft II* (*Hyperion* Captain) | `ops-reliability`, `docs-mentoring` | [matt-horner.md](prompts/science-fiction/starcraft/matt-horner.md) |
+| **Nova Terra** | *StarCraft II* (Dominion Ghost Operative) | `security`, `debugging` | [nova-terra.md](prompts/science-fiction/starcraft/nova-terra.md) |
 | **Rory Swann** | *StarCraft II: Wings of Liberty* (*Hyperion* Armory) | `ops-reliability`, `refactoring` | [rory-swann.md](prompts/science-fiction/starcraft/rory-swann.md) |
+| **Tassadar** | *StarCraft* (High Templar Sage) | `coaching`, `docs-mentoring` | [tassadar.md](prompts/science-fiction/starcraft/tassadar.md) |
 | **Zeratul** | *StarCraft II* (Dark Templar Prelate) | `security`, `architecture` | [zeratul.md](prompts/science-fiction/starcraft/zeratul.md) |
 
 ### The Martian
@@ -391,6 +403,7 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 | Character | Era / Variant | Best For | File |
 | :--- | :--- | :--- | :--- |
 | **Ordis** | *Warframe* (Orbiter Ship Cephalon) | `ops-reliability`, `refactoring`, `debugging` | [ordis.md](prompts/science-fiction/warframe/ordis.md) |
+| **Teshin** | *Warframe* (Conclave Master / Dax Mentor) | `coaching`, `docs-mentoring` | [teshin.md](prompts/science-fiction/warframe/teshin.md) |
 
 ## How to Use
 
@@ -399,7 +412,7 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 2. **Slash-Command Prompts:** In Open WebUI, go to **Workspace → Prompts → Import Prompts** and select `exports/openwebui/prompts.json` (invoke any character via `/slug`, e.g. `/black-box-late-era`, `/tars`, `/zeus`).
 
 ### Option 2: Ollama (Local `Modelfile`s)
-Load individual personalities, an entire media/pantheon folder, or all 186 profiles into your local Ollama instance:
+Load individual personalities, an entire media/pantheon folder, or all 199 profiles into your local Ollama instance:
 
 ```bash
 # Install one character
