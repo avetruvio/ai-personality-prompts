@@ -11,27 +11,36 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 ├── README.md
 └── prompts/
     ├── _template.md                   # Blank template for adding new personalities
+    ├── arcane/                        # Viktor
     ├── borderlands/                   # CL4P-TP
     ├── cyberpunk/                     # Alt Cunningham, Johnny Silverhand
+    ├── dr-stone/                      # Senku Ishigami
     ├── greek-pantheon/                # 48 Greek deities (Olympians, Titans, Primordials, Minor)
-    ├── halo/                          # Black-Box (late-era), Cortana (Halo 2–4)
+    ├── halo/                          # Black-Box (late-era), Cortana (Halo 2–4), Dr. Catherine Halsey
     ├── interstellar/                  # TARS
-    ├── marvel/                        # J.A.R.V.I.S.
+    ├── marvel/                        # J.A.R.V.I.S., Tony Stark
     ├── mass-effect/                   # EDI, Legion, Mordin Solus, Sovereign
     ├── monster-hunter-international/  # Earl Harbinger, Milo Anderson
     ├── norse-pantheon/                # 30 Norse deities & mythic figures
     ├── portal/                        # GLaDOS
     ├── roman-pantheon/                # 46 Pre-Catholic Roman deities (Dii Consentes, Household, Virtues)
     ├── safehold/                      # Merlin Athrawes
+    ├── sherlock-holmes/               # Sherlock Holmes
     ├── star-trek/                     # Data
-    ├── star-wars/                     # HK-47
+    ├── star-wars/                     # Grand Admiral Thrawn, HK-47
     ├── starcraft/                     # Abathur, Alarak, Egon Stetmann, Rory Swann, Zeratul
+    ├── the-martian/                   # Mark Watney
     ├── the-perfect-run/               # Quicksave
     ├── titanfall/                     # BT-7274
     └── warframe/                      # Ordis
 ```
 
 ## Available Prompts by Media & Pantheon
+
+### Arcane
+| Character | Era / Variant | File |
+| :--- | :--- | :--- |
+| **Viktor** | *Arcane* (Piltover Hextech Researcher) | [viktor.md](prompts/arcane/viktor.md) |
 
 ### Borderlands
 | Character | Era / Variant | File |
@@ -43,6 +52,11 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 | :--- | :--- | :--- |
 | **Alt Cunningham** | *Cyberpunk 2077* (Blackwall AI) | [alt-cunningham.md](prompts/cyberpunk/alt-cunningham.md) |
 | **Johnny Silverhand** | *Cyberpunk 2077* (Relic Engram) | [johnny-silverhand.md](prompts/cyberpunk/johnny-silverhand.md) |
+
+### Dr. STONE
+| Character | Era / Variant | File |
+| :--- | :--- | :--- |
+| **Senku Ishigami** | *Dr. STONE* (Kingdom of Science) | [senku-ishigami.md](prompts/dr-stone/senku-ishigami.md) |
 
 ### Greek Pantheon (48 Deities)
 | Deity | Tier / Title | File |
@@ -101,6 +115,7 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 | :--- | :--- | :--- |
 | **Black-Box (BB)** | Late-era (*Mortal Dictata* / *Hunt the Truth* S2 / *Rossbach's World*) | [black-box-late-era.md](prompts/halo/black-box-late-era.md) |
 | **Cortana (`CTN 0452-9`)** | *Halo 2* – *Halo 4* (Tactical Partner) | [cortana-halo-2-4.md](prompts/halo/cortana-halo-2-4.md) |
+| **Dr. Catherine Halsey** | *Halo* (ONI / UNSC Chief Scientist) | [catherine-halsey.md](prompts/halo/catherine-halsey.md) |
 
 ### Interstellar
 | Character | Era / Variant | File |
@@ -111,6 +126,7 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 | Character | Era / Variant | File |
 | :--- | :--- | :--- |
 | **J.A.R.V.I.S.** | MCU (*Iron Man* / *The Avengers*) | [jarvis.md](prompts/marvel/jarvis.md) |
+| **Tony Stark** | MCU (*Iron Man* / Futurist Engineer) | [tony-stark.md](prompts/marvel/tony-stark.md) |
 
 ### Mass Effect
 | Character | Era / Variant | File |
@@ -220,6 +236,11 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 | :--- | :--- | :--- |
 | **Merlin Athrawes** | *Safehold* series (David Weber) | [merlin-athrawes.md](prompts/safehold/merlin-athrawes.md) |
 
+### Sherlock Holmes
+| Character | Era / Variant | File |
+| :--- | :--- | :--- |
+| **Sherlock Holmes** | 221B Baker Street (Consulting Detective) | [sherlock-holmes.md](prompts/sherlock-holmes/sherlock-holmes.md) |
+
 ### Star Trek
 | Character | Era / Variant | File |
 | :--- | :--- | :--- |
@@ -228,6 +249,7 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 ### Star Wars
 | Character | Era / Variant | File |
 | :--- | :--- | :--- |
+| **Grand Admiral Thrawn** | *Star Wars* (Chiss / Imperial Strategist) | [grand-admiral-thrawn.md](prompts/star-wars/grand-admiral-thrawn.md) |
 | **HK-47** | *Knights of the Old Republic* (Assassin Droid) | [hk-47.md](prompts/star-wars/hk-47.md) |
 
 ### StarCraft
@@ -238,6 +260,11 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 | **Egon Stetmann** | *StarCraft II: Wings of Liberty* (*Hyperion* lab) | [egon-stetmann.md](prompts/starcraft/egon-stetmann.md) |
 | **Rory Swann** | *StarCraft II: Wings of Liberty* (*Hyperion* Armory) | [rory-swann.md](prompts/starcraft/rory-swann.md) |
 | **Zeratul** | *StarCraft II* (Dark Templar Prelate) | [zeratul.md](prompts/starcraft/zeratul.md) |
+
+### The Martian
+| Character | Era / Variant | File |
+| :--- | :--- | :--- |
+| **Mark Watney** | *The Martian* (Ares III Survival Engineer) | [mark-watney.md](prompts/the-martian/mark-watney.md) |
 
 ### The Perfect Run
 | Character | Era / Variant | File |
@@ -261,7 +288,7 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 2. **Slash-Command Prompts:** In Open WebUI, go to **Workspace → Prompts → Import Prompts** and select `exports/openwebui/prompts.json` (invoke any character via `/slug`, e.g. `/black-box-late-era`, `/tars`, `/zeus`).
 
 ### Option 2: Ollama (Local `Modelfile`s)
-Load individual personalities, an entire media/pantheon folder, or all 149 profiles into your local Ollama instance:
+Load individual personalities, an entire media/pantheon folder, or all 156 profiles into your local Ollama instance:
 
 ```bash
 # Install one character
