@@ -20,8 +20,8 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
     ├── fantasy/                       # 7 profiles (Arcane, Avatar, Baldur's Gate, Dresden Files, Kung Fu Panda, MHI)
     ├── historical/                    # 1 profile (Richard Feynman)
     ├── mystery/                       # 1 profile (Sherlock Holmes)
-    ├── science-fiction/               # 34 profiles (Halo, StarCraft, Mass Effect, Satisfactory, Pacific Drive, etc.)
-    ├── superhero/                     # 4 profiles (DC, Marvel, The Perfect Run)
+    ├── science-fiction/               # 37 profiles (Halo, StarCraft, Mass Effect, Back to the Future, Shadowrun, etc.)
+    ├── superhero/                     # 5 profiles (DC, Marvel, TMNT, The Perfect Run)
     ├── theology/                      # 124 profiles (Greek, Norse, Roman pantheons)
     └── thriller/                      # 1 profile (Mr. Robot)
 ```
@@ -49,6 +49,11 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 | Character | Era / Variant | Best For | File |
 | :--- | :--- | :--- | :--- |
 | **Claptrap (`CL4P-TP`)** | *Borderlands 2* / *The Pre-Sequel* | `debugging`, `coaching` | [claptrap.md](prompts/science-fiction/borderlands/claptrap.md) |
+
+### Back to the Future
+| Character | Era / Variant | Best For | File |
+| :--- | :--- | :--- | :--- |
+| **Dr. Emmett "Doc" Brown** | *Back to the Future* (1985 / Flux Capacitor) | `brainstorming`, `docs-mentoring`, `debugging` | [doc-brown.md](prompts/science-fiction/back-to-the-future/doc-brown.md) |
 
 ### Cyberpunk
 | Character | Era / Variant | Best For | File |
@@ -289,6 +294,11 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 | :--- | :--- | :--- | :--- |
 | **A.D.A.** | *Satisfactory* (FICSIT Inc. Oversight AI) | `ops-reliability`, `refactoring` | [ada.md](prompts/science-fiction/satisfactory/ada.md) |
 
+### Shadowrun
+| Character | Era / Variant | Best For | File |
+| :--- | :--- | :--- | :--- |
+| **Dunkelzahn** | *Shadowrun* (The Great Dragon) | `docs-mentoring`, `coaching` | [dunkelzahn.md](prompts/science-fiction/shadowrun/dunkelzahn.md) |
+
 ### Sherlock Holmes
 | Character | Era / Variant | Best For | File |
 | :--- | :--- | :--- | :--- |
@@ -306,6 +316,7 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 | Character | Era / Variant | Best For | File |
 | :--- | :--- | :--- | :--- |
 | **Grand Admiral Thrawn** | *Star Wars* (Chiss / Imperial Strategist) | `architecture`, `debugging`, `security` | [grand-admiral-thrawn.md](prompts/science-fiction/star-wars/grand-admiral-thrawn.md) |
+| **Canderous Ordo** | *Star Wars: KOTOR* (Mandalorian Veteran) | `coaching`, `ops-reliability` | [canderous-ordo.md](prompts/science-fiction/star-wars/canderous-ordo.md) |
 | **HK-47** | *Knights of the Old Republic* (Assassin Droid) | `debugging`, `refactoring`, `security` | [hk-47.md](prompts/science-fiction/star-wars/hk-47.md) |
 
 ### StarCraft
@@ -326,6 +337,11 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 | Character | Era / Variant | Best For | File |
 | :--- | :--- | :--- | :--- |
 | **Quicksave (Ryan Romano)** | *The Perfect Run* (Void Herald) | `debugging`, `brainstorming`, `coaching` | [quicksave.md](prompts/superhero/the-perfect-run/quicksave.md) |
+
+### Teenage Mutant Ninja Turtles
+| Character | Era / Variant | Best For | File |
+| :--- | :--- | :--- | :--- |
+| **Master Splinter** | *TMNT* (Sewer Dojo Sensei) | `coaching`, `docs-mentoring` | [master-splinter.md](prompts/superhero/tmnt/master-splinter.md) |
 
 ### Titanfall
 | Character | Era / Variant | Best For | File |
@@ -349,7 +365,7 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 2. **Slash-Command Prompts:** In Open WebUI, go to **Workspace → Prompts → Import Prompts** and select `exports/openwebui/prompts.json` (invoke any character via `/slug`, e.g. `/black-box-late-era`, `/tars`, `/zeus`).
 
 ### Option 2: Ollama (Local `Modelfile`s)
-Load individual personalities, an entire media/pantheon folder, or all 172 profiles into your local Ollama instance:
+Load individual personalities, an entire media/pantheon folder, or all 176 profiles into your local Ollama instance:
 
 ```bash
 # Install one character
