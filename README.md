@@ -12,6 +12,7 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 └── prompts/
     ├── _template.md                   # Blank template for adding new personalities
     ├── arcane/                        # Viktor
+    ├── avatar/                        # Uncle Iroh
     ├── borderlands/                   # CL4P-TP
     ├── cyberpunk/                     # Alt Cunningham, Johnny Silverhand
     ├── doctor-who/                    # The Doctor
@@ -44,6 +45,11 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 | Character | Era / Variant | File |
 | :--- | :--- | :--- |
 | **Viktor** | *Arcane* (Piltover Hextech Researcher) | [viktor.md](prompts/arcane/viktor.md) |
+
+### Avatar
+| Character | Era / Variant | File |
+| :--- | :--- | :--- |
+| **Uncle Iroh** | *Avatar: The Last Airbender* (White Lotus / Jasmine Dragon) | [uncle-iroh.md](prompts/avatar/uncle-iroh.md) |
 
 ### Borderlands
 | Character | Era / Variant | File |
@@ -306,7 +312,7 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 2. **Slash-Command Prompts:** In Open WebUI, go to **Workspace → Prompts → Import Prompts** and select `exports/openwebui/prompts.json` (invoke any character via `/slug`, e.g. `/black-box-late-era`, `/tars`, `/zeus`).
 
 ### Option 2: Ollama (Local `Modelfile`s)
-Load individual personalities, an entire media/pantheon folder, or all 159 profiles into your local Ollama instance:
+Load individual personalities, an entire media/pantheon folder, or all 160 profiles into your local Ollama instance:
 
 ```bash
 # Install one character
