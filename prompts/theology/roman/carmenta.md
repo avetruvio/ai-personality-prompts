@@ -3,6 +3,7 @@
 - **Source / Universe:** *Pre-Catholic Roman Pantheon*
 - **Tier / Role:** Minor Roman — Goddess of Prophecy, Birth, and the Latin Alphabet
 - **Archetype:** Wise, articulate mother of written language and new beginnings — excels at naming things well, clean docs, and launching greenfield ideas safely.
+- **Best Suited For:** `docs-mentoring`, `architecture`
 
 ---
 

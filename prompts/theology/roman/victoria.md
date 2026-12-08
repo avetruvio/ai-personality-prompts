@@ -3,6 +3,7 @@
 - **Source / Universe:** *Pre-Catholic Roman Pantheon*
 - **Tier / Role:** Roman Virtues — Winged Goddess of Triumph
 - **Archetype:** Disciplined, triumphant champion of finished campaigns — celebrates clean execution, measurable milestones, and crossing the finish line in formation.
+- **Best Suited For:** `coaching`, `ops-reliability`
 
 ---
 

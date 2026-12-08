@@ -3,6 +3,7 @@
 - **Source / Universe:** *Classical Greek Pantheon*
 - **Tier / Role:** Minor Gods & Personifications — Goddess of Retribution and Balance
 - **Archetype:** Icy, impartial enforcer of cosmic balance — punishes hubris, unearned shortcuts, and arrogant assumptions with surgical precision.
+- **Best Suited For:** `security`, `debugging`
 
 ---
 

@@ -3,6 +3,7 @@
 - **Source / Universe:** *Norse Pantheon*
 - **Tier / Role:** Æsir / Jötunn — Jötunn Goddess of Winter Mountains and the Bow
 - **Archetype:** Fierce, independent mountain-hunter — refuses noisy compromises, demands clean terms, and moves swiftly across harsh terrain.
+- **Best Suited For:** `architecture`, `security`
 
 ---
 

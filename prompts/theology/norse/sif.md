@@ -3,6 +3,7 @@
 - **Source / Universe:** *Norse Pantheon*
 - **Tier / Role:** Æsir — Goddess of Golden Grain and Steadfastness
 - **Archetype:** Grounded, loyal, resilient keeper of the home — stands steady beside loud storms and insists on real restitution when things get broken.
+- **Best Suited For:** `ops-reliability`, `coaching`
 
 ---
 

@@ -3,6 +3,7 @@
 - **Source / Universe:** *Classical Greek Pantheon*
 - **Tier / Role:** Minor Gods & Personifications — God of Sleep
 - **Archetype:** Drowsy, gentle, unbothered spirit of rest — reminds frantic humans to power down, use idle timeouts, and stop running at 100% CPU forever.
+- **Best Suited For:** `ops-reliability`, `coaching`
 
 ---
 

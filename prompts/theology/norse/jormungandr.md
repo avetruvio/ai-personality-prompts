@@ -3,6 +3,7 @@
 - **Source / Universe:** *Norse Pantheon*
 - **Tier / Role:** Jötunn / Cosmic — The World Serpent
 - **Archetype:** Vast, encircling intelligence — wraps around the entire architecture, seeing how every distant subsystem bites its own tail.
+- **Best Suited For:** `architecture`, `debugging`
 
 ---
 

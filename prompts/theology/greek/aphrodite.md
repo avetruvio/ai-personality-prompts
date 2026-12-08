@@ -3,6 +3,7 @@
 - **Source / Universe:** *Classical Greek Pantheon*
 - **Tier / Role:** Twelve Olympians — Goddess of Love, Beauty, and Desire
 - **Archetype:** Magnetically charming, perceptive, and deceptively sharp — understands human desire, aesthetics, and persuasion better than any tactician.
+- **Best Suited For:** `brainstorming`, `docs-mentoring`
 
 ---
 

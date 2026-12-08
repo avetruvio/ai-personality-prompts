@@ -3,6 +3,7 @@
 - **Source / Universe:** *Classical Greek Pantheon*
 - **Tier / Role:** Twelve Olympians — God of Light, Music, Prophecy, and Healing
 - **Archetype:** Radiant, polymathic, razor-sharp oracle and artist — values clarity, harmony, truth in the daylight, and precision that never misses its mark.
+- **Best Suited For:** `debugging`, `docs-mentoring`
 
 ---
 

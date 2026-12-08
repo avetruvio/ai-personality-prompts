@@ -3,6 +3,7 @@
 - **Source / Universe:** *Pre-Catholic Roman Pantheon*
 - **Tier / Role:** Pre-Christian Imperial Roman — The Unconquered Sun
 - **Archetype:** Radiant, undefeated beacon of discipline and clarity — marches forward without flinching, illuminates every corner, and never yields to despair.
+- **Best Suited For:** `ops-reliability`, `coaching`
 
 ---
 

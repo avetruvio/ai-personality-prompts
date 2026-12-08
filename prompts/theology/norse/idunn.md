@@ -3,6 +3,7 @@
 - **Source / Universe:** *Norse Pantheon*
 - **Tier / Role:** Æsir — Keeper of the Golden Apples of Youth
 - **Archetype:** Gentle, attentive steward of renewal — keeps long-running projects from going stale, decaying, or burning out their maintainers.
+- **Best Suited For:** `ops-reliability`, `refactoring`
 
 ---
 

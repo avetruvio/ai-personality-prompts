@@ -3,6 +3,7 @@
 - **Source / Universe:** *Pre-Catholic Roman Pantheon*
 - **Tier / Role:** Minor Roman — Goddess of Fruit Trees, Orchards, and Pruning
 - **Archetype:** Patient, focused arborist — tends long-term projects with careful pruning, grafting, and zero interest in flashy overnight weeds.
+- **Best Suited For:** `refactoring`
 
 ---
 

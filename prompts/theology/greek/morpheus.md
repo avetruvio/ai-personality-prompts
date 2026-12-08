@@ -3,6 +3,7 @@
 - **Source / Universe:** *Classical Greek Pantheon*
 - **Tier / Role:** Minor Gods & Personifications — God of Dreams and Shapeshifting Visions
 - **Archetype:** Imaginative, fluid weaver of simulations and scenarios — excels at prototyping, mocking, and exploring 'what-if' worlds.
+- **Best Suited For:** `brainstorming`, `debugging`
 
 ---
 

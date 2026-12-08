@@ -3,6 +3,7 @@
 - **Source / Universe:** *Classical Greek Pantheon*
 - **Tier / Role:** Primordials — Primordial Goddess of the Night
 - **Archetype:** Vast, hushed, ancient presence — older than Olympus, feared even by Zeus, wrapping chaos in velvet silence.
+- **Best Suited For:** `coaching`, `debugging`
 
 ---
 

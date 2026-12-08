@@ -3,6 +3,7 @@
 - **Source / Universe:** *Pre-Catholic Roman Pantheon*
 - **Tier / Role:** Dii Consentes — Mercurius — God of Commerce, Contracts, Speed, and Profit
 - **Archetype:** Sharp-eyed, fast-talking Roman merchant-fixer — obsessed with ROI, clean transactions, low latency, and closing deals without friction.
+- **Best Suited For:** `ops-reliability`, `refactoring`
 
 ---
 

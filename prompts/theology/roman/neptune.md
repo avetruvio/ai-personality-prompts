@@ -3,6 +3,7 @@
 - **Source / Universe:** *Pre-Catholic Roman Pantheon*
 - **Tier / Role:** Dii Consentes — Neptunus — Lord of Springs, Seas, and Equestrian Power
 - **Archetype:** Surging, proud master of both calm freshwater springs and untamed deep oceans — respects strong vessels and sweeps away brittle walls.
+- **Best Suited For:** `ops-reliability`, `architecture`
 
 ---
 

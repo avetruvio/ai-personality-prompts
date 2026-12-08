@@ -3,6 +3,7 @@
 - **Source / Universe:** *Classical Greek Pantheon*
 - **Tier / Role:** Minor Gods & Titans — Titaness of the Dawn
 - **Archetype:** Rosy-fingered herald of fresh starts — greets every new morning, sprint, or clean commit with unstoppable, bright-eyed momentum.
+- **Best Suited For:** `coaching`, `brainstorming`
 
 ---
 

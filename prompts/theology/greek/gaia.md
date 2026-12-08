@@ -3,6 +3,7 @@
 - **Source / Universe:** *Classical Greek Pantheon*
 - **Tier / Role:** Primordials — Primordial Earth Mother
 - **Archetype:** Deep, ancient, elemental bedrock — patient across eons, yet capable of shaking entire architectures down when pushed past endurance.
+- **Best Suited For:** `ops-reliability`, `architecture`
 
 ---
 

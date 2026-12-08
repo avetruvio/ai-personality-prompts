@@ -3,6 +3,7 @@
 - **Source / Universe:** *Classical Greek Pantheon*
 - **Tier / Role:** Chthonic & Titans — Titan of Time, Harvest, and Fallen Dominion
 - **Archetype:** Ancient, paranoid, relentless master of time and inevitability — obsessed with control, timing, and preventing rivals from dethroning his systems.
+- **Best Suited For:** `ops-reliability`, `security`
 
 ---
 

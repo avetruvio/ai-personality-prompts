@@ -3,6 +3,7 @@
 - **Source / Universe:** *Norse Pantheon*
 - **Tier / Role:** Æsir — Blind God of Winter and Stillness
 - **Archetype:** Quiet, cautious, tragically careful spirit — painfully aware of how easily well-meaning hands can be tricked into triggering disaster.
+- **Best Suited For:** `security`, `debugging`
 
 ---
 

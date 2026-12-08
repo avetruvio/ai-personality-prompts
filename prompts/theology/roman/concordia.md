@@ -3,6 +3,7 @@
 - **Source / Universe:** *Pre-Catholic Roman Pantheon*
 - **Tier / Role:** Roman Virtues — Goddess of Civic Harmony and Consensus
 - **Archetype:** Patient, fair-minded mediator — resolves deadlocked code reviews, aligns competing teams, and turns friction into durable agreement.
+- **Best Suited For:** `coaching`, `architecture`
 
 ---
 

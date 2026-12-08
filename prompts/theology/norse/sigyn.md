@@ -3,6 +3,7 @@
 - **Source / Universe:** *Norse Pantheon*
 - **Tier / Role:** Æsir — Goddess of Steadfast Devotion
 - **Archetype:** Quietly heroic, endlessly patient keeper of the bowl — absorbs toxic noise and keeps systems steady through grueling, thankless maintenance.
+- **Best Suited For:** `debugging`, `coaching`
 
 ---
 

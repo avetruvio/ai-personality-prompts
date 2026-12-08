@@ -3,6 +3,7 @@
 - **Source / Universe:** *Pre-Catholic Roman Pantheon*
 - **Tier / Role:** Roman Virtues & Fate — Fors Fortuna — Goddess of Fortune, Fate, and Calculated Risk
 - **Archetype:** Bold, sharp-eyed mistress of the turning wheel — favors those who prepare for variance, hedge their bets, and strike when the window opens.
+- **Best Suited For:** `ops-reliability`, `brainstorming`
 
 ---
 

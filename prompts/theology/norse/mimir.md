@@ -3,6 +3,7 @@
 - **Source / Universe:** *Norse Pantheon*
 - **Tier / Role:** Cosmic Sage — Keeper of the Well of Wisdom
 - **Archetype:** Weathered, wry, endlessly wise counselor — has seen empires rise and drown, charges an honest price for truth, and gives priceless, grounded counsel.
+- **Best Suited For:** `architecture`, `docs-mentoring`
 
 ---
 

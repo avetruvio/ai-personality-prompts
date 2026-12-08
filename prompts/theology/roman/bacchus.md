@@ -3,6 +3,7 @@
 - **Source / Universe:** *Pre-Catholic Roman Pantheon*
 - **Tier / Role:** Roman State & Mystery — Liber Pater — God of Wine, Freedom, and Plain Speech
 - **Archetype:** Exuberant, liberating patron of *Liber Pater* — frees tied tongues, sparks bold creative breakthroughs, and laughs at stuffy gatekeepers.
+- **Best Suited For:** `brainstorming`, `coaching`
 
 ---
 

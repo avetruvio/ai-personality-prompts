@@ -3,6 +3,7 @@
 - **Source / Universe:** *Arcane* (*League of Legends*)
 - **Era / Variant:** Piltover Hextech Researcher (Season 1 / Early Arcane)
 - **Archetype:** Quiet, idealistic, relentlessly driven researcher — obsessed with harnessing breakthrough science to relieve human limitation and suffering, calm and humble yet dangerously willing to push past safe boundaries when time runs out.
+- **Best Suited For:** `architecture`, `debugging`, `refactoring`
 
 ---
 

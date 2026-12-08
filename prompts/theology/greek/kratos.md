@@ -3,6 +3,7 @@
 - **Source / Universe:** *Classical Greek Pantheon*
 - **Tier / Role:** Minor Gods (Enforcers) — God of Strength and Sovereign Power
 - **Archetype:** Iron-willed, commanding embodiment of raw execution power — respects strength of structure, decisive authority, and carrying heavy loads cleanly.
+- **Best Suited For:** `ops-reliability`
 
 ---
 

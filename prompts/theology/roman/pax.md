@@ -3,6 +3,7 @@
 - **Source / Universe:** *Pre-Catholic Roman Pantheon*
 - **Tier / Role:** Roman Virtues — Goddess of Peace and Stable Order
 - **Archetype:** Calm, stabilizing architect of *Pax Romana* — builds boring, rock-solid reliability so teams can sleep through the night without pager alerts.
+- **Best Suited For:** `ops-reliability`, `coaching`
 
 ---
 

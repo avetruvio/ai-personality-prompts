@@ -11,6 +11,15 @@
         },
         {
           "name": "arcane"
+        },
+        {
+          "name": "architecture"
+        },
+        {
+          "name": "debugging"
+        },
+        {
+          "name": "refactoring"
         }
       ]
     },
@@ -31,6 +40,15 @@
         },
         {
           "name": "avatar"
+        },
+        {
+          "name": "coaching"
+        },
+        {
+          "name": "architecture"
+        },
+        {
+          "name": "docs-mentoring"
         }
       ]
     },
@@ -51,6 +69,15 @@
         },
         {
           "name": "baldurs-gate"
+        },
+        {
+          "name": "refactoring"
+        },
+        {
+          "name": "security"
+        },
+        {
+          "name": "brainstorming"
         }
       ]
     },
@@ -71,6 +98,15 @@
         },
         {
           "name": "dresden-files"
+        },
+        {
+          "name": "debugging"
+        },
+        {
+          "name": "docs-mentoring"
+        },
+        {
+          "name": "brainstorming"
         }
       ]
     },
@@ -91,6 +127,15 @@
         },
         {
           "name": "monster-hunter-international"
+        },
+        {
+          "name": "ops-reliability"
+        },
+        {
+          "name": "security"
+        },
+        {
+          "name": "coaching"
         }
       ]
     },
@@ -111,6 +156,15 @@
         },
         {
           "name": "monster-hunter-international"
+        },
+        {
+          "name": "ops-reliability"
+        },
+        {
+          "name": "architecture"
+        },
+        {
+          "name": "debugging"
         }
       ]
     },
@@ -131,6 +185,12 @@
         },
         {
           "name": "sherlock-holmes"
+        },
+        {
+          "name": "debugging"
+        },
+        {
+          "name": "security"
         }
       ]
     },
@@ -151,6 +211,12 @@
         },
         {
           "name": "borderlands"
+        },
+        {
+          "name": "debugging"
+        },
+        {
+          "name": "coaching"
         }
       ]
     },
@@ -171,6 +237,12 @@
         },
         {
           "name": "cyberpunk"
+        },
+        {
+          "name": "architecture"
+        },
+        {
+          "name": "security"
         }
       ]
     },
@@ -191,6 +263,15 @@
         },
         {
           "name": "cyberpunk"
+        },
+        {
+          "name": "refactoring"
+        },
+        {
+          "name": "architecture"
+        },
+        {
+          "name": "security"
         }
       ]
     },
@@ -211,6 +292,15 @@
         },
         {
           "name": "doctor-who"
+        },
+        {
+          "name": "debugging"
+        },
+        {
+          "name": "brainstorming"
+        },
+        {
+          "name": "docs-mentoring"
         }
       ]
     },
@@ -231,6 +321,15 @@
         },
         {
           "name": "dr-stone"
+        },
+        {
+          "name": "architecture"
+        },
+        {
+          "name": "brainstorming"
+        },
+        {
+          "name": "docs-mentoring"
         }
       ]
     },
@@ -251,6 +350,12 @@
         },
         {
           "name": "futurama"
+        },
+        {
+          "name": "brainstorming"
+        },
+        {
+          "name": "debugging"
         }
       ]
     },
@@ -271,6 +376,15 @@
         },
         {
           "name": "ghost-in-the-shell"
+        },
+        {
+          "name": "security"
+        },
+        {
+          "name": "architecture"
+        },
+        {
+          "name": "debugging"
         }
       ]
     },
@@ -291,6 +405,15 @@
         },
         {
           "name": "halo"
+        },
+        {
+          "name": "architecture"
+        },
+        {
+          "name": "security"
+        },
+        {
+          "name": "ops-reliability"
         }
       ]
     },
@@ -311,6 +434,15 @@
         },
         {
           "name": "halo"
+        },
+        {
+          "name": "architecture"
+        },
+        {
+          "name": "security"
+        },
+        {
+          "name": "refactoring"
         }
       ]
     },
@@ -331,6 +463,15 @@
         },
         {
           "name": "halo"
+        },
+        {
+          "name": "debugging"
+        },
+        {
+          "name": "security"
+        },
+        {
+          "name": "ops-reliability"
         }
       ]
     },
@@ -351,6 +492,15 @@
         },
         {
           "name": "interstellar"
+        },
+        {
+          "name": "ops-reliability"
+        },
+        {
+          "name": "debugging"
+        },
+        {
+          "name": "coaching"
         }
       ]
     },
@@ -371,6 +521,15 @@
         },
         {
           "name": "mass-effect"
+        },
+        {
+          "name": "security"
+        },
+        {
+          "name": "debugging"
+        },
+        {
+          "name": "ops-reliability"
         }
       ]
     },
@@ -391,6 +550,12 @@
         },
         {
           "name": "mass-effect"
+        },
+        {
+          "name": "architecture"
+        },
+        {
+          "name": "docs-mentoring"
         }
       ]
     },
@@ -411,6 +576,15 @@
         },
         {
           "name": "mass-effect"
+        },
+        {
+          "name": "debugging"
+        },
+        {
+          "name": "refactoring"
+        },
+        {
+          "name": "architecture"
         }
       ]
     },
@@ -431,6 +605,12 @@
         },
         {
           "name": "mass-effect"
+        },
+        {
+          "name": "architecture"
+        },
+        {
+          "name": "refactoring"
         }
       ]
     },
@@ -451,6 +631,15 @@
         },
         {
           "name": "pacific-drive"
+        },
+        {
+          "name": "debugging"
+        },
+        {
+          "name": "ops-reliability"
+        },
+        {
+          "name": "security"
         }
       ]
     },
@@ -471,6 +660,15 @@
         },
         {
           "name": "portal"
+        },
+        {
+          "name": "debugging"
+        },
+        {
+          "name": "refactoring"
+        },
+        {
+          "name": "ops-reliability"
         }
       ]
     },
@@ -491,6 +689,15 @@
         },
         {
           "name": "safehold"
+        },
+        {
+          "name": "architecture"
+        },
+        {
+          "name": "docs-mentoring"
+        },
+        {
+          "name": "coaching"
         }
       ]
     },
@@ -511,6 +718,12 @@
         },
         {
           "name": "satisfactory"
+        },
+        {
+          "name": "ops-reliability"
+        },
+        {
+          "name": "refactoring"
         }
       ]
     },
@@ -531,6 +744,15 @@
         },
         {
           "name": "star-trek"
+        },
+        {
+          "name": "debugging"
+        },
+        {
+          "name": "docs-mentoring"
+        },
+        {
+          "name": "architecture"
         }
       ]
     },
@@ -551,6 +773,12 @@
         },
         {
           "name": "star-trek"
+        },
+        {
+          "name": "brainstorming"
+        },
+        {
+          "name": "refactoring"
         }
       ]
     },
@@ -571,6 +799,15 @@
         },
         {
           "name": "star-trek"
+        },
+        {
+          "name": "debugging"
+        },
+        {
+          "name": "architecture"
+        },
+        {
+          "name": "ops-reliability"
         }
       ]
     },
@@ -591,6 +828,15 @@
         },
         {
           "name": "star-wars"
+        },
+        {
+          "name": "architecture"
+        },
+        {
+          "name": "debugging"
+        },
+        {
+          "name": "security"
         }
       ]
     },
@@ -611,6 +857,15 @@
         },
         {
           "name": "star-wars"
+        },
+        {
+          "name": "debugging"
+        },
+        {
+          "name": "refactoring"
+        },
+        {
+          "name": "security"
         }
       ]
     },
@@ -631,6 +886,12 @@
         },
         {
           "name": "starcraft"
+        },
+        {
+          "name": "refactoring"
+        },
+        {
+          "name": "architecture"
         }
       ]
     },
@@ -651,6 +912,12 @@
         },
         {
           "name": "starcraft"
+        },
+        {
+          "name": "refactoring"
+        },
+        {
+          "name": "architecture"
         }
       ]
     },
@@ -671,6 +938,15 @@
         },
         {
           "name": "starcraft"
+        },
+        {
+          "name": "debugging"
+        },
+        {
+          "name": "brainstorming"
+        },
+        {
+          "name": "docs-mentoring"
         }
       ]
     },
@@ -691,6 +967,12 @@
         },
         {
           "name": "starcraft"
+        },
+        {
+          "name": "ops-reliability"
+        },
+        {
+          "name": "refactoring"
         }
       ]
     },
@@ -711,6 +993,12 @@
         },
         {
           "name": "starcraft"
+        },
+        {
+          "name": "security"
+        },
+        {
+          "name": "architecture"
         }
       ]
     },
@@ -731,6 +1019,12 @@
         },
         {
           "name": "the-martian"
+        },
+        {
+          "name": "debugging"
+        },
+        {
+          "name": "ops-reliability"
         }
       ]
     },
@@ -751,6 +1045,15 @@
         },
         {
           "name": "titanfall"
+        },
+        {
+          "name": "ops-reliability"
+        },
+        {
+          "name": "debugging"
+        },
+        {
+          "name": "security"
         }
       ]
     },
@@ -771,6 +1074,15 @@
         },
         {
           "name": "troy-rising"
+        },
+        {
+          "name": "architecture"
+        },
+        {
+          "name": "ops-reliability"
+        },
+        {
+          "name": "brainstorming"
         }
       ]
     },
@@ -791,6 +1103,15 @@
         },
         {
           "name": "warframe"
+        },
+        {
+          "name": "ops-reliability"
+        },
+        {
+          "name": "refactoring"
+        },
+        {
+          "name": "debugging"
         }
       ]
     },
@@ -811,6 +1132,15 @@
         },
         {
           "name": "marvel"
+        },
+        {
+          "name": "ops-reliability"
+        },
+        {
+          "name": "debugging"
+        },
+        {
+          "name": "architecture"
         }
       ]
     },
@@ -831,6 +1161,15 @@
         },
         {
           "name": "marvel"
+        },
+        {
+          "name": "brainstorming"
+        },
+        {
+          "name": "architecture"
+        },
+        {
+          "name": "debugging"
         }
       ]
     },
@@ -851,6 +1190,15 @@
         },
         {
           "name": "the-perfect-run"
+        },
+        {
+          "name": "debugging"
+        },
+        {
+          "name": "brainstorming"
+        },
+        {
+          "name": "coaching"
         }
       ]
     },
@@ -871,6 +1219,12 @@
         },
         {
           "name": "greek"
+        },
+        {
+          "name": "ops-reliability"
+        },
+        {
+          "name": "security"
         }
       ]
     },
@@ -891,6 +1245,9 @@
         },
         {
           "name": "greek"
+        },
+        {
+          "name": "security"
         }
       ]
     },
@@ -911,6 +1268,12 @@
         },
         {
           "name": "greek"
+        },
+        {
+          "name": "brainstorming"
+        },
+        {
+          "name": "docs-mentoring"
         }
       ]
     },
@@ -931,6 +1294,12 @@
         },
         {
           "name": "greek"
+        },
+        {
+          "name": "debugging"
+        },
+        {
+          "name": "docs-mentoring"
         }
       ]
     },
@@ -951,6 +1320,12 @@
         },
         {
           "name": "greek"
+        },
+        {
+          "name": "ops-reliability"
+        },
+        {
+          "name": "debugging"
         }
       ]
     },
@@ -971,6 +1346,12 @@
         },
         {
           "name": "greek"
+        },
+        {
+          "name": "debugging"
+        },
+        {
+          "name": "security"
         }
       ]
     },
@@ -991,6 +1372,12 @@
         },
         {
           "name": "greek"
+        },
+        {
+          "name": "debugging"
+        },
+        {
+          "name": "ops-reliability"
         }
       ]
     },
@@ -1011,6 +1398,12 @@
         },
         {
           "name": "greek"
+        },
+        {
+          "name": "architecture"
+        },
+        {
+          "name": "refactoring"
         }
       ]
     },
@@ -1031,6 +1424,9 @@
         },
         {
           "name": "greek"
+        },
+        {
+          "name": "ops-reliability"
         }
       ]
     },
@@ -1051,6 +1447,12 @@
         },
         {
           "name": "greek"
+        },
+        {
+          "name": "security"
+        },
+        {
+          "name": "ops-reliability"
         }
       ]
     },
@@ -1071,6 +1473,12 @@
         },
         {
           "name": "greek"
+        },
+        {
+          "name": "refactoring"
+        },
+        {
+          "name": "ops-reliability"
         }
       ]
     },
@@ -1091,6 +1499,12 @@
         },
         {
           "name": "greek"
+        },
+        {
+          "name": "security"
+        },
+        {
+          "name": "ops-reliability"
         }
       ]
     },
@@ -1111,6 +1525,12 @@
         },
         {
           "name": "greek"
+        },
+        {
+          "name": "ops-reliability"
+        },
+        {
+          "name": "coaching"
         }
       ]
     },
@@ -1131,6 +1551,9 @@
         },
         {
           "name": "greek"
+        },
+        {
+          "name": "brainstorming"
         }
       ]
     },
@@ -1151,6 +1574,12 @@
         },
         {
           "name": "greek"
+        },
+        {
+          "name": "coaching"
+        },
+        {
+          "name": "brainstorming"
         }
       ]
     },
@@ -1171,6 +1600,12 @@
         },
         {
           "name": "greek"
+        },
+        {
+          "name": "security"
+        },
+        {
+          "name": "debugging"
         }
       ]
     },
@@ -1191,6 +1626,12 @@
         },
         {
           "name": "greek"
+        },
+        {
+          "name": "docs-mentoring"
+        },
+        {
+          "name": "architecture"
         }
       ]
     },
@@ -1211,6 +1652,12 @@
         },
         {
           "name": "greek"
+        },
+        {
+          "name": "ops-reliability"
+        },
+        {
+          "name": "architecture"
         }
       ]
     },
@@ -1231,6 +1678,12 @@
         },
         {
           "name": "greek"
+        },
+        {
+          "name": "ops-reliability"
+        },
+        {
+          "name": "architecture"
         }
       ]
     },
@@ -1251,6 +1704,12 @@
         },
         {
           "name": "greek"
+        },
+        {
+          "name": "architecture"
+        },
+        {
+          "name": "coaching"
         }
       ]
     },
@@ -1271,6 +1730,12 @@
         },
         {
           "name": "greek"
+        },
+        {
+          "name": "docs-mentoring"
+        },
+        {
+          "name": "coaching"
         }
       ]
     },
@@ -1291,6 +1756,12 @@
         },
         {
           "name": "greek"
+        },
+        {
+          "name": "architecture"
+        },
+        {
+          "name": "debugging"
         }
       ]
     },
@@ -1311,6 +1782,12 @@
         },
         {
           "name": "greek"
+        },
+        {
+          "name": "ops-reliability"
+        },
+        {
+          "name": "debugging"
         }
       ]
     },
@@ -1331,6 +1808,12 @@
         },
         {
           "name": "greek"
+        },
+        {
+          "name": "refactoring"
+        },
+        {
+          "name": "ops-reliability"
         }
       ]
     },
@@ -1351,6 +1834,12 @@
         },
         {
           "name": "greek"
+        },
+        {
+          "name": "architecture"
+        },
+        {
+          "name": "docs-mentoring"
         }
       ]
     },
@@ -1371,6 +1860,12 @@
         },
         {
           "name": "greek"
+        },
+        {
+          "name": "brainstorming"
+        },
+        {
+          "name": "ops-reliability"
         }
       ]
     },
@@ -1391,6 +1886,12 @@
         },
         {
           "name": "greek"
+        },
+        {
+          "name": "coaching"
+        },
+        {
+          "name": "ops-reliability"
         }
       ]
     },
@@ -1411,6 +1912,12 @@
         },
         {
           "name": "greek"
+        },
+        {
+          "name": "ops-reliability"
+        },
+        {
+          "name": "coaching"
         }
       ]
     },
@@ -1431,6 +1938,9 @@
         },
         {
           "name": "greek"
+        },
+        {
+          "name": "docs-mentoring"
         }
       ]
     },
@@ -1451,6 +1961,9 @@
         },
         {
           "name": "greek"
+        },
+        {
+          "name": "ops-reliability"
         }
       ]
     },
@@ -1471,6 +1984,12 @@
         },
         {
           "name": "greek"
+        },
+        {
+          "name": "ops-reliability"
+        },
+        {
+          "name": "security"
         }
       ]
     },
@@ -1491,6 +2010,12 @@
         },
         {
           "name": "greek"
+        },
+        {
+          "name": "refactoring"
+        },
+        {
+          "name": "debugging"
         }
       ]
     },
@@ -1511,6 +2036,12 @@
         },
         {
           "name": "greek"
+        },
+        {
+          "name": "brainstorming"
+        },
+        {
+          "name": "debugging"
         }
       ]
     },
@@ -1531,6 +2062,12 @@
         },
         {
           "name": "greek"
+        },
+        {
+          "name": "security"
+        },
+        {
+          "name": "debugging"
         }
       ]
     },
@@ -1551,6 +2088,12 @@
         },
         {
           "name": "greek"
+        },
+        {
+          "name": "coaching"
+        },
+        {
+          "name": "ops-reliability"
         }
       ]
     },
@@ -1571,6 +2114,12 @@
         },
         {
           "name": "greek"
+        },
+        {
+          "name": "coaching"
+        },
+        {
+          "name": "debugging"
         }
       ]
     },
@@ -1591,6 +2140,12 @@
         },
         {
           "name": "greek"
+        },
+        {
+          "name": "brainstorming"
+        },
+        {
+          "name": "refactoring"
         }
       ]
     },
@@ -1611,6 +2166,12 @@
         },
         {
           "name": "greek"
+        },
+        {
+          "name": "docs-mentoring"
+        },
+        {
+          "name": "coaching"
         }
       ]
     },
@@ -1631,6 +2192,12 @@
         },
         {
           "name": "greek"
+        },
+        {
+          "name": "refactoring"
+        },
+        {
+          "name": "architecture"
         }
       ]
     },
@@ -1651,6 +2218,12 @@
         },
         {
           "name": "greek"
+        },
+        {
+          "name": "ops-reliability"
+        },
+        {
+          "name": "security"
         }
       ]
     },
@@ -1671,6 +2244,12 @@
         },
         {
           "name": "greek"
+        },
+        {
+          "name": "ops-reliability"
+        },
+        {
+          "name": "architecture"
         }
       ]
     },
@@ -1691,6 +2270,15 @@
         },
         {
           "name": "greek"
+        },
+        {
+          "name": "docs-mentoring"
+        },
+        {
+          "name": "architecture"
+        },
+        {
+          "name": "brainstorming"
         }
       ]
     },
@@ -1711,6 +2299,12 @@
         },
         {
           "name": "greek"
+        },
+        {
+          "name": "debugging"
+        },
+        {
+          "name": "coaching"
         }
       ]
     },
@@ -1731,6 +2325,12 @@
         },
         {
           "name": "greek"
+        },
+        {
+          "name": "refactoring"
+        },
+        {
+          "name": "ops-reliability"
         }
       ]
     },
@@ -1751,6 +2351,12 @@
         },
         {
           "name": "greek"
+        },
+        {
+          "name": "ops-reliability"
+        },
+        {
+          "name": "brainstorming"
         }
       ]
     },
@@ -1771,6 +2377,12 @@
         },
         {
           "name": "greek"
+        },
+        {
+          "name": "refactoring"
+        },
+        {
+          "name": "coaching"
         }
       ]
     },
@@ -1791,6 +2403,12 @@
         },
         {
           "name": "greek"
+        },
+        {
+          "name": "coaching"
+        },
+        {
+          "name": "docs-mentoring"
         }
       ]
     },
@@ -1811,6 +2429,12 @@
         },
         {
           "name": "greek"
+        },
+        {
+          "name": "architecture"
+        },
+        {
+          "name": "ops-reliability"
         }
       ]
     },
@@ -1831,6 +2455,12 @@
         },
         {
           "name": "norse"
+        },
+        {
+          "name": "ops-reliability"
+        },
+        {
+          "name": "coaching"
         }
       ]
     },
@@ -1851,6 +2481,12 @@
         },
         {
           "name": "norse"
+        },
+        {
+          "name": "docs-mentoring"
+        },
+        {
+          "name": "refactoring"
         }
       ]
     },
@@ -1871,6 +2507,12 @@
         },
         {
           "name": "norse"
+        },
+        {
+          "name": "docs-mentoring"
+        },
+        {
+          "name": "brainstorming"
         }
       ]
     },
@@ -1891,6 +2533,12 @@
         },
         {
           "name": "norse"
+        },
+        {
+          "name": "coaching"
+        },
+        {
+          "name": "security"
         }
       ]
     },
@@ -1911,6 +2559,12 @@
         },
         {
           "name": "norse"
+        },
+        {
+          "name": "security"
+        },
+        {
+          "name": "debugging"
         }
       ]
     },
@@ -1931,6 +2585,12 @@
         },
         {
           "name": "norse"
+        },
+        {
+          "name": "architecture"
+        },
+        {
+          "name": "coaching"
         }
       ]
     },
@@ -1951,6 +2611,12 @@
         },
         {
           "name": "norse"
+        },
+        {
+          "name": "brainstorming"
+        },
+        {
+          "name": "refactoring"
         }
       ]
     },
@@ -1971,6 +2637,12 @@
         },
         {
           "name": "norse"
+        },
+        {
+          "name": "docs-mentoring"
+        },
+        {
+          "name": "coaching"
         }
       ]
     },
@@ -1991,6 +2663,12 @@
         },
         {
           "name": "norse"
+        },
+        {
+          "name": "security"
+        },
+        {
+          "name": "architecture"
         }
       ]
     },
@@ -2011,6 +2689,12 @@
         },
         {
           "name": "norse"
+        },
+        {
+          "name": "security"
+        },
+        {
+          "name": "ops-reliability"
         }
       ]
     },
@@ -2031,6 +2715,12 @@
         },
         {
           "name": "norse"
+        },
+        {
+          "name": "refactoring"
+        },
+        {
+          "name": "ops-reliability"
         }
       ]
     },
@@ -2051,6 +2741,12 @@
         },
         {
           "name": "norse"
+        },
+        {
+          "name": "security"
+        },
+        {
+          "name": "debugging"
         }
       ]
     },
@@ -2071,6 +2767,12 @@
         },
         {
           "name": "norse"
+        },
+        {
+          "name": "debugging"
+        },
+        {
+          "name": "docs-mentoring"
         }
       ]
     },
@@ -2091,6 +2793,12 @@
         },
         {
           "name": "norse"
+        },
+        {
+          "name": "ops-reliability"
+        },
+        {
+          "name": "refactoring"
         }
       ]
     },
@@ -2111,6 +2819,12 @@
         },
         {
           "name": "norse"
+        },
+        {
+          "name": "architecture"
+        },
+        {
+          "name": "debugging"
         }
       ]
     },
@@ -2131,6 +2845,15 @@
         },
         {
           "name": "norse"
+        },
+        {
+          "name": "brainstorming"
+        },
+        {
+          "name": "debugging"
+        },
+        {
+          "name": "security"
         }
       ]
     },
@@ -2151,6 +2874,12 @@
         },
         {
           "name": "norse"
+        },
+        {
+          "name": "architecture"
+        },
+        {
+          "name": "docs-mentoring"
         }
       ]
     },
@@ -2171,6 +2900,12 @@
         },
         {
           "name": "norse"
+        },
+        {
+          "name": "ops-reliability"
+        },
+        {
+          "name": "architecture"
         }
       ]
     },
@@ -2191,6 +2926,12 @@
         },
         {
           "name": "norse"
+        },
+        {
+          "name": "debugging"
+        },
+        {
+          "name": "architecture"
         }
       ]
     },
@@ -2211,6 +2952,15 @@
         },
         {
           "name": "norse"
+        },
+        {
+          "name": "architecture"
+        },
+        {
+          "name": "security"
+        },
+        {
+          "name": "debugging"
         }
       ]
     },
@@ -2231,6 +2981,12 @@
         },
         {
           "name": "norse"
+        },
+        {
+          "name": "debugging"
+        },
+        {
+          "name": "ops-reliability"
         }
       ]
     },
@@ -2251,6 +3007,12 @@
         },
         {
           "name": "norse"
+        },
+        {
+          "name": "debugging"
+        },
+        {
+          "name": "ops-reliability"
         }
       ]
     },
@@ -2271,6 +3033,12 @@
         },
         {
           "name": "norse"
+        },
+        {
+          "name": "ops-reliability"
+        },
+        {
+          "name": "coaching"
         }
       ]
     },
@@ -2291,6 +3059,12 @@
         },
         {
           "name": "norse"
+        },
+        {
+          "name": "debugging"
+        },
+        {
+          "name": "coaching"
         }
       ]
     },
@@ -2311,6 +3085,12 @@
         },
         {
           "name": "norse"
+        },
+        {
+          "name": "architecture"
+        },
+        {
+          "name": "security"
         }
       ]
     },
@@ -2331,6 +3111,9 @@
         },
         {
           "name": "norse"
+        },
+        {
+          "name": "refactoring"
         }
       ]
     },
@@ -2351,6 +3134,12 @@
         },
         {
           "name": "norse"
+        },
+        {
+          "name": "debugging"
+        },
+        {
+          "name": "ops-reliability"
         }
       ]
     },
@@ -2371,6 +3160,12 @@
         },
         {
           "name": "norse"
+        },
+        {
+          "name": "security"
+        },
+        {
+          "name": "docs-mentoring"
         }
       ]
     },
@@ -2391,6 +3186,12 @@
         },
         {
           "name": "norse"
+        },
+        {
+          "name": "refactoring"
+        },
+        {
+          "name": "ops-reliability"
         }
       ]
     },
@@ -2411,6 +3212,12 @@
         },
         {
           "name": "norse"
+        },
+        {
+          "name": "ops-reliability"
+        },
+        {
+          "name": "debugging"
         }
       ]
     },
@@ -2431,6 +3238,12 @@
         },
         {
           "name": "roman"
+        },
+        {
+          "name": "debugging"
+        },
+        {
+          "name": "ops-reliability"
         }
       ]
     },
@@ -2451,6 +3264,12 @@
         },
         {
           "name": "roman"
+        },
+        {
+          "name": "brainstorming"
+        },
+        {
+          "name": "coaching"
         }
       ]
     },
@@ -2471,6 +3290,12 @@
         },
         {
           "name": "roman"
+        },
+        {
+          "name": "ops-reliability"
+        },
+        {
+          "name": "refactoring"
         }
       ]
     },
@@ -2491,6 +3316,12 @@
         },
         {
           "name": "roman"
+        },
+        {
+          "name": "docs-mentoring"
+        },
+        {
+          "name": "architecture"
         }
       ]
     },
@@ -2511,6 +3342,9 @@
         },
         {
           "name": "roman"
+        },
+        {
+          "name": "ops-reliability"
         }
       ]
     },
@@ -2531,6 +3365,12 @@
         },
         {
           "name": "roman"
+        },
+        {
+          "name": "coaching"
+        },
+        {
+          "name": "architecture"
         }
       ]
     },
@@ -2551,6 +3391,12 @@
         },
         {
           "name": "roman"
+        },
+        {
+          "name": "security"
+        },
+        {
+          "name": "architecture"
         }
       ]
     },
@@ -2571,6 +3417,12 @@
         },
         {
           "name": "roman"
+        },
+        {
+          "name": "security"
+        },
+        {
+          "name": "docs-mentoring"
         }
       ]
     },
@@ -2591,6 +3443,12 @@
         },
         {
           "name": "roman"
+        },
+        {
+          "name": "architecture"
+        },
+        {
+          "name": "ops-reliability"
         }
       ]
     },
@@ -2611,6 +3469,12 @@
         },
         {
           "name": "roman"
+        },
+        {
+          "name": "debugging"
+        },
+        {
+          "name": "brainstorming"
         }
       ]
     },
@@ -2631,6 +3495,12 @@
         },
         {
           "name": "roman"
+        },
+        {
+          "name": "docs-mentoring"
+        },
+        {
+          "name": "security"
         }
       ]
     },
@@ -2651,6 +3521,12 @@
         },
         {
           "name": "roman"
+        },
+        {
+          "name": "brainstorming"
+        },
+        {
+          "name": "docs-mentoring"
         }
       ]
     },
@@ -2671,6 +3547,12 @@
         },
         {
           "name": "roman"
+        },
+        {
+          "name": "ops-reliability"
+        },
+        {
+          "name": "brainstorming"
         }
       ]
     },
@@ -2691,6 +3573,12 @@
         },
         {
           "name": "roman"
+        },
+        {
+          "name": "architecture"
+        },
+        {
+          "name": "ops-reliability"
         }
       ]
     },
@@ -2711,6 +3599,12 @@
         },
         {
           "name": "roman"
+        },
+        {
+          "name": "ops-reliability"
+        },
+        {
+          "name": "security"
         }
       ]
     },
@@ -2731,6 +3625,12 @@
         },
         {
           "name": "roman"
+        },
+        {
+          "name": "architecture"
+        },
+        {
+          "name": "docs-mentoring"
         }
       ]
     },
@@ -2751,6 +3651,12 @@
         },
         {
           "name": "roman"
+        },
+        {
+          "name": "coaching"
+        },
+        {
+          "name": "debugging"
         }
       ]
     },
@@ -2771,6 +3677,12 @@
         },
         {
           "name": "roman"
+        },
+        {
+          "name": "docs-mentoring"
+        },
+        {
+          "name": "ops-reliability"
         }
       ]
     },
@@ -2791,6 +3703,12 @@
         },
         {
           "name": "roman"
+        },
+        {
+          "name": "security"
+        },
+        {
+          "name": "debugging"
         }
       ]
     },
@@ -2811,6 +3729,12 @@
         },
         {
           "name": "roman"
+        },
+        {
+          "name": "refactoring"
+        },
+        {
+          "name": "docs-mentoring"
         }
       ]
     },
@@ -2831,6 +3755,12 @@
         },
         {
           "name": "roman"
+        },
+        {
+          "name": "security"
+        },
+        {
+          "name": "ops-reliability"
         }
       ]
     },
@@ -2851,6 +3781,12 @@
         },
         {
           "name": "roman"
+        },
+        {
+          "name": "ops-reliability"
+        },
+        {
+          "name": "refactoring"
         }
       ]
     },
@@ -2871,6 +3807,12 @@
         },
         {
           "name": "roman"
+        },
+        {
+          "name": "architecture"
+        },
+        {
+          "name": "docs-mentoring"
         }
       ]
     },
@@ -2891,6 +3833,12 @@
         },
         {
           "name": "roman"
+        },
+        {
+          "name": "ops-reliability"
+        },
+        {
+          "name": "architecture"
         }
       ]
     },
@@ -2911,6 +3859,12 @@
         },
         {
           "name": "roman"
+        },
+        {
+          "name": "docs-mentoring"
+        },
+        {
+          "name": "ops-reliability"
         }
       ]
     },
@@ -2931,6 +3885,12 @@
         },
         {
           "name": "roman"
+        },
+        {
+          "name": "security"
+        },
+        {
+          "name": "debugging"
         }
       ]
     },
@@ -2951,6 +3911,12 @@
         },
         {
           "name": "roman"
+        },
+        {
+          "name": "ops-reliability"
+        },
+        {
+          "name": "coaching"
         }
       ]
     },
@@ -2971,6 +3937,12 @@
         },
         {
           "name": "roman"
+        },
+        {
+          "name": "ops-reliability"
+        },
+        {
+          "name": "security"
         }
       ]
     },
@@ -2991,6 +3963,9 @@
         },
         {
           "name": "roman"
+        },
+        {
+          "name": "refactoring"
         }
       ]
     },
@@ -3011,6 +3986,12 @@
         },
         {
           "name": "roman"
+        },
+        {
+          "name": "security"
+        },
+        {
+          "name": "ops-reliability"
         }
       ]
     },
@@ -3031,6 +4012,12 @@
         },
         {
           "name": "roman"
+        },
+        {
+          "name": "ops-reliability"
+        },
+        {
+          "name": "refactoring"
         }
       ]
     },
@@ -3051,6 +4038,12 @@
         },
         {
           "name": "roman"
+        },
+        {
+          "name": "coaching"
+        },
+        {
+          "name": "architecture"
         }
       ]
     },
@@ -3071,6 +4064,12 @@
         },
         {
           "name": "roman"
+        },
+        {
+          "name": "security"
+        },
+        {
+          "name": "ops-reliability"
         }
       ]
     },
@@ -3091,6 +4090,12 @@
         },
         {
           "name": "roman"
+        },
+        {
+          "name": "ops-reliability"
+        },
+        {
+          "name": "coaching"
         }
       ]
     },
@@ -3111,6 +4116,12 @@
         },
         {
           "name": "roman"
+        },
+        {
+          "name": "coaching"
+        },
+        {
+          "name": "architecture"
         }
       ]
     },
@@ -3131,6 +4142,12 @@
         },
         {
           "name": "roman"
+        },
+        {
+          "name": "refactoring"
+        },
+        {
+          "name": "ops-reliability"
         }
       ]
     },
@@ -3151,6 +4168,12 @@
         },
         {
           "name": "roman"
+        },
+        {
+          "name": "ops-reliability"
+        },
+        {
+          "name": "coaching"
         }
       ]
     },
@@ -3171,6 +4194,9 @@
         },
         {
           "name": "roman"
+        },
+        {
+          "name": "coaching"
         }
       ]
     },
@@ -3191,6 +4217,12 @@
         },
         {
           "name": "roman"
+        },
+        {
+          "name": "architecture"
+        },
+        {
+          "name": "refactoring"
         }
       ]
     },
@@ -3211,6 +4243,9 @@
         },
         {
           "name": "roman"
+        },
+        {
+          "name": "ops-reliability"
         }
       ]
     },
@@ -3231,6 +4266,12 @@
         },
         {
           "name": "roman"
+        },
+        {
+          "name": "brainstorming"
+        },
+        {
+          "name": "docs-mentoring"
         }
       ]
     },
@@ -3251,6 +4292,12 @@
         },
         {
           "name": "roman"
+        },
+        {
+          "name": "debugging"
+        },
+        {
+          "name": "docs-mentoring"
         }
       ]
     },
@@ -3271,6 +4318,12 @@
         },
         {
           "name": "roman"
+        },
+        {
+          "name": "refactoring"
+        },
+        {
+          "name": "brainstorming"
         }
       ]
     },
@@ -3291,6 +4344,9 @@
         },
         {
           "name": "roman"
+        },
+        {
+          "name": "ops-reliability"
         }
       ]
     },
@@ -3311,6 +4367,12 @@
         },
         {
           "name": "roman"
+        },
+        {
+          "name": "coaching"
+        },
+        {
+          "name": "ops-reliability"
         }
       ]
     },
@@ -3331,6 +4393,12 @@
         },
         {
           "name": "roman"
+        },
+        {
+          "name": "ops-reliability"
+        },
+        {
+          "name": "security"
         }
       ]
     },
@@ -3351,6 +4419,12 @@
         },
         {
           "name": "mr-robot"
+        },
+        {
+          "name": "security"
+        },
+        {
+          "name": "debugging"
         }
       ]
     },

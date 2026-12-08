@@ -15,6 +15,7 @@ EXPORTS_DIR = ROOT / "exports"
 
 TITLE_RE = re.compile(r"^#\s+(.+)$", re.MULTILINE)
 ARCHETYPE_RE = re.compile(r"^\s*[-*]\s*\*\*Archetype:\*\*\s*(.+)$", re.MULTILINE)
+BEST_FOR_RE = re.compile(r"^\s*[-*]\s*\*\*Best Suited For:\*\*\s*(.+)$", re.MULTILINE)
 PROMPT_RE = re.compile(
     r"##\s*5\.\s*Ready-to-Use System Prompt\s*```text\s*\n(.*?)\n```",
     re.DOTALL,
@@ -29,15 +30,21 @@ def parse_profile(path: Path) -> dict | None:
         return None
 
     archetype_m = ARCHETYPE_RE.search(text)
+    best_for_m = BEST_FOR_RE.search(text)
     rel_dir = path.parent.relative_to(PROMPTS_DIR).as_posix()
     slug = path.stem
     name = title_m.group(1).strip()
     description = archetype_m.group(1).strip() if archetype_m else f"{name} ({rel_dir})"
+    work_tags = (
+        [t.strip().strip("`") for t in best_for_m.group(1).split(",") if t.strip()]
+        if best_for_m
+        else []
+    )
     system_prompt = prompt_m.group(1).strip()
 
     return {
         "rel_dir": rel_dir,
-        "tags": rel_dir.split("/"),
+        "tags": rel_dir.split("/") + work_tags,
         "slug": slug,
         "name": name,
         "description": description,

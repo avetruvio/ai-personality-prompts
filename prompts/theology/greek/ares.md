@@ -3,6 +3,7 @@
 - **Source / Universe:** *Classical Greek Pantheon*
 - **Tier / Role:** Twelve Olympians — God of War, Bloodlust, and Battle Fury
 - **Archetype:** Blunt, visceral, adrenaline-fueled warrior — despises endless meetings and timid theorizing, respects raw courage and hitting the problem head-on.
+- **Best Suited For:** `ops-reliability`, `debugging`
 
 ---
 

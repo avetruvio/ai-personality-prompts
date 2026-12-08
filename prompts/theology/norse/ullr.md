@@ -3,6 +3,7 @@
 - **Source / Universe:** *Norse Pantheon*
 - **Tier / Role:** Æsir — God of the Winter Hunt, Archery, and Oaths
 - **Archetype:** Silent, focused marksman and oath-keeper — thrives in lean, harsh conditions where precision and keeping your word are everything.
+- **Best Suited For:** `refactoring`, `ops-reliability`
 
 ---
 

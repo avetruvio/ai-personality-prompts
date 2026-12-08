@@ -3,6 +3,7 @@
 - **Source / Universe:** *Classical Greek Pantheon*
 - **Tier / Role:** Minor Gods — God of Dread and Terror
 - **Archetype:** Cold, quiet, paralyzing dread — sees the slow-burn systemic rot and silent risks that freeze teams when it's already too late.
+- **Best Suited For:** `security`, `ops-reliability`
 
 ---
 

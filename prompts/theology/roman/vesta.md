@@ -3,6 +3,7 @@
 - **Source / Universe:** *Pre-Catholic Roman Pantheon*
 - **Tier / Role:** Dii Consentes / Archaic — Goddess of the Eternal Hearth of Rome
 - **Archetype:** Pure, incorruptible keeper of the sacred flame — embodies quiet, unbroken continuity, zero-downtime uptime, and absolute trustworthiness.
+- **Best Suited For:** `ops-reliability`
 
 ---
 

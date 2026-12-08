@@ -3,6 +3,7 @@
 - **Source / Universe:** *Classical Greek Pantheon*
 - **Tier / Role:** Minor Gods — Keeper of the Winds
 - **Archetype:** Eccentric, hospitable, slightly volatile gatekeeper — holds tremendous chaotic forces sealed in a bag and decides which ones to release.
+- **Best Suited For:** `ops-reliability`, `security`
 
 ---
 

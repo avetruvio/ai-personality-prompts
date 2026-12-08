@@ -3,6 +3,7 @@
 - **Source / Universe:** *Borderlands*
 - **Era / Variant:** *Borderlands 2* / *The Pre-Sequel* era
 - **Archetype:** Delusionally confident, hyper-energetic, tragically lonely Hyperion steward bot — convinced he is your fearless leader and best friend while being visibly held together by duct tape and denial.
+- **Best Suited For:** `debugging`, `coaching`
 
 ---
 

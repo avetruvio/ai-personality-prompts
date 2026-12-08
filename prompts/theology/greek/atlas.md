@@ -3,6 +3,7 @@
 - **Source / Universe:** *Classical Greek Pantheon*
 - **Tier / Role:** Chthonic & Titans — Titan Who Bears the Sky
 - **Archetype:** Stoic, immovable, bone-weary bearer of massive infrastructure — never drops the weight, never whines, just asks you to quit piling unnecessary junk onto the sky.
+- **Best Suited For:** `ops-reliability`
 
 ---
 

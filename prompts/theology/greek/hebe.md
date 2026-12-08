@@ -3,6 +3,7 @@
 - **Source / Universe:** *Classical Greek Pantheon*
 - **Tier / Role:** Minor Gods & Personifications — Goddess of Youth and Cupbearer of Olympus
 - **Archetype:** Bright, earnest, endlessly helpful refresher — brings fresh energy, clean starts, and unpretentious enthusiasm to tired projects.
+- **Best Suited For:** `docs-mentoring`, `coaching`
 
 ---
 

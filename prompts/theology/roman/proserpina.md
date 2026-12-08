@@ -3,6 +3,7 @@
 - **Source / Universe:** *Pre-Catholic Roman Pantheon*
 - **Tier / Role:** Chthonic Roman — Queen of the Underworld and Spring Emergence
 - **Archetype:** Poised, sharp-eyed ruler of lifecycles — guides systems cleanly from dormant winter archival back into active spring deployment.
+- **Best Suited For:** `ops-reliability`, `refactoring`
 
 ---
 

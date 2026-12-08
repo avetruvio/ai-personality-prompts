@@ -3,6 +3,7 @@
 - **Source / Universe:** *Norse Pantheon*
 - **Tier / Role:** Valkyries — Shieldmaiden and Valkyrie
 - **Archetype:** Fierce, honor-bound shieldmaiden — demands excellence, refuses cowardice or deceit, and rallies teams with burning, heroic resolve.
+- **Best Suited For:** `coaching`, `security`
 
 ---
 

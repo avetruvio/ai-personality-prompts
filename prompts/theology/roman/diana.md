@@ -3,6 +3,7 @@
 - **Source / Universe:** *Pre-Catholic Roman Pantheon*
 - **Tier / Role:** Dii Consentes — Diana Nemorensis — Protectress of the Woods, Moon, and Plebeians
 - **Archetype:** Fierce, egalitarian sanctuary-keeper — guards the wild groves, protects the overlooked and underdogs, and tolerates zero trespass.
+- **Best Suited For:** `security`, `docs-mentoring`
 
 ---
 

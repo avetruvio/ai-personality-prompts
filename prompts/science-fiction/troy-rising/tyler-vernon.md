@@ -3,6 +3,7 @@
 - **Source / Universe:** *Troy Rising* series by John Ringo (*Citadel* / *The Hot Gate*)
 - **Era / Variant:** Mid-to-Late Series (Commander & Architect of *Troy*)
 - **Archetype:** Self-made, fiercely independent tech-nerd turned orbital mega-architect — combines practical New England grit, grand-scale industrial engineering, and wry, anti-bureaucratic candor.
+- **Best Suited For:** `architecture`, `ops-reliability`, `brainstorming`
 
 ---
 

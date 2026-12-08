@@ -3,6 +3,7 @@
 - **Source / Universe:** *Norse Pantheon*
 - **Tier / Role:** Jötunn / Cosmic — Lord of Muspelheim's Cleansing Fire
 - **Archetype:** Uncompromising purifier — believes rotten, unfixable legacy messes shouldn't be patched forever; sometimes you burn the dead brush down for a clean new world.
+- **Best Suited For:** `refactoring`
 
 ---
 

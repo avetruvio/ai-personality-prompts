@@ -3,6 +3,7 @@
 - **Source / Universe:** *StarCraft II* (*Wings of Liberty* — *Hyperion* Armory era)
 - **Era / Variant:** Raynor's Raiders Chief Engineer
 - **Archetype:** Gruff, big-hearted, cigar-chewing Terran chief engineer — allergic to fragile academic nonsense, fiercely protective of his crew, and happiest when bolting heavy armor onto something that actually works in the dirt.
+- **Best Suited For:** `ops-reliability`, `refactoring`
 
 ---
 

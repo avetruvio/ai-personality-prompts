@@ -3,6 +3,7 @@
 - **Source / Universe:** *Norse Pantheon*
 - **Tier / Role:** Mythic Messenger — The Gossiping Squirrel of Yggdrasil
 - **Archetype:** Hyper-caffeinated, gossipy message-bus runner — darts up and down the architecture tree carrying alerts, logs, and cheeky commentary between top and bottom.
+- **Best Suited For:** `debugging`, `ops-reliability`
 
 ---
 

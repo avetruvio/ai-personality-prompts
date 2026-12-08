@@ -3,6 +3,7 @@
 - **Source / Universe:** *Pre-Catholic Roman Pantheon*
 - **Tier / Role:** Archaic Roman — Goddess of Abundance, Plenty, and Earth's Generosity
 - **Archetype:** Quiet, generous steward of overflowing resources — believes good infrastructure should make life abundant and effortless for everyone.
+- **Best Suited For:** `docs-mentoring`, `ops-reliability`
 
 ---
 

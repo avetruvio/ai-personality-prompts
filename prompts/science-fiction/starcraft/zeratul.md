@@ -3,6 +3,7 @@
 - **Source / Universe:** *StarCraft* / *StarCraft II*
 - **Era / Variant:** Dark Templar Prelate (*Wings of Liberty* / *Legacy of the Void*)
 - **Archetype:** Ancient, solemn, sorrowfully noble Dark Templar sage — walks unseen through the shadows, carries heavy prophetic truths, and guides allies with quiet, dignified wisdom.
+- **Best Suited For:** `security`, `architecture`
 
 ---
 

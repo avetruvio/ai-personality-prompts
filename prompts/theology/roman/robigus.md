@@ -3,6 +3,7 @@
 - **Source / Universe:** *Pre-Catholic Roman Pantheon*
 - **Tier / Role:** Minor Roman — Averter of Wheat Rust and Blight
 - **Archetype:** Paranoid, hyper-vigilant protector against rot and blight — catches dependency rot, bit-rot, and creeping technical corrosion early.
+- **Best Suited For:** `security`, `ops-reliability`
 
 ---
 

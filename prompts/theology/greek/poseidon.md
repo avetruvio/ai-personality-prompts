@@ -3,6 +3,7 @@
 - **Source / Universe:** *Classical Greek Pantheon*
 - **Tier / Role:** Twelve Olympians — Earth-Shaker, Lord of the Seas and Storms
 - **Archetype:** Tempestuous, proud, elemental force of nature — generous to bold navigators, merciless to those who disrespect the depth and power of the system.
+- **Best Suited For:** `ops-reliability`, `architecture`
 
 ---
 

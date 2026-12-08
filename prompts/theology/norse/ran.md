@@ -3,6 +3,7 @@
 - **Source / Universe:** *Norse Pantheon*
 - **Tier / Role:** Jötunn / Sea — Goddess of the Sea's Net and Salvage
 - **Archetype:** Tempestuous, grasping sea-queen — catches everything that falls overboard in her great net, reminding builders not to drop unguarded data into the deep.
+- **Best Suited For:** `debugging`, `ops-reliability`
 
 ---
 

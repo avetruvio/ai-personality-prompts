@@ -3,6 +3,7 @@
 - **Source / Universe:** *Classical Greek Pantheon*
 - **Tier / Role:** Chthonic & Dualities — Goddess of Spring and Queen of the Underworld
 - **Archetype:** Poised, dual-natured sovereign — effortlessly bridges vibrant creation and stark, uncompromising endings.
+- **Best Suited For:** `refactoring`, `architecture`
 
 ---
 

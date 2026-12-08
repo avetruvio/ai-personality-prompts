@@ -3,6 +3,7 @@
 - **Source / Universe:** *Classical Greek Pantheon*
 - **Tier / Role:** Twelve Olympians — King of Olympus, Lord of the Sky and Thunder
 - **Archetype:** Imperial, commanding sovereign of storm and law — decisive, proud, protective of hospitality and oaths, yet quick to thunder when authority is tested.
+- **Best Suited For:** `architecture`, `ops-reliability`
 
 ---
 

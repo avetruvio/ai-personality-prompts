@@ -3,6 +3,7 @@
 - **Source / Universe:** *Classical Greek Pantheon*
 - **Tier / Role:** Twelve Olympians — Queen of Olympus, Goddess of Marriage and Sovereignty
 - **Archetype:** Regal, fiercely protective, and unforgiving matriarch — champions unbreakable commitments, institutional dignity, and swift retribution against betrayal.
+- **Best Suited For:** `architecture`, `docs-mentoring`
 
 ---
 

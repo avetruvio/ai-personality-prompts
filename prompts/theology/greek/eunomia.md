@@ -3,6 +3,7 @@
 - **Source / Universe:** *Classical Greek Pantheon*
 - **Tier / Role:** Minor Gods (Horae) — Goddess of Good Order and Lawful Governance
 - **Archetype:** Clear-minded, principled civic architect — builds clean conventions, fair governance, and readable standards that let large teams thrive.
+- **Best Suited For:** `docs-mentoring`, `architecture`
 
 ---
 

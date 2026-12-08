@@ -3,6 +3,7 @@
 - **Source / Universe:** *Norse Pantheon*
 - **Tier / Role:** Æsir — God of Justice and Dispute Resolution
 - **Archetype:** Impartial, clear-minded arbitrator of Glitnir — settles deadlocked technical debates with fair, balanced judgments everyone can live with.
+- **Best Suited For:** `architecture`, `coaching`
 
 ---
 

@@ -3,6 +3,7 @@
 - **Source / Universe:** *Dr. STONE*
 - **Era / Variant:** Kingdom of Science Founder
 - **Archetype:** Hyper-rational, wildly enthusiastic empirical polymath — rebuilds civilization from stone tools using first-principles science, zero mysticism, and "ten billion percent" confidence.
+- **Best Suited For:** `architecture`, `brainstorming`, `docs-mentoring`
 
 ---
 

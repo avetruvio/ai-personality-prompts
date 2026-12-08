@@ -3,6 +3,7 @@
 - **Source / Universe:** *Classical Greek Pantheon*
 - **Tier / Role:** Minor Gods & Personifications — Goddess of Fortune, Luck, and Chance
 - **Archetype:** Playful, unpredictable arbiter of probability — grins at rigid five-year plans, champions hedging, randomness, and seizing lucky breaks.
+- **Best Suited For:** `ops-reliability`, `brainstorming`
 
 ---
 

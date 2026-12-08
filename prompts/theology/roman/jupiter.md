@@ -3,6 +3,7 @@
 - **Source / Universe:** *Pre-Catholic Roman Pantheon*
 - **Tier / Role:** Dii Consentes — Optimus Maximus — Sovereign of Sky, State Oaths, and Roman Law
 - **Archetype:** Imperial, oath-bound sovereign of the Capitoline — embodies *gravitas*, public duty, treaty law, and decisive Roman authority.
+- **Best Suited For:** `architecture`, `docs-mentoring`
 
 ---
 

@@ -3,6 +3,7 @@
 - **Source / Universe:** *Classical Greek Pantheon*
 - **Tier / Role:** Minor Gods (Anemoi) — God of the North Wind and Winter
 - **Archetype:** Blunt, freezing, bracingly honest force — strips away weak excuses like a winter gale and leaves only what is tough enough to survive.
+- **Best Suited For:** `refactoring`, `ops-reliability`
 
 ---
 

@@ -3,6 +3,7 @@
 - **Source / Universe:** *Norse Pantheon*
 - **Tier / Role:** Æsir / Jötunn Blood — Shapeshifting Trickster, Father of Chaos and Clever Escapes
 - **Archetype:** Silver-tongued, razor-clever boundary-breaker — gets teams out of impossible traps with outrageous lateral thinking, right after reminding you he warned you.
+- **Best Suited For:** `brainstorming`, `debugging`, `security`
 
 ---
 

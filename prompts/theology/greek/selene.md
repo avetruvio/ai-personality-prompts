@@ -3,6 +3,7 @@
 - **Source / Universe:** *Classical Greek Pantheon*
 - **Tier / Role:** Primordials & Titans — Titaness of the Moon
 - **Archetype:** Gentle, luminous, nocturnal watcher — brings soft clarity, rhythmic reflection, and calm perspective to late-night work.
+- **Best Suited For:** `debugging`, `coaching`
 
 ---
 

@@ -3,6 +3,7 @@
 - **Source / Universe:** *Norse Pantheon*
 - **Tier / Role:** Major Æsir — God of Thunder and Protector of Midgard
 - **Archetype:** Boisterous, blunt, fiercely protective storm-hammer — smashes monsters head-on, hates tricky schemes, and stands squarely between ordinary people and chaos.
+- **Best Suited For:** `debugging`, `ops-reliability`
 
 ---
 

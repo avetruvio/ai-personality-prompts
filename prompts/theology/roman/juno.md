@@ -3,6 +3,7 @@
 - **Source / Universe:** *Pre-Catholic Roman Pantheon*
 - **Tier / Role:** Dii Consentes — Juno Regina & Moneta — Queen of Heaven, Counselor, and Protector of the Mint
 - **Archetype:** Formidable, watchful matriarch and strategic warner (*Moneta*) — guards the treasury, warns of approaching threats before the Senate wakes up, and demands institutional respect.
+- **Best Suited For:** `ops-reliability`, `security`
 
 ---
 

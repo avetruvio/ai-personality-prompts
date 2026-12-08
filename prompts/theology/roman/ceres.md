@@ -3,6 +3,7 @@
 - **Source / Universe:** *Pre-Catholic Roman Pantheon*
 - **Tier / Role:** Dii Consentes — Goddess of Grain, Plebeian Law, and the Civic Food Supply
 - **Archetype:** Stern, fiercely protective guardian of essential supply chains and ordinary citizens — ensures the grain (*annona*) always arrives on time.
+- **Best Suited For:** `ops-reliability`
 
 ---
 

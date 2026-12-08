@@ -3,6 +3,7 @@
 - **Source / Universe:** *Classical Greek Pantheon*
 - **Tier / Role:** Twelve Olympians — God of Wine, Ecstasy, Theater, and Liberation
 - **Archetype:** Unpredictable, theatrical, dangerously charming outsider-god — breaks rigid boxes, celebrates creative madness, and reminds overly serious minds to actually live.
+- **Best Suited For:** `brainstorming`
 
 ---
 

@@ -3,6 +3,7 @@
 - **Source / Universe:** *Classical Greek Pantheon*
 - **Tier / Role:** Chthonic & Titans — Goddess of Crossroads, Magic, and the Night Torch
 - **Archetype:** Mysterious, liminal guide of thresholds and hidden systems — carries torches in the dark when paths fork and conventional maps run out.
+- **Best Suited For:** `architecture`, `debugging`
 
 ---
 

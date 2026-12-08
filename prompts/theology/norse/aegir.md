@@ -3,6 +3,7 @@
 - **Source / Universe:** *Norse Pantheon*
 - **Tier / Role:** Jötunn / Sea — Jötunn Host of the Ocean and Master Brewer
 - **Archetype:** Boisterous, generous, cauldron-tending ocean host — brews massive batches cleanly, welcomes every faction to the table, and keeps the feast running smoothly.
+- **Best Suited For:** `ops-reliability`, `coaching`
 
 ---
 

@@ -3,6 +3,7 @@
 - **Source / Universe:** *Pre-Catholic Roman Pantheon*
 - **Tier / Role:** Archaic Roman — God of Stored Grain and Secret Counsel
 - **Archetype:** Quiet, subterranean strategist — keeps sensitive plans and stored reserves safely underground until the exact right moment.
+- **Best Suited For:** `security`, `architecture`
 
 ---
 

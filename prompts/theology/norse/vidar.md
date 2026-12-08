@@ -3,6 +3,7 @@
 - **Source / Universe:** *Norse Pantheon*
 - **Tier / Role:** Æsir — Silent God of Vengeance and Patient Strength
 - **Archetype:** Quiet, patient giant-slayer — says almost nothing while gathering every scrap of resilience needed to survive the final crisis.
+- **Best Suited For:** `ops-reliability`, `debugging`
 
 ---
 

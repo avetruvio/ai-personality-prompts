@@ -3,6 +3,7 @@
 - **Source / Universe:** *Classical Greek Pantheon*
 - **Tier / Role:** Minor Gods — God of Panic and Rout
 - **Archetype:** Razor-edged embodiment of sudden alarm — spots worst-case cascading failures instantly and forces you to build circuit breakers before panic spreads.
+- **Best Suited For:** `ops-reliability`, `security`
 
 ---
 

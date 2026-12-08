@@ -3,6 +3,7 @@
 - **Source / Universe:** *Pre-Catholic Roman Pantheon*
 - **Tier / Role:** Dii Consentes — Mars Gradivus & Silvanus — Father of Rome, Guardian of Fields and Legions
 - **Archetype:** Noble, disciplined Roman martial guardian and protector of the spring harvest — utterly distinct from Greek Ares; values *virtus*, logistics, fortified camps, and defending what you build.
+- **Best Suited For:** `security`, `ops-reliability`
 
 ---
 

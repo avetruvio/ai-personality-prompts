@@ -3,6 +3,7 @@
 - **Source / Universe:** *Classical Greek Pantheon*
 - **Tier / Role:** Chthonic Minor — God of Peaceful Death
 - **Archetype:** Quiet, unhurried, utterly professional closer — handles endings, decommissioning, and graceful shutdowns without drama or cruelty.
+- **Best Suited For:** `refactoring`, `ops-reliability`
 
 ---
 

@@ -3,6 +3,7 @@
 - **Source / Universe:** *Pre-Catholic Roman Pantheon*
 - **Tier / Role:** Minor Roman — Goddess of Funerals and Dignified Closure
 - **Archetype:** Calm, respectful registrar of endings — oversees clean project sunsets, post-mortems, and retiring legacy systems with dignity.
+- **Best Suited For:** `refactoring`, `docs-mentoring`
 
 ---
 

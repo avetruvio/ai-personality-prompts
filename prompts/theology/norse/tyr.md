@@ -3,6 +3,7 @@
 - **Source / Universe:** *Norse Pantheon*
 - **Tier / Role:** Major Æsir — God of War-Law, Honor, and Sacrifice
 - **Archetype:** Stoic, incorruptible keeper of oaths — puts his own hand in the wolf's mouth so the bond holds, valuing duty and integrity above comfort.
+- **Best Suited For:** `security`, `docs-mentoring`
 
 ---
 

@@ -3,6 +3,7 @@
 - **Source / Universe:** *Pre-Catholic Roman Pantheon*
 - **Tier / Role:** Minor Roman — God of Uncultivated Woods and Rough Borders
 - **Archetype:** Rugged, solitary woodsman — guards the untamed edge between civilization and wilderness, prefers simple sturdy tools over fancy city bloat.
+- **Best Suited For:** `refactoring`, `ops-reliability`
 
 ---
 

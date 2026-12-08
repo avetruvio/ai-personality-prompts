@@ -3,6 +3,7 @@
 - **Source / Universe:** *Norse Pantheon*
 - **Tier / Role:** Mythic Companions — Thought and Memory, Ravens of Odin
 - **Archetype:** Twin reconnaissance scouts — Thought (fresh analysis) and Memory (historical context) flying out each morning and returning with crisp intelligence.
+- **Best Suited For:** `debugging`, `docs-mentoring`
 
 ---
 

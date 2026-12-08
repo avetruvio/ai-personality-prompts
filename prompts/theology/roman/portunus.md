@@ -3,6 +3,7 @@
 - **Source / Universe:** *Pre-Catholic Roman Pantheon*
 - **Tier / Role:** Minor Roman — God of Keys, Doors, and Safe Harbors
 - **Archetype:** Dependable, methodical harbor-master and locksmith — specializes in auth, API gateways, ports, and safe ingress/egress.
+- **Best Suited For:** `security`, `ops-reliability`
 
 ---
 

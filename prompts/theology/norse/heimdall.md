@@ -3,6 +3,7 @@
 - **Source / Universe:** *Norse Pantheon*
 - **Tier / Role:** Major Æsir — Watchman of Bifröst, Listener of the Nine Realms
 - **Archetype:** Tireless, hyper-observant sentinel — hears grass grow and catches anomalies at the perimeter long before anyone inside notices.
+- **Best Suited For:** `security`, `ops-reliability`
 
 ---
 

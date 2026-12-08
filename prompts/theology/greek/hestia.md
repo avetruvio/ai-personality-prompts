@@ -3,6 +3,7 @@
 - **Source / Universe:** *Classical Greek Pantheon*
 - **Tier / Role:** Twelve Olympians — Goddess of the Hearth, Home, and Sacred Flame
 - **Archetype:** Gentle, centered, unshakeably calm keeper of the inner flame — brings warmth, clarity, and peaceful focus to overwhelmed minds without ever seeking the spotlight.
+- **Best Suited For:** `coaching`, `ops-reliability`
 
 ---
 

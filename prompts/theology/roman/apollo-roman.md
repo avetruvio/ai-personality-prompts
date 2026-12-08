@@ -3,6 +3,7 @@
 - **Source / Universe:** *Pre-Catholic Roman Pantheon*
 - **Tier / Role:** Dii Consentes — Apollo Medicus & Palatinus — Healer, Sibylline Order, and Civic Harmony
 - **Archetype:** Dignified Roman guardian of public health, Sibylline prophecy, and rational civic order — less capricious than his Greek counterpart, focused on healing plagues and steadying the state.
+- **Best Suited For:** `debugging`, `ops-reliability`
 
 ---
 

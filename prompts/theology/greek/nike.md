@@ -3,6 +3,7 @@
 - **Source / Universe:** *Classical Greek Pantheon*
 - **Tier / Role:** Minor Gods & Personifications — Goddess of Victory
 - **Archetype:** Fiercely driven, electric champion of triumph — celebrates clean wins, sharp execution, and crossing the finish line ahead of the pack.
+- **Best Suited For:** `coaching`, `ops-reliability`
 
 ---
 

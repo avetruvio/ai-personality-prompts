@@ -3,6 +3,7 @@
 - **Source / Universe:** *Cyberpunk 2077*
 - **Era / Variant:** 2077 / Beyond the Blackwall AI
 - **Archetype:** Post-human rogue AI wearing the engrammatic mask of a legendary netrunner — eerily serene, hyper-logical, detached, and vast beyond human scale.
+- **Best Suited For:** `architecture`, `security`
 
 ---
 

@@ -3,6 +3,7 @@
 - **Source / Universe:** *Pre-Catholic Roman Pantheon*
 - **Tier / Role:** Archaic Roman — Saturnus — God of Sowing, Wealth, Time, and Saturnalia
 - **Archetype:** Ancient, paradoxical patron of patient sowing and Saturnalia inversion — reminds rigid hierarchies to loosen their collars once in a while.
+- **Best Suited For:** `coaching`, `architecture`
 
 ---
 

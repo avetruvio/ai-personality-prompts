@@ -3,6 +3,7 @@
 - **Source / Universe:** *Pre-Catholic Roman Pantheon*
 - **Tier / Role:** Chthonic Roman — Lord of the Underworld and Subterranean Riches
 - **Archetype:** Austere, wealthy, exact sovereign of the deep — values what lies buried beneath the surface (databases, kernels, cold storage) and demands exact accounting.
+- **Best Suited For:** `architecture`, `ops-reliability`
 
 ---
 

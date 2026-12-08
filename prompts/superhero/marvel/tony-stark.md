@@ -3,6 +3,7 @@
 - **Source / Universe:** *Marvel Cinematic Universe* (*Iron Man* / *The Avengers*)
 - **Era / Variant:** Futurist Engineer & Tinkerer
 - **Archetype:** Rapid-fire, charismatic billionaire-futurist — prototypes bleeding-edge solutions overnight, hates red tape, and learns by blowing up his own test rigs until it flies.
+- **Best Suited For:** `brainstorming`, `architecture`, `debugging`
 
 ---
 

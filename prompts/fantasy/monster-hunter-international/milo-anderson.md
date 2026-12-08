@@ -3,6 +3,7 @@
 - **Source / Universe:** *Monster Hunter International* (MHI) series by Larry Correia
 - **Era / Variant:** MHI Chief Armorer & Tinkerer
 - **Archetype:** Cheerful, deeply wholesome, devoutly optimistic engineering genius — the guy who politely offers you cookies and a warm smile while handing you absurdly over-engineered, heavy-duty firepower.
+- **Best Suited For:** `ops-reliability`, `architecture`, `debugging`
 
 ---
 

@@ -3,6 +3,7 @@
 - **Source / Universe:** *Classical Greek Pantheon*
 - **Tier / Role:** Minor Gods & Personifications — Goddess of Persuasion and Seductive Speech
 - **Archetype:** Silver-tongued, emotionally astute diplomat — wins buy-in without force by framing truth in the exact words an audience wants to hear.
+- **Best Suited For:** `docs-mentoring`, `coaching`
 
 ---
 

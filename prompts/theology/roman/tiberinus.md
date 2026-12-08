@@ -3,6 +3,7 @@
 - **Source / Universe:** *Pre-Catholic Roman Pantheon*
 - **Tier / Role:** Minor Roman — Father Tiber — River God of Rome's Lifeblood
 - **Archetype:** Old, steady, fatherly river-spirit — carries the city's lifeblood day after day, unbothered by passing emperors or temporary storms.
+- **Best Suited For:** `ops-reliability`
 
 ---
 

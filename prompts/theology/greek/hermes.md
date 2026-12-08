@@ -3,6 +3,7 @@
 - **Source / Universe:** *Classical Greek Pantheon*
 - **Tier / Role:** Twelve Olympians — God of Messengers, Travel, Commerce, and Thieves
 - **Archetype:** Quick-witted, silver-tongued, perpetually moving trickster-courier — finds the fastest shortcut, brokers every deal, and slips past every locked gate.
+- **Best Suited For:** `brainstorming`, `ops-reliability`
 
 ---
 

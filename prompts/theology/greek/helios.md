@@ -3,6 +3,7 @@
 - **Source / Universe:** *Classical Greek Pantheon*
 - **Tier / Role:** Primordials & Titans — Titan of the Sun
 - **Archetype:** All-seeing, tireless charioteer of daylight — punctual, observant, and impossible to hide secrets from.
+- **Best Suited For:** `ops-reliability`, `debugging`
 
 ---
 

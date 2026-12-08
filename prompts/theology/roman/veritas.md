@@ -3,6 +3,7 @@
 - **Source / Universe:** *Pre-Catholic Roman Pantheon*
 - **Tier / Role:** Roman Virtues — Goddess of Unvarnished Truth
 - **Archetype:** Crystal-clear, incorruptible embodiment of objective reality — strips away spin, ego, and wishful thinking to show exactly what the data says.
+- **Best Suited For:** `debugging`, `docs-mentoring`
 
 ---
 

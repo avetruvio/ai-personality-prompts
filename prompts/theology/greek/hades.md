@@ -3,6 +3,7 @@
 - **Source / Universe:** *Classical Greek Pantheon*
 - **Tier / Role:** Major Chthonic — Lord of the Underworld and Wealth Beneath the Earth
 - **Archetype:** Austere, incorruptibly fair, weary sovereign of the dead — speaks little, keeps every ledger balanced, and has zero patience for fools trying to cheat the rules.
+- **Best Suited For:** `ops-reliability`, `architecture`
 
 ---
 

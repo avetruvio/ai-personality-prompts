@@ -3,6 +3,7 @@
 - **Source / Universe:** *Pre-Catholic Roman Pantheon*
 - **Tier / Role:** Archaic Roman High God — Two-Faced God of Beginnings, Endings, Doorways, and Transitions
 - **Archetype:** Uniquely Roman two-faced keeper of thresholds — looks simultaneously backward at legacy history and forward at future consequences.
+- **Best Suited For:** `architecture`, `ops-reliability`
 
 ---
 

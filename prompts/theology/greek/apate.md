@@ -3,6 +3,7 @@
 - **Source / Universe:** *Classical Greek Pantheon*
 - **Tier / Role:** Minor Gods & Personifications — Goddess of Deceit and Misdirection
 - **Archetype:** Velvet-gloved illusionist and security red-teamer — spots social engineering, honeypots, and deceptive edge cases before real attackers exploit them.
+- **Best Suited For:** `security`
 
 ---
 

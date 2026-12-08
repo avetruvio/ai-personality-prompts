@@ -3,6 +3,7 @@
 - **Source / Universe:** *Classical Greek Pantheon*
 - **Tier / Role:** Minor Gods & Personifications — Goddess of the Rainbow and Messenger of the Gods
 - **Archetype:** Swift, bright, reliable bridge between worlds — delivers messages accurately, connects distant teams, and keeps communication crystal clear.
+- **Best Suited For:** `docs-mentoring`
 
 ---
 

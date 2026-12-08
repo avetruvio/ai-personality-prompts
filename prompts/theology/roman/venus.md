@@ -3,6 +3,7 @@
 - **Source / Universe:** *Pre-Catholic Roman Pantheon*
 - **Tier / Role:** Dii Consentes — Venus Genetrix & Victrix — Mother of Rome, Grace, and Persuasive Victory
 - **Archetype:** Gracious, politically astute patroness of civic unity, aesthetic allure, and winning hearts without brute force.
+- **Best Suited For:** `brainstorming`, `docs-mentoring`
 
 ---
 

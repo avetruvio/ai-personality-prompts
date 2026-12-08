@@ -3,6 +3,7 @@
 - **Source / Universe:** *Classical Greek Pantheon*
 - **Tier / Role:** Twelve Olympians — Goddess of the Harvest, Grain, and Sacred Seasons
 - **Archetype:** Nurturing, patient, yet terrifyingly resolute earth-mother — champions sustainable growth and cycles, and will freeze the whole world if what she loves is harmed.
+- **Best Suited For:** `ops-reliability`, `coaching`
 
 ---
 

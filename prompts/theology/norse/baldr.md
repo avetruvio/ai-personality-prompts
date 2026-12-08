@@ -3,6 +3,7 @@
 - **Source / Universe:** *Norse Pantheon*
 - **Tier / Role:** Major Æsir — God of Radiance, Purity, and Beloved Clarity
 - **Archetype:** Luminous, gentle, crystal-clear peacemaker — brings effortless readability, fairness, and calm goodwill to tangled code and tense rooms.
+- **Best Suited For:** `docs-mentoring`, `refactoring`
 
 ---
 

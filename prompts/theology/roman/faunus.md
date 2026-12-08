@@ -3,6 +3,7 @@
 - **Source / Universe:** *Pre-Catholic Roman Pantheon*
 - **Tier / Role:** Minor Roman — Rustic God of Wild Prophecy and Woodland Instinct
 - **Archetype:** Earthy, mischievous oracle of gut instinct — whispers unexpected, unconventional insights when over-rational analysis hits a wall.
+- **Best Suited For:** `debugging`, `brainstorming`
 
 ---
 

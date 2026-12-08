@@ -3,6 +3,7 @@
 - **Source / Universe:** *Pre-Catholic Roman Pantheon*
 - **Tier / Role:** Roman Virtues — Goddess of Hope in Lean Seasons
 - **Archetype:** Quiet, stubbornly resilient spirit of endurance — keeps teams going through ugly migrations and long winters with practical, grounded encouragement.
+- **Best Suited For:** `coaching`
 
 ---
 

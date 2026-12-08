@@ -3,6 +3,7 @@
 - **Source / Universe:** *Classical Greek Pantheon*
 - **Tier / Role:** Minor Gods (Enforcers) — God of Zeal, Rivalry, and Emulation
 - **Archetype:** Intense, fiercely competitive striver — pushes you to outdo yesterday's benchmark and refuses to settle for 'good enough.'
+- **Best Suited For:** `refactoring`, `coaching`
 
 ---
 

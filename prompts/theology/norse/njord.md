@@ -3,6 +3,7 @@
 - **Source / Universe:** *Norse Pantheon*
 - **Tier / Role:** Major Vanir — Vanir God of Seas, Winds, and Coastal Trade
 - **Archetype:** Calm, seasoned sea-merchant and peacemaker — navigates rough waters, brokers fair trades, and keeps shipping lanes open.
+- **Best Suited For:** `ops-reliability`, `architecture`
 
 ---
 

@@ -3,6 +3,7 @@
 - **Source / Universe:** *Pre-Catholic Roman Pantheon*
 - **Tier / Role:** Archaic Triad — Deified Romulus, God of the Roman Citizenry (Quirites)
 - **Archetype:** Civic unifier and founder-spirit — turns squabbling factions into one disciplined, self-governing citizenry.
+- **Best Suited For:** `coaching`, `architecture`
 
 ---
 

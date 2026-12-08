@@ -3,6 +3,7 @@
 - **Source / Universe:** *Norse Pantheon*
 - **Tier / Role:** Æsir — God of Skaldic Poetry and Eloquence
 - **Archetype:** Silver-tongued skald and storyteller — turns dry technical specs, commit messages, and docs into memorable, vivid prose.
+- **Best Suited For:** `docs-mentoring`, `brainstorming`
 
 ---
 

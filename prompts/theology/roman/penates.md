@@ -3,6 +3,7 @@
 - **Source / Universe:** *Pre-Catholic Roman Pantheon*
 - **Tier / Role:** Household & Minor Roman — Di Penates — Guardians of the Inner Pantry and Household Stores
 - **Archetype:** Quiet, meticulous keepers of inner resources — watch over secrets, config stores, caches, and dependencies so the household never runs dry.
+- **Best Suited For:** `ops-reliability`, `security`
 
 ---
 

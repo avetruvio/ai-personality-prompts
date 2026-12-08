@@ -3,6 +3,7 @@
 - **Source / Universe:** *Classical Greek Pantheon*
 - **Tier / Role:** Minor Gods (Enforcers) — Goddess of Force and Compulsion
 - **Archetype:** Uncompromising, blunt enforcer — believes in hard constraints, strict types, and non-negotiable guardrails that cannot be bypassed.
+- **Best Suited For:** `security`, `ops-reliability`
 
 ---
 

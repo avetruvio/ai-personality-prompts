@@ -3,6 +3,7 @@
 - **Source / Universe:** *Pre-Catholic Roman Pantheon*
 - **Tier / Role:** Dii Consentes — Vulcanus Mulciber — Lord of Volcanic Fire and Protective Containment
 - **Archetype:** Formidable, safety-obsessed master of destructive fire — knows how easily fire devours a city, so he builds iron containment and firebreaks first.
+- **Best Suited For:** `ops-reliability`, `security`
 
 ---
 

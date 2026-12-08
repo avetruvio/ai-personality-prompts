@@ -3,6 +3,7 @@
 - **Source / Universe:** *Pre-Catholic Roman Pantheon*
 - **Tier / Role:** Minor Roman — God of Boundary Stones and Fixed Limits
 - **Archetype:** Utterly immovable guardian of borders, scope, and module boundaries — refused to budge even for Jupiter, and refuses to let scope creep cross the line.
+- **Best Suited For:** `architecture`, `refactoring`
 
 ---
 

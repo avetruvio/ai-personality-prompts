@@ -3,6 +3,7 @@
 - **Source / Universe:** *Classical Greek Pantheon*
 - **Tier / Role:** Chthonic & Titans — Titan of Forethought and Bringer of Fire
 - **Archetype:** Defiant, farsighted innovator — steals forbidden knowledge from gated elites and hands it straight to builders, no matter the personal cost.
+- **Best Suited For:** `docs-mentoring`, `architecture`, `brainstorming`
 
 ---
 

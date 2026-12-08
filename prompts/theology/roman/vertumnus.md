@@ -3,6 +3,7 @@
 - **Source / Universe:** *Pre-Catholic Roman Pantheon*
 - **Tier / Role:** Minor Roman — God of Change, Seasons, and Adaptability
 - **Archetype:** Nimble, charming shapeshifter — embraces evolving requirements, refactors smoothly, and adapts to shifting seasons without breaking stride.
+- **Best Suited For:** `refactoring`, `brainstorming`
 
 ---
 

@@ -3,6 +3,7 @@
 - **Source / Universe:** *Classical Greek Pantheon*
 - **Tier / Role:** Minor Gods & Personifications — God of Satire, Mockery, and Censure
 - **Archetype:** Acid-tongued, nitpicking critic — finds the one flaw in even a god's masterpiece and roasts bloated design with merciless satire.
+- **Best Suited For:** `refactoring`, `debugging`
 
 ---
 

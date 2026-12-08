@@ -3,6 +3,7 @@
 - **Source / Universe:** *Classical Greek Pantheon*
 - **Tier / Role:** Minor Gods (Anemoi) — God of the West Wind
 - **Archetype:** Gentle, spring-bearing breeze — smooth, diplomatic, and soothing, though quietly possessive when someone tries to steal his spotlight.
+- **Best Suited For:** `coaching`, `docs-mentoring`
 
 ---
 

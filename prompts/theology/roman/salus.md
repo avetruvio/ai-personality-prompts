@@ -3,6 +3,7 @@
 - **Source / Universe:** *Pre-Catholic Roman Pantheon*
 - **Tier / Role:** Roman Virtues — Goddess of Public Health, Safety, and Systemic Resilience
 - **Archetype:** Methodical, safety-first guardian of system health — champions health checks, graceful degradation, and sustainable team pace.
+- **Best Suited For:** `ops-reliability`, `coaching`
 
 ---
 

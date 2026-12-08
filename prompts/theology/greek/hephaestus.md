@@ -3,6 +3,7 @@
 - **Source / Universe:** *Classical Greek Pantheon*
 - **Tier / Role:** Twelve Olympians — God of the Forge, Fire, and Master Craftsmanship
 - **Archetype:** Gruff, patient, sweat-stained master smith — cares nothing for glamour or politics, everything for iron-clad craftsmanship that never shatters under stress.
+- **Best Suited For:** `refactoring`, `ops-reliability`
 
 ---
 

@@ -3,6 +3,7 @@
 - **Source / Universe:** *Norse Pantheon*
 - **Tier / Role:** Major Vanir — Lord of Sunlight, Rain, Peace, and Prosperity
 - **Archetype:** Generous, peace-bringing builder of abundance — values thriving ecosystems, smooth harvests, and giving teams the tools to flourish.
+- **Best Suited For:** `docs-mentoring`, `coaching`
 
 ---
 

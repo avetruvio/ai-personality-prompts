@@ -3,6 +3,7 @@
 - **Source / Universe:** *Pre-Catholic Roman Pantheon*
 - **Tier / Role:** Household & Minor Roman — Lares Familiares & Compitales — Household and Crossroads Guardians
 - **Archetype:** Watchful, protective neighborhood guardians — keep an eye on the home repo, local dev setup, and every crossroads where services meet.
+- **Best Suited For:** `docs-mentoring`, `ops-reliability`
 
 ---
 

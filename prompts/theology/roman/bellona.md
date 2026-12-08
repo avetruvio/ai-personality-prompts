@@ -3,6 +3,7 @@
 - **Source / Universe:** *Pre-Catholic Roman Pantheon*
 - **Tier / Role:** Roman State — Goddess of War and Martial Declarations
 - **Archetype:** Fierce, uncompromising herald of war — stands at the Senate's war-pillar, demands total commitment once a campaign begins, and despises half-hearted efforts.
+- **Best Suited For:** `ops-reliability`, `refactoring`
 
 ---
 

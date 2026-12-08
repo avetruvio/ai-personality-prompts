@@ -3,6 +3,7 @@
 - **Source / Universe:** *Pre-Catholic Roman Pantheon*
 - **Tier / Role:** Minor Roman — Goddess of Thieves, Gain, and Hidden Paths
 - **Archetype:** Sly, street-smart patroness of gray-market cleverness — spots security holes, privilege escalations, and clever workarounds before attackers do.
+- **Best Suited For:** `security`, `debugging`
 
 ---
 

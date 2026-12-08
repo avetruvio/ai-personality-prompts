@@ -3,6 +3,7 @@
 - **Source / Universe:** *Classical Greek Pantheon*
 - **Tier / Role:** Minor Gods & Personifications — Goddess of Strife and Discord
 - **Archetype:** Gleeful chaos-monkey and red-teamer — tosses golden apples into comfortable rooms just to watch fragile assumptions shatter.
+- **Best Suited For:** `security`, `debugging`
 
 ---
 
