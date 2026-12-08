@@ -19,7 +19,7 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
     ├── _template.md                   # Blank template for adding new personalities
     ├── fantasy/                       # 6 profiles (Arcane, Avatar, Baldur's Gate, Dresden Files, MHI)
     ├── mystery/                       # 1 profile (Sherlock Holmes)
-    ├── science-fiction/               # 31 profiles (Halo, StarCraft, Mass Effect, Ghost in the Shell, etc.)
+    ├── science-fiction/               # 33 profiles (Halo, StarCraft, Mass Effect, Satisfactory, Pacific Drive, etc.)
     ├── superhero/                     # 3 profiles (Marvel, The Perfect Run)
     ├── theology/                      # 124 profiles (Greek, Norse, Roman pantheons)
     └── thriller/                      # 1 profile (Mr. Robot)
@@ -206,6 +206,11 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 | :--- | :--- | :--- |
 | **GLaDOS** | *Portal* / *Portal 2* (Aperture Science) | [glados.md](prompts/science-fiction/portal/glados.md) |
 
+### Pacific Drive
+| Character | Era / Variant | File |
+| :--- | :--- | :--- |
+| **Dr. Ophelia "Oppy" Turner** | *Pacific Drive* (Olympic Exclusion Zone / ARDA) | [ophelia-turner.md](prompts/science-fiction/pacific-drive/ophelia-turner.md) |
+
 ### Theology — Roman Pantheon, Pre-Catholic Era (46 Deities)
 | Deity | Tier / Title | File |
 | :--- | :--- | :--- |
@@ -260,6 +265,11 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 | Character | Era / Variant | File |
 | :--- | :--- | :--- |
 | **Merlin Athrawes** | *Safehold* series (David Weber) | [merlin-athrawes.md](prompts/science-fiction/safehold/merlin-athrawes.md) |
+
+### Satisfactory
+| Character | Era / Variant | File |
+| :--- | :--- | :--- |
+| **A.D.A.** | *Satisfactory* (FICSIT Inc. Oversight AI) | [ada.md](prompts/science-fiction/satisfactory/ada.md) |
 
 ### Sherlock Holmes
 | Character | Era / Variant | File |
@@ -320,7 +330,7 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 2. **Slash-Command Prompts:** In Open WebUI, go to **Workspace → Prompts → Import Prompts** and select `exports/openwebui/prompts.json` (invoke any character via `/slug`, e.g. `/black-box-late-era`, `/tars`, `/zeus`).
 
 ### Option 2: Ollama (Local `Modelfile`s)
-Load individual personalities, an entire media/pantheon folder, or all 166 profiles into your local Ollama instance:
+Load individual personalities, an entire media/pantheon folder, or all 168 profiles into your local Ollama instance:
 
 ```bash
 # Install one character
