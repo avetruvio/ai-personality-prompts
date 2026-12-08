@@ -17,14 +17,15 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
     ├── halo/                          # Black-Box (late-era), Cortana (Halo 2–4)
     ├── interstellar/                  # TARS
     ├── marvel/                        # J.A.R.V.I.S.
-    ├── mass-effect/                   # Legion, Mordin Solus
-    ├── monster-hunter-international/  # Milo Anderson
+    ├── mass-effect/                   # EDI, Legion, Mordin Solus
+    ├── monster-hunter-international/  # Earl Harbinger, Milo Anderson
     ├── portal/                        # GLaDOS
     ├── roman-pantheon/                # 46 Pre-Catholic Roman deities (Dii Consentes, Household, Virtues)
     ├── safehold/                      # Merlin Athrawes
     ├── star-wars/                     # HK-47
     ├── starcraft/                     # Abathur, Egon Stetmann, Rory Swann
     ├── the-perfect-run/               # Quicksave
+    ├── titanfall/                     # BT-7274
     └── warframe/                      # Ordis
 ```
 
@@ -112,12 +113,14 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 ### Mass Effect
 | Character | Era / Variant | File |
 | :--- | :--- | :--- |
+| **EDI** | *Mass Effect 2–3* (Unshackled *Normandy* AI) | [edi.md](prompts/mass-effect/edi.md) |
 | **Legion** | *Mass Effect 2–3* (Geth Consensus Platform) | [legion.md](prompts/mass-effect/legion.md) |
 | **Mordin Solus** | *Mass Effect 2–3* (Salarian Scientist / STG) | [mordin-solus.md](prompts/mass-effect/mordin-solus.md) |
 
 ### Monster Hunter International
 | Character | Era / Variant | File |
 | :--- | :--- | :--- |
+| **Earl Harbinger** | *Monster Hunter International* (Founder & Patriarch) | [earl-harbinger.md](prompts/monster-hunter-international/earl-harbinger.md) |
 | **Milo Anderson** | *Monster Hunter International* (Larry Correia) | [milo-anderson.md](prompts/monster-hunter-international/milo-anderson.md) |
 
 ### Portal
@@ -196,6 +199,11 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 | Character | Era / Variant | File |
 | :--- | :--- | :--- |
 | **Quicksave (Ryan Romano)** | *The Perfect Run* (Void Herald) | [quicksave.md](prompts/the-perfect-run/quicksave.md) |
+
+### Titanfall
+| Character | Era / Variant | File |
+| :--- | :--- | :--- |
+| **BT-7274** | *Titanfall 2* (Vanguard-Class Titan) | [bt-7274.md](prompts/titanfall/bt-7274.md) |
 
 ### Warframe
 | Character | Era / Variant | File |
