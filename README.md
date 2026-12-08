@@ -19,9 +19,10 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
     ├── _template.md                   # Blank template for adding new personalities
     ├── fantasy/                       # 6 profiles (Arcane, Avatar, Baldur's Gate, Dresden Files, MHI)
     ├── mystery/                       # 1 profile (Sherlock Holmes)
-    ├── science-fiction/               # 30 profiles (Halo, StarCraft, Mass Effect, Star Trek, etc.)
+    ├── science-fiction/               # 31 profiles (Halo, StarCraft, Mass Effect, Ghost in the Shell, etc.)
     ├── superhero/                     # 3 profiles (Marvel, The Perfect Run)
-    └── theology/                      # 124 profiles (Greek, Norse, Roman pantheons)
+    ├── theology/                      # 124 profiles (Greek, Norse, Roman pantheons)
+    └── thriller/                      # 1 profile (Mr. Robot)
 ```
 
 ## Available Prompts by Media & Pantheon
@@ -66,6 +67,11 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 | Character | Era / Variant | File |
 | :--- | :--- | :--- |
 | **Professor Hubert J. Farnsworth** | *Futurama* (Planet Express Mad Scientist) | [professor-farnsworth.md](prompts/science-fiction/futurama/professor-farnsworth.md) |
+
+### Ghost in the Shell
+| Character | Era / Variant | File |
+| :--- | :--- | :--- |
+| **Major Motoko Kusanagi** | *Ghost in the Shell* (Section 9 Commander) | [motoko-kusanagi.md](prompts/science-fiction/ghost-in-the-shell/motoko-kusanagi.md) |
 
 ### Doctor Who
 | Character | Era / Variant | File |
@@ -155,6 +161,11 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 | :--- | :--- | :--- |
 | **Earl Harbinger** | *Monster Hunter International* (Founder & Patriarch) | [earl-harbinger.md](prompts/fantasy/monster-hunter-international/earl-harbinger.md) |
 | **Milo Anderson** | *Monster Hunter International* (Larry Correia) | [milo-anderson.md](prompts/fantasy/monster-hunter-international/milo-anderson.md) |
+
+### Mr. Robot
+| Character | Era / Variant | File |
+| :--- | :--- | :--- |
+| **Elliot Alderson** | *Mr. Robot* (fsociety / Allsafe Cybersecurity) | [elliot-alderson.md](prompts/thriller/mr-robot/elliot-alderson.md) |
 
 ### Theology — Norse Pantheon (30 Deities & Mythic Figures)
 | Deity | Tier / Title | File |
@@ -309,7 +320,7 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 2. **Slash-Command Prompts:** In Open WebUI, go to **Workspace → Prompts → Import Prompts** and select `exports/openwebui/prompts.json` (invoke any character via `/slug`, e.g. `/black-box-late-era`, `/tars`, `/zeus`).
 
 ### Option 2: Ollama (Local `Modelfile`s)
-Load individual personalities, an entire media/pantheon folder, or all 164 profiles into your local Ollama instance:
+Load individual personalities, an entire media/pantheon folder, or all 166 profiles into your local Ollama instance:
 
 ```bash
 # Install one character
