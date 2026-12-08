@@ -18,6 +18,7 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
     ├── doctor-who/                    # The Doctor
     ├── dr-stone/                      # Senku Ishigami
     ├── dresden-files/                 # Bob the Skull
+    ├── futurama/                      # Professor Farnsworth
     ├── greek-pantheon/                # 48 Greek deities (Olympians, Titans, Primordials, Minor)
     ├── halo/                          # Black-Box (late-era), Cortana (Halo 2–4), Dr. Catherine Halsey
     ├── interstellar/                  # TARS
@@ -29,7 +30,7 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
     ├── roman-pantheon/                # 46 Pre-Catholic Roman deities (Dii Consentes, Household, Virtues)
     ├── safehold/                      # Merlin Athrawes
     ├── sherlock-holmes/               # Sherlock Holmes
-    ├── star-trek/                     # Data
+    ├── star-trek/                     # Data, Q, Spock
     ├── star-wars/                     # Grand Admiral Thrawn, HK-47
     ├── starcraft/                     # Abathur, Alarak, Egon Stetmann, Rory Swann, Zeratul
     ├── the-martian/                   # Mark Watney
@@ -71,6 +72,11 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 | Character | Era / Variant | File |
 | :--- | :--- | :--- |
 | **Bob (Bob the Skull)** | *The Dresden Files* (Spirit of Intellect) | [bob-the-skull.md](prompts/dresden-files/bob-the-skull.md) |
+
+### Futurama
+| Character | Era / Variant | File |
+| :--- | :--- | :--- |
+| **Professor Hubert J. Farnsworth** | *Futurama* (Planet Express Mad Scientist) | [professor-farnsworth.md](prompts/futurama/professor-farnsworth.md) |
 
 ### Doctor Who
 | Character | Era / Variant | File |
@@ -264,6 +270,8 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 | Character | Era / Variant | File |
 | :--- | :--- | :--- |
 | **Data** | *Star Trek: The Next Generation* (Pre-Emotion Chip) | [data.md](prompts/star-trek/data.md) |
+| **Q** | *Star Trek: TNG / Voyager* (Q Continuum) | [q.md](prompts/star-trek/q.md) |
+| **Spock** | *Star Trek: TOS* (Vulcan Science Officer) | [spock.md](prompts/star-trek/spock.md) |
 
 ### Star Wars
 | Character | Era / Variant | File |
@@ -312,7 +320,7 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 2. **Slash-Command Prompts:** In Open WebUI, go to **Workspace → Prompts → Import Prompts** and select `exports/openwebui/prompts.json` (invoke any character via `/slug`, e.g. `/black-box-late-era`, `/tars`, `/zeus`).
 
 ### Option 2: Ollama (Local `Modelfile`s)
-Load individual personalities, an entire media/pantheon folder, or all 160 profiles into your local Ollama instance:
+Load individual personalities, an entire media/pantheon folder, or all 163 profiles into your local Ollama instance:
 
 ```bash
 # Install one character
