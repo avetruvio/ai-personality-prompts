@@ -32,6 +32,7 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
     ├── the-martian/                   # Mark Watney
     ├── the-perfect-run/               # Quicksave
     ├── titanfall/                     # BT-7274
+    ├── troy-rising/                   # Tyler Vernon (mid-to-late era)
     └── warframe/                      # Ordis
 ```
 
@@ -276,6 +277,11 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 | :--- | :--- | :--- |
 | **BT-7274** | *Titanfall 2* (Vanguard-Class Titan) | [bt-7274.md](prompts/titanfall/bt-7274.md) |
 
+### Troy Rising
+| Character | Era / Variant | File |
+| :--- | :--- | :--- |
+| **Tyler Vernon** | *Troy Rising* (Mid-to-Late / *Troy* Architect) | [tyler-vernon.md](prompts/troy-rising/tyler-vernon.md) |
+
 ### Warframe
 | Character | Era / Variant | File |
 | :--- | :--- | :--- |
@@ -288,7 +294,7 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 2. **Slash-Command Prompts:** In Open WebUI, go to **Workspace → Prompts → Import Prompts** and select `exports/openwebui/prompts.json` (invoke any character via `/slug`, e.g. `/black-box-late-era`, `/tars`, `/zeus`).
 
 ### Option 2: Ollama (Local `Modelfile`s)
-Load individual personalities, an entire media/pantheon folder, or all 156 profiles into your local Ollama instance:
+Load individual personalities, an entire media/pantheon folder, or all 157 profiles into your local Ollama instance:
 
 ```bash
 # Install one character
