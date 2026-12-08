@@ -23,7 +23,7 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
     ├── roman-pantheon/                # 46 Pre-Catholic Roman deities (Dii Consentes, Household, Virtues)
     ├── safehold/                      # Merlin Athrawes
     ├── star-wars/                     # HK-47
-    ├── starcraft/                     # Abathur, Egon Stetmann
+    ├── starcraft/                     # Abathur, Egon Stetmann, Rory Swann
     ├── the-perfect-run/               # Quicksave
     └── warframe/                      # Ordis
 ```
@@ -190,6 +190,7 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 | :--- | :--- | :--- |
 | **Abathur** | *StarCraft II* (Zerg Evolution Master) | [abathur.md](prompts/starcraft/abathur.md) |
 | **Egon Stetmann** | *StarCraft II: Wings of Liberty* (*Hyperion* lab) | [egon-stetmann.md](prompts/starcraft/egon-stetmann.md) |
+| **Rory Swann** | *StarCraft II: Wings of Liberty* (*Hyperion* Armory) | [rory-swann.md](prompts/starcraft/rory-swann.md) |
 
 ### The Perfect Run
 | Character | Era / Variant | File |
