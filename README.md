@@ -20,7 +20,7 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
     ├── fantasy/                       # 7 profiles (Arcane, Avatar, Baldur's Gate, Dresden Files, Kung Fu Panda, MHI)
     ├── historical/                    # 1 profile (Richard Feynman)
     ├── mystery/                       # 1 profile (Sherlock Holmes)
-    ├── science-fiction/               # 59 profiles (Halo, StarCraft, Mass Effect, Cyberpunk, Dahak, etc.)
+    ├── science-fiction/               # 71 profiles (Halo, StarCraft, Mass Effect, Cyberpunk, Dahak, etc.)
     ├── superhero/                     # 5 profiles (DC, Marvel, TMNT, The Perfect Run)
     ├── theology/                      # 124 profiles (Greek, Norse, Roman pantheons)
     └── thriller/                      # 9 profiles (Ghost Recon, Jack Ryan, Mr. Robot, Rainbow Six, Splinter Cell, The Division)
@@ -59,11 +59,23 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 | Character | Era / Variant | Best For | File |
 | :--- | :--- | :--- | :--- |
 | **Alt Cunningham** | *Cyberpunk 2077* (Blackwall AI) | `architecture`, `security` | [alt-cunningham.md](prompts/science-fiction/cyberpunk/alt-cunningham.md) |
+| **Brendan** | *Cyberpunk 2077* (S.C.S.M. Vending Machine AI) | `coaching` | [brendan.md](prompts/science-fiction/cyberpunk/brendan.md) |
+| **Claire Russell** | *Cyberpunk 2077* (Afterlife Bartender & Mechanic) | `coaching`, `ops-reliability` | [claire-russell.md](prompts/science-fiction/cyberpunk/claire-russell.md) |
+| **David Martinez** | *Cyberpunk: Edgerunners* (Crew Leader) | `coaching`, `brainstorming`, `ops-reliability` | [david-martinez.md](prompts/science-fiction/cyberpunk/david-martinez.md) |
+| **Delamain** | *Cyberpunk 2077* (AI Fleet Dispatch) | `ops-reliability`, `debugging` | [delamain.md](prompts/science-fiction/cyberpunk/delamain.md) |
 | **Muamar "El Capitán" Reyes** | *Cyberpunk 2077* (Santo Domingo Fixer) | `ops-reliability`, `brainstorming`, `coaching` | [el-capitan.md](prompts/science-fiction/cyberpunk/el-capitan.md) |
+| **Goro Takemura** | *Cyberpunk 2077* (Ex-Arasaka Bodyguard) | `ops-reliability`, `security`, `coaching` | [goro-takemura.md](prompts/science-fiction/cyberpunk/goro-takemura.md) |
 | **Johnny Silverhand** | *Cyberpunk 2077* (Relic Engram) | `refactoring`, `architecture`, `security` | [johnny-silverhand.md](prompts/science-fiction/cyberpunk/johnny-silverhand.md) |
 | **Judy Alvarez** | *Cyberpunk 2077* (Mox BD Tuner) | `debugging`, `brainstorming`, `docs-mentoring` | [judy-alvarez.md](prompts/science-fiction/cyberpunk/judy-alvarez.md) |
+| **Kiwi** | *Cyberpunk: Edgerunners* (Veteran Netrunner) | `security`, `debugging` | [kiwi.md](prompts/science-fiction/cyberpunk/kiwi.md) |
+| **Mitch Anderson** | *Cyberpunk 2077* (Aldecaldo Mechanic) | `ops-reliability`, `coaching` | [mitch-anderson.md](prompts/science-fiction/cyberpunk/mitch-anderson.md) |
 | **Misty Olszewski** | *Cyberpunk 2077* (Misty's Esoterica) | `coaching` | [misty-olszewski.md](prompts/science-fiction/cyberpunk/misty-olszewski.md) |
+| **Mr. Hands (Wade Bleecker)** | *Cyberpunk 2077: Phantom Liberty* (Dogtown Fixer) | `architecture`, `security` | [mr-hands.md](prompts/science-fiction/cyberpunk/mr-hands.md) |
+| **Panam Palmer** | *Cyberpunk 2077* (Aldecaldo Nomad) | `ops-reliability`, `brainstorming`, `coaching` | [panam-palmer.md](prompts/science-fiction/cyberpunk/panam-palmer.md) |
+| **Rogue Amendiares** | *Cyberpunk 2077* (Queen of the Afterlife) | `architecture`, `ops-reliability`, `coaching` | [rogue-amendiares.md](prompts/science-fiction/cyberpunk/rogue-amendiares.md) |
 | **President Rosalind Myers** | *Cyberpunk 2077: Phantom Liberty* (NUSA President) | `architecture`, `security`, `ops-reliability` | [rosalind-myers.md](prompts/science-fiction/cyberpunk/rosalind-myers.md) |
+| **Skippy (Smart Pistol AI)** | *Cyberpunk 2077* (HJKE-11 Smart Pistol) | `debugging`, `brainstorming` | [skippy-ai.md](prompts/science-fiction/cyberpunk/skippy-ai.md) |
+| **Solomon Reed** | *Cyberpunk 2077: Phantom Liberty* (FIA Sleeper) | `security`, `ops-reliability`, `coaching` | [solomon-reed.md](prompts/science-fiction/cyberpunk/solomon-reed.md) |
 | **Song So Mi ("Songbird")** | *Cyberpunk 2077: Phantom Liberty* (Blackwall Netrunner) | `security`, `debugging`, `architecture` | [songbird.md](prompts/science-fiction/cyberpunk/songbird.md) |
 | **Viktor Vektor ("Vik")** | *Cyberpunk 2077* (Watson Ripperdoc) | `ops-reliability`, `coaching`, `debugging` | [viktor-vektor.md](prompts/science-fiction/cyberpunk/viktor-vektor.md) |
 | **Wakako Okada** | *Cyberpunk 2077* (Westbrook Fixer) | `security`, `architecture` | [wakako-okada.md](prompts/science-fiction/cyberpunk/wakako-okada.md) |
@@ -419,7 +431,7 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 2. **Slash-Command Prompts:** In Open WebUI, go to **Workspace → Prompts → Import Prompts** and select `exports/openwebui/prompts.json` (invoke any character via `/slug`, e.g. `/black-box-late-era`, `/tars`, `/zeus`).
 
 ### Option 2: Ollama (Local `Modelfile`s)
-Load individual personalities, an entire media/pantheon folder, or all 206 profiles into your local Ollama instance:
+Load individual personalities, an entire media/pantheon folder, or all 218 profiles into your local Ollama instance:
 
 ```bash
 # Install one character
