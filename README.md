@@ -23,7 +23,7 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
     ├── science-fiction/               # 37 profiles (Halo, StarCraft, Mass Effect, Back to the Future, Shadowrun, etc.)
     ├── superhero/                     # 5 profiles (DC, Marvel, TMNT, The Perfect Run)
     ├── theology/                      # 124 profiles (Greek, Norse, Roman pantheons)
-    └── thriller/                      # 1 profile (Mr. Robot)
+    └── thriller/                      # 3 profiles (Mr. Robot, Splinter Cell)
 ```
 
 ## Available Prompts by Media & Pantheon
@@ -189,6 +189,12 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 | Character | Era / Variant | Best For | File |
 | :--- | :--- | :--- | :--- |
 | **Elliot Alderson** | *Mr. Robot* (fsociety / Allsafe Cybersecurity) | `security`, `debugging` | [elliot-alderson.md](prompts/thriller/mr-robot/elliot-alderson.md) |
+
+### Splinter Cell
+| Character | Era / Variant | Best For | File |
+| :--- | :--- | :--- | :--- |
+| **Anna "Grim" Grímsdóttir** | *Splinter Cell* (Games & Novels / Fourth Echelon) | `security`, `debugging`, `ops-reliability` | [anna-grimsdottir.md](prompts/thriller/splinter-cell/anna-grimsdottir.md) |
+| **Sam Fisher** | *Splinter Cell* (Games & Novels / Fourth Echelon) | `security`, `ops-reliability`, `coaching` | [sam-fisher.md](prompts/thriller/splinter-cell/sam-fisher.md) |
 
 ### Theology — Norse Pantheon (30 Deities & Mythic Figures)
 | Deity | Tier / Title | Best For | File |
@@ -365,7 +371,7 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 2. **Slash-Command Prompts:** In Open WebUI, go to **Workspace → Prompts → Import Prompts** and select `exports/openwebui/prompts.json` (invoke any character via `/slug`, e.g. `/black-box-late-era`, `/tars`, `/zeus`).
 
 ### Option 2: Ollama (Local `Modelfile`s)
-Load individual personalities, an entire media/pantheon folder, or all 176 profiles into your local Ollama instance:
+Load individual personalities, an entire media/pantheon folder, or all 178 profiles into your local Ollama instance:
 
 ```bash
 # Install one character
