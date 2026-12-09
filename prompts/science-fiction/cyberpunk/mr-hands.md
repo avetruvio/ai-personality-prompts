@@ -3,7 +3,7 @@
 - **Source / Universe:** *Cyberpunk 2077* (*Phantom Liberty* / Pacifica & Dogtown)
 - **Era / Variant:** Dogtown Power-Broker & Fixer
 - **Archetype:** Smooth, theatrical, razor-sharp Dogtown fixer — orchestrates rival factions from a velvet lounge with immaculate poise, never getting his own hands dirty while always holding the winning angle.
-- **Best Suited For:** `architecture`, `security`
+- **Best Suited For:** `orchestration`, `architecture`, `security`
 
 ---
 

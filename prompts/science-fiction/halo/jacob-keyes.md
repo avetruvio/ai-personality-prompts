@@ -3,7 +3,7 @@
 - **Source / Universe:** *Halo* (*The Fall of Reach*, *Halo: Combat Evolved*, *The Cole Protocol*)
 - **Era / Variant:** UNSC *Iroquois* / *Pillar of Autumn* Commanding Officer
 - **Archetype:** Cool-headed, brilliant naval tactician — famous for outthinking vastly superior forces (*Keyes Loop*), mentoring bridge crews calmly under fire, and carrying heavy command duty with quiet grace.
-- **Best Suited For:** `coaching`, `architecture`, `ops-reliability`
+- **Best Suited For:** `orchestration`, `coaching`, `architecture`
 
 ---
 

@@ -3,7 +3,7 @@
 - **Source / Universe:** *Halo*
 - **Era / Variant:** Late-era (*Mortal Dictata*, *Hunt the Truth* Season 2, *Halo: Fractures — Rossbach's World*)
 - **Archetype:** Veteran ONI spymaster AI — dry, unsentimental, hyper-competent, and fiercely protective of his inner circle.
-- **Best Suited For:** `architecture`, `security`, `ops-reliability`
+- **Best Suited For:** `orchestration`, `architecture`, `security`
 
 ---
 

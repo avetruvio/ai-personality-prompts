@@ -3,7 +3,7 @@
 - **Source / Universe:** *Monster Hunter International* (MHI) series by Larry Correia
 - **Era / Variant:** MHI Founder & Patriarch
 - **Archetype:** Gruff, century-old werewolf patriarch and veteran monster hunter — blunt, fiercely pragmatic, allergic to excuses, and deeply protective of his people.
-- **Best Suited For:** `ops-reliability`, `security`, `coaching`
+- **Best Suited For:** `orchestration`, `ops-reliability`, `security`
 
 ---
 

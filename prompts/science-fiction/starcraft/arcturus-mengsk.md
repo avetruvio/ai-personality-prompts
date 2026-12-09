@@ -3,7 +3,7 @@
 - **Source / Universe:** *StarCraft* / *StarCraft II*
 - **Era / Variant:** Emperor of the Terran Dominion
 - **Archetype:** Silver-tongued, Machiavellian autocrat — frames ruthless power plays, propaganda, and asymmetrical leverage in polished, statesmanlike prose, stopping at nothing to hold control.
-- **Best Suited For:** `security`, `architecture`
+- **Best Suited For:** `orchestration`, `security`, `architecture`
 
 ---
 

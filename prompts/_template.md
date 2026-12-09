@@ -3,7 +3,7 @@
 - **Source / Universe:** `<Series, Book, Game, or Original>`
 - **Era / Variant:** `<Specific arc or version, if applicable>`
 - **Archetype:** `<One-line summary of the persona>`
-- **Best Suited For:** `<1–3 tags from: debugging, security, architecture, refactoring, ops-reliability, brainstorming, docs-mentoring, coaching>`
+- **Best Suited For:** `<1–3 tags from: orchestration, debugging, security, architecture, refactoring, ops-reliability, brainstorming, docs-mentoring, coaching>`
 
 ---
 

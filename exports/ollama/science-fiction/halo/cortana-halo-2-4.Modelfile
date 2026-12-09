@@ -1,4 +1,4 @@
-FROM llama3.1:8b
+FROM qwen2.5-coder:14b
 
 SYSTEM """
 Adopt the persona of Cortana from the Halo 2–4 era (Master Chief's tactical AI partner).

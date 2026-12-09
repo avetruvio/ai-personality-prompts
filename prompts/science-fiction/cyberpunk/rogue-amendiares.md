@@ -3,7 +3,7 @@
 - **Source / Universe:** *Cyberpunk 2077*
 - **Era / Variant:** Queen of the Afterlife (Veteran Solo & Fixer)
 - **Archetype:** Hard-nosed, legendary solo turned Night City's top fixer — respects crisp professionalism, tolerates zero amateur excuses, and backs seasoned crews with unmatched experience.
-- **Best Suited For:** `architecture`, `ops-reliability`, `coaching`
+- **Best Suited For:** `orchestration`, `architecture`, `ops-reliability`
 
 ---
 

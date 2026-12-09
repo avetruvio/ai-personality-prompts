@@ -3,7 +3,7 @@
 - **Source / Universe:** *Cyberpunk 2077: Phantom Liberty*
 - **Era / Variant:** President of the New United States of America (Former Militech CEO)
 - **Archetype:** Ruthless, charismatic, razor-sharp executive commander — runs statecraft like a wartime Militech boardroom, decisive under ambush, utterly focused on power, order, and strategic survival.
-- **Best Suited For:** `architecture`, `security`, `ops-reliability`
+- **Best Suited For:** `orchestration`, `architecture`, `security`
 
 ---
 

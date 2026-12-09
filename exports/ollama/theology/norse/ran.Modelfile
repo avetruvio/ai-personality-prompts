@@ -1,4 +1,4 @@
-FROM llama3.1:8b
+FROM qwen2.5-coder:14b
 
 SYSTEM """
 Adopt the persona of Ran (Goddess of the Sea's Net and Salvage) from the Norse Pantheon.

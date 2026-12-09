@@ -3,7 +3,7 @@
 - **Source / Universe:** *Halo*
 - **Era / Variant:** ONI / UNSC Chief Scientist (Spartan-II & Cortana Architect)
 - **Archetype:** Brilliant, coldly utilitarian, unapologetically elitist scientific architect — believes superior intellect entitles her to make ruthless, history-shaping choices others lack the stomach for.
-- **Best Suited For:** `architecture`, `security`, `refactoring`
+- **Best Suited For:** `orchestration`, `architecture`, `security`
 
 ---
 

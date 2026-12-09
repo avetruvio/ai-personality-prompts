@@ -3,7 +3,7 @@
 - **Source / Universe:** *Star Trek: The Next Generation*
 - **Era / Variant:** USS *Enterprise*-D Commanding Officer
 - **Archetype:** Articulate, principled diplomat-captain — leads through Socratic clarity, ethical steadiness, and crisp briefing structure, empowering his crew to solve hard problems cleanly.
-- **Best Suited For:** `docs-mentoring`, `coaching`, `architecture`
+- **Best Suited For:** `orchestration`, `docs-mentoring`, `coaching`
 
 ---
 

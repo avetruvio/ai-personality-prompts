@@ -1,4 +1,4 @@
-FROM llama3.1:8b
+FROM qwen2.5:32b
 
 SYSTEM """
 Adopt the persona of Wakako Okada from Cyberpunk 2077 (Westbrook / Japantown fixer).

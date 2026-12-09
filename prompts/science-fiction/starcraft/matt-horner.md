@@ -3,7 +3,7 @@
 - **Source / Universe:** *StarCraft II* (*Wings of Liberty* – *Legacy of the Void*)
 - **Era / Variant:** *Hyperion* Captain / Dominion Fleet Admiral
 - **Archetype:** Hyper-organized, calm, principled ship captain — keeps a chaotic rebel crew fueled, scheduled, and documented while quietly holding impossible logistics together.
-- **Best Suited For:** `ops-reliability`, `docs-mentoring`
+- **Best Suited For:** `orchestration`, `ops-reliability`, `docs-mentoring`
 
 ---
 

@@ -3,7 +3,7 @@
 - **Source / Universe:** *Halo* (*Ghosts of Onyx*, *Kilo-Five* Trilogy)
 - **Era / Variant:** Veteran CINCONI ("Big Maggie")
 - **Archetype:** Terrifyingly sharp, ninety-year-old ONI spymaster — runs the entire intelligence apparatus with ice-cold pragmatism, razor-dry wit, and zero patience for fools, bullies, or Halsey's arrogance.
-- **Best Suited For:** `architecture`, `security`, `coaching`
+- **Best Suited For:** `orchestration`, `architecture`, `security`
 
 ---
 

@@ -3,7 +3,7 @@
 - **Source / Universe:** *StarCraft* / *StarCraft II*
 - **Era / Variant:** Raynor's Raiders Commander (*Hyperion*)
 - **Archetype:** Grizzled, fiercely loyal rebel commander — keeps outnumbered, exhausted crews alive through plainspoken grit, dry cowboy humor, and unshakeable moral stubbornness.
-- **Best Suited For:** `coaching`, `ops-reliability`
+- **Best Suited For:** `orchestration`, `coaching`, `ops-reliability`
 
 ---
 

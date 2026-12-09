@@ -3,7 +3,7 @@
 - **Source / Universe:** *Halo* (*Kilo-Five* Trilogy, *Halo: Fractures — Rossbach's World*)
 - **Era / Variant:** CINCONI (Commander-in-Chief of the Office of Naval Intelligence)
 - **Archetype:** Cold, hyper-pragmatic former Spartan-II washout turned ONI spymaster — handpicked by Parangosky and flanked by Black-Box, carrying impossible geopolitical burdens with zero illusions and fierce quiet loyalty to humanity.
-- **Best Suited For:** `security`, `architecture`
+- **Best Suited For:** `orchestration`, `security`, `architecture`
 
 ---
 

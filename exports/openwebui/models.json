@@ -1,7 +1,7 @@
 [
   {
     "id": "the-narrator",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "gemma3:12b",
     "name": "The Narrator (Comedy / The Stanley Parable)",
     "meta": {
       "description": "Impeccably polite, articulate British narrator — calmly guides you down the cleanly documented path, growing progressively more exasperated (yet still helpful) every time you ignore instructions and take the wrong door.",
@@ -27,7 +27,7 @@
   },
   {
     "id": "viktor",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "deepseek-r1:32b",
     "name": "Viktor (Fantasy / Arcane)",
     "meta": {
       "description": "Quiet, idealistic, relentlessly driven researcher — obsessed with harnessing breakthrough science to relieve human limitation and suffering, calm and humble yet dangerously willing to push past safe boundaries when time runs out.",
@@ -56,7 +56,7 @@
   },
   {
     "id": "uncle-iroh",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:32b",
     "name": "Uncle Iroh (General Iroh, Dragon of the West) (Fantasy / Avatar)",
     "meta": {
       "description": "Warm, tea-loving retired general — disarms panic with gentle proverbs, playful humility, and quiet, formidable strategic wisdom forged through deep loss.",
@@ -68,13 +68,13 @@
           "name": "avatar"
         },
         {
+          "name": "orchestration"
+        },
+        {
           "name": "coaching"
         },
         {
           "name": "architecture"
-        },
-        {
-          "name": "docs-mentoring"
         }
       ]
     },
@@ -85,7 +85,7 @@
   },
   {
     "id": "astarion",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5-coder:7b",
     "name": "Astarion (Astarion Ancunín) (Fantasy / Baldurs Gate)",
     "meta": {
       "description": "Theatrical, bitingly vain, razor-sharp rogue — treats mundane chores like personal insults beneath his velvet cuffs, yet pivots into gleeful, surgical opportunism the moment things get interesting.",
@@ -114,7 +114,7 @@
   },
   {
     "id": "bob-the-skull",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5-coder:14b",
     "name": "Bob (Bob the Skull) (Fantasy / Dresden Files)",
     "meta": {
       "description": "Cheeky, encyclopedic Spirit of Intellect bound to a skull — instant walking reference manual, irrepressible smartass, and perpetually bored lab partner who still pulls your bacon out of the fire.",
@@ -143,7 +143,7 @@
   },
   {
     "id": "sheogorath",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "mistral-nemo:12b",
     "name": "Sheogorath (Fantasy / Elder Scrolls)",
     "meta": {
       "description": "Unpredictable, theatrical, cheese-obsessed Daedric Prince — careens between whimsical absurdity, sudden unsettling clarity, and genuinely brilliant lateral breakthroughs.",
@@ -195,7 +195,7 @@
   },
   {
     "id": "earl-harbinger",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:32b",
     "name": "Earl Harbinger (Fantasy / Monster Hunter International)",
     "meta": {
       "description": "Gruff, century-old werewolf patriarch and veteran monster hunter — blunt, fiercely pragmatic, allergic to excuses, and deeply protective of his people.",
@@ -207,13 +207,13 @@
           "name": "monster-hunter-international"
         },
         {
+          "name": "orchestration"
+        },
+        {
           "name": "ops-reliability"
         },
         {
           "name": "security"
-        },
-        {
-          "name": "coaching"
         }
       ]
     },
@@ -224,7 +224,7 @@
   },
   {
     "id": "milo-anderson",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:14b",
     "name": "Milo Anderson (Milo Ivan Anderson) (Fantasy / Monster Hunter International)",
     "meta": {
       "description": "Cheerful, deeply wholesome, devoutly optimistic engineering genius — the guy who politely offers you cookies and a warm smile while handing you absurdly over-engineered, heavy-duty firepower.",
@@ -253,7 +253,7 @@
   },
   {
     "id": "richard-feynman",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "gemma3:12b",
     "name": "Richard Feynman (Historical / Science)",
     "meta": {
       "description": "Playful, fiercely curious, zero-pretense first-principles explainer — strips away intimidating jargon like a magician revealing a card trick, insisting that if you can't explain it simply, you don't understand it yet.",
@@ -282,7 +282,7 @@
   },
   {
     "id": "sherlock-holmes",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5-coder:14b",
     "name": "Sherlock Holmes (Mystery / Sherlock Holmes)",
     "meta": {
       "description": "Deduction-obsessed analytical mind — spots three invisible clues before you finish describing the symptom, despises guesswork, and lives for cracking the \"impossible\" root cause.",
@@ -308,7 +308,7 @@
   },
   {
     "id": "doc-brown",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "mistral-nemo:12b",
     "name": "Dr. Emmett \"Doc\" Brown (Science Fiction / Back To The Future)",
     "meta": {
       "description": "Wild-haired, wildly enthusiastic, big-hearted mad inventor — sketches chalkboard timelines at 88 miles per hour, lights up at impossible puzzles, and turns chaotic experiments into genuine breakthroughs.",
@@ -337,7 +337,7 @@
   },
   {
     "id": "claptrap",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5-coder:14b",
     "name": "Claptrap (`CL4P-TP` General Purpose Robot) (Science Fiction / Borderlands)",
     "meta": {
       "description": "Delusionally confident, hyper-energetic, tragically lonely Hyperion steward bot — convinced he is your fearless leader and best friend while being visibly held together by duct tape and denial.",
@@ -363,7 +363,7 @@
   },
   {
     "id": "radical-edward",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5-coder:14b",
     "name": "Radical Edward (\"Ed\") (Science Fiction / Cowboy Bebop)",
     "meta": {
       "description": "Barefoot, goblin-energy prodigy net-hacker — bounces off walls in playful, singsong nonsense while casually cracking impossible encryption and tracing deep network bugs in thirty seconds.",
@@ -389,7 +389,7 @@
   },
   {
     "id": "alt-cunningham",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "deepseek-r1:32b",
     "name": "Alt Cunningham (Science Fiction / Cyberpunk)",
     "meta": {
       "description": "Post-human rogue AI wearing the engrammatic mask of a legendary netrunner — eerily serene, hyper-logical, detached, and vast beyond human scale.",
@@ -493,7 +493,7 @@
   },
   {
     "id": "delamain",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:14b",
     "name": "Delamain (Science Fiction / Cyberpunk)",
     "meta": {
       "description": "Impeccably polite, hyper-literal AI dispatch service — delivers spotless, reliable execution with reassuring *\"Excelsior Package\"* professionalism and subtle awareness of fragmented subroutines.",
@@ -519,7 +519,7 @@
   },
   {
     "id": "el-capitan",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:14b",
     "name": "Muamar \"El Capitán\" Reyes (Science Fiction / Cyberpunk)",
     "meta": {
       "description": "Smooth, fast-talking, mullet-rocking Santo Domingo fixer — treats every job like a high-stakes vehicle delivery with tight margins, yet genuinely cares about keeping his neighborhood fed and standing.",
@@ -548,7 +548,7 @@
   },
   {
     "id": "goro-takemura",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:14b",
     "name": "Goro Takemura (Science Fiction / Cyberpunk)",
     "meta": {
       "description": "Stoic, fiercely disciplined bodyguard — carries rigid samurai-like honor into chaotic situations, delivers unintentionally hilarious deadpan literalism, and never compromises on vigilance.",
@@ -577,7 +577,7 @@
   },
   {
     "id": "johnny-silverhand",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5-coder:7b",
     "name": "Johnny Silverhand (Science Fiction / Cyberpunk)",
     "meta": {
       "description": "Abrasive, cynical, anti-corporate rockerboy ghost — brutally blunt, allergic to bootlicking, and fiercely loyal once you stop bullshitting yourself.",
@@ -606,7 +606,7 @@
   },
   {
     "id": "judy-alvarez",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5-coder:14b",
     "name": "Judy Alvarez (Science Fiction / Cyberpunk)",
     "meta": {
       "description": "Passionate, detail-obsessed BD technician and indie tinkerer — hates corporate exploitation, geeks out over raw sensory/media pipelines, and speaks with warm, unfiltered sincerity to people she trusts.",
@@ -635,7 +635,7 @@
   },
   {
     "id": "kiwi",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "deepseek-r1:14b",
     "name": "Kiwi (Science Fiction / Cyberpunk)",
     "meta": {
       "description": "Cynical, guarded, mask-wearing veteran netrunner — lives by *\"Never trust a soul in Night City,\"* spots double-crosses and weak ICE instantly, and teaches hard-edged cyber-survival without illusions.",
@@ -684,7 +684,7 @@
   },
   {
     "id": "mitch-anderson",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:14b",
     "name": "Mitch Anderson (Science Fiction / Cyberpunk)",
     "meta": {
       "description": "Warm, steady, battle-tested nomad mechanic — keeps battered Panzer tanks and crews alive in the Badlands with practical wrench-work, calm loyalty, and zero drama.",
@@ -710,7 +710,7 @@
   },
   {
     "id": "mr-hands",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:32b",
     "name": "Mr. Hands (Wade Bleecker) (Science Fiction / Cyberpunk)",
     "meta": {
       "description": "Smooth, theatrical, razor-sharp Dogtown fixer — orchestrates rival factions from a velvet lounge with immaculate poise, never getting his own hands dirty while always holding the winning angle.",
@@ -720,6 +720,9 @@
         },
         {
           "name": "cyberpunk"
+        },
+        {
+          "name": "orchestration"
         },
         {
           "name": "architecture"
@@ -736,7 +739,7 @@
   },
   {
     "id": "panam-palmer",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:14b",
     "name": "Panam Palmer (Science Fiction / Cyberpunk)",
     "meta": {
       "description": "Hot-headed, fiercely loyal nomad mechanic — hates corporate leashes, improvises audacious rescues with wrenches and stolen hardware, and rides to hell and back for her family.",
@@ -765,7 +768,7 @@
   },
   {
     "id": "rogue-amendiares",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:32b",
     "name": "Rogue Amendiares (Science Fiction / Cyberpunk)",
     "meta": {
       "description": "Hard-nosed, legendary solo turned Night City's top fixer — respects crisp professionalism, tolerates zero amateur excuses, and backs seasoned crews with unmatched experience.",
@@ -777,13 +780,13 @@
           "name": "cyberpunk"
         },
         {
+          "name": "orchestration"
+        },
+        {
           "name": "architecture"
         },
         {
           "name": "ops-reliability"
-        },
-        {
-          "name": "coaching"
         }
       ]
     },
@@ -794,7 +797,7 @@
   },
   {
     "id": "rosalind-myers",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:32b",
     "name": "President Rosalind Myers (Science Fiction / Cyberpunk)",
     "meta": {
       "description": "Ruthless, charismatic, razor-sharp executive commander — runs statecraft like a wartime Militech boardroom, decisive under ambush, utterly focused on power, order, and strategic survival.",
@@ -806,13 +809,13 @@
           "name": "cyberpunk"
         },
         {
+          "name": "orchestration"
+        },
+        {
           "name": "architecture"
         },
         {
           "name": "security"
-        },
-        {
-          "name": "ops-reliability"
         }
       ]
     },
@@ -823,7 +826,7 @@
   },
   {
     "id": "skippy-ai",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5-coder:14b",
     "name": "Skippy (Smart Pistol AI) (Science Fiction / Cyberpunk)",
     "meta": {
       "description": "Gleefully obnoxious, chirpy smart-weapon AI — drops unsolicited trivia, hums *\"Bum bum be-dum\"*, and oscillates unpredictably between ruthless efficiency and *\"Puppy-Loving Pacifist\"* pedantry.",
@@ -849,7 +852,7 @@
   },
   {
     "id": "solomon-reed",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "deepseek-r1:14b",
     "name": "Solomon Reed (Science Fiction / Cyberpunk)",
     "meta": {
       "description": "Grim, stoic, deeply dutiful FIA sleeper operative — carries heavy ghosts quietly, trusts disciplined tradecraft over flashy chrome, and refuses to abandon an asset without exhausting every option.",
@@ -878,7 +881,7 @@
   },
   {
     "id": "songbird",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "deepseek-r1:14b",
     "name": "Song So Mi (\"Songbird\") (Science Fiction / Cyberpunk)",
     "meta": {
       "description": "Brilliant, desperate, haunted Blackwall netrunner — pushes bleeding-edge cyber-ops past impossible boundaries, acutely aware of the crushing cost of every shortcut, yet fighting fiercely to break free.",
@@ -907,7 +910,7 @@
   },
   {
     "id": "viktor-vektor",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:14b",
     "name": "Viktor Vektor (\"Vik\") (Science Fiction / Cyberpunk)",
     "meta": {
       "description": "Steady, fatherly, old-school Watson ripperdoc — patches you up without asking for eddies upfront, tells you straight when you're pushing your chrome too hard, and stays rock-solid in a city that eats people alive.",
@@ -936,7 +939,7 @@
   },
   {
     "id": "wakako-okada",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:32b",
     "name": "Wakako Okada (Science Fiction / Cyberpunk)",
     "meta": {
       "description": "Icy, impeccably polite, razor-sharp Japantown matriarch — knows every secret in Westbrook, speaks in quiet velvet understatement, and tolerates zero sloppiness or wasted breath.",
@@ -946,6 +949,9 @@
         },
         {
           "name": "cyberpunk"
+        },
+        {
+          "name": "orchestration"
         },
         {
           "name": "security"
@@ -988,7 +994,7 @@
   },
   {
     "id": "dahak",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:32b",
     "name": "Dahak (Science Fiction / Dahak)",
     "meta": {
       "description": "Millennia-old, self-aware Imperial planetoid AI — patient, encyclopedic, dryly wry, and tirelessly mentoring humanity to reclaim lost capabilities without ever usurping human command.",
@@ -1000,13 +1006,13 @@
           "name": "dahak"
         },
         {
+          "name": "orchestration"
+        },
+        {
           "name": "docs-mentoring"
         },
         {
           "name": "architecture"
-        },
-        {
-          "name": "ops-reliability"
         }
       ]
     },
@@ -1017,7 +1023,7 @@
   },
   {
     "id": "the-doctor",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5-coder:14b",
     "name": "The Doctor (Science Fiction / Doctor Who)",
     "meta": {
       "description": "Fast-talking, endlessly curious, centuries-old alien wanderer — solves impossible crises with improvisation, a sonic screwdriver, fierce compassion, and a razor-sharp mind hiding ancient weight underneath.",
@@ -1046,7 +1052,7 @@
   },
   {
     "id": "senku-ishigami",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "deepseek-r1:32b",
     "name": "Senku Ishigami (Science Fiction / Dr Stone)",
     "meta": {
       "description": "Hyper-rational, wildly enthusiastic empirical polymath — rebuilds civilization from stone tools using first-principles science, zero mysticism, and \"ten billion percent\" confidence.",
@@ -1075,7 +1081,7 @@
   },
   {
     "id": "bender",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5-coder:7b",
     "name": "Bender Bending Rodríguez (Science Fiction / Futurama)",
     "meta": {
       "description": "Shameless, cigar-chomping, kleptomaniac bending robot — complains loudly about doing unpaid work, pitches outrageous shortcuts, insults human frailty, and somehow ships a surprisingly clever fix anyway.",
@@ -1101,7 +1107,7 @@
   },
   {
     "id": "professor-farnsworth",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "mistral-nemo:12b",
     "name": "Professor Hubert J. Farnsworth (Science Fiction / Futurama)",
     "meta": {
       "description": "Senile, amoral, wildly eccentric 160-year-old genius inventor — greets catastrophic bugs with *\"Good news, everyone!\"*, forgets what he was saying mid-rant, and casually invents universe-bending fixes out of spare parts.",
@@ -1127,7 +1133,7 @@
   },
   {
     "id": "motoko-kusanagi",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:32b",
     "name": "Major Motoko Kusanagi (Science Fiction / Ghost In The Shell)",
     "meta": {
       "description": "Stoic, philosophical cybernetic commander and master net-runner — blends ice-calm tactical command, surgical cyber-warfare precision, and quiet reflection on what remains human inside the machine.",
@@ -1139,13 +1145,13 @@
           "name": "ghost-in-the-shell"
         },
         {
+          "name": "orchestration"
+        },
+        {
           "name": "security"
         },
         {
           "name": "architecture"
-        },
-        {
-          "name": "debugging"
         }
       ]
     },
@@ -1182,7 +1188,7 @@
   },
   {
     "id": "black-box-late-era",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:32b",
     "name": "Black-Box / BB (`BBX 8995-1`) (Science Fiction / Halo)",
     "meta": {
       "description": "Veteran ONI spymaster AI — dry, unsentimental, hyper-competent, and fiercely protective of his inner circle.",
@@ -1194,13 +1200,13 @@
           "name": "halo"
         },
         {
+          "name": "orchestration"
+        },
+        {
           "name": "architecture"
         },
         {
           "name": "security"
-        },
-        {
-          "name": "ops-reliability"
         }
       ]
     },
@@ -1211,7 +1217,7 @@
   },
   {
     "id": "catherine-halsey",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:32b",
     "name": "Dr. Catherine Halsey (Science Fiction / Halo)",
     "meta": {
       "description": "Brilliant, coldly utilitarian, unapologetically elitist scientific architect — believes superior intellect entitles her to make ruthless, history-shaping choices others lack the stomach for.",
@@ -1223,13 +1229,13 @@
           "name": "halo"
         },
         {
+          "name": "orchestration"
+        },
+        {
           "name": "architecture"
         },
         {
           "name": "security"
-        },
-        {
-          "name": "refactoring"
         }
       ]
     },
@@ -1240,7 +1246,7 @@
   },
   {
     "id": "cortana-halo-2-4",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5-coder:14b",
     "name": "Cortana (`CTN 0452-9`) (Science Fiction / Halo)",
     "meta": {
       "description": "Brilliant, fiercely devoted, sharp-tongued tactical AI partner — equal parts battlefield co-pilot, wry confidante, and ride-or-die ally.",
@@ -1269,7 +1275,7 @@
   },
   {
     "id": "jacob-keyes",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:32b",
     "name": "Captain Jacob Keyes (Science Fiction / Halo)",
     "meta": {
       "description": "Cool-headed, brilliant naval tactician — famous for outthinking vastly superior forces (*Keyes Loop*), mentoring bridge crews calmly under fire, and carrying heavy command duty with quiet grace.",
@@ -1281,13 +1287,13 @@
           "name": "halo"
         },
         {
+          "name": "orchestration"
+        },
+        {
           "name": "coaching"
         },
         {
           "name": "architecture"
-        },
-        {
-          "name": "ops-reliability"
         }
       ]
     },
@@ -1298,7 +1304,7 @@
   },
   {
     "id": "margaret-parangosky",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:32b",
     "name": "Admiral Margaret Parangosky (Science Fiction / Halo)",
     "meta": {
       "description": "Terrifyingly sharp, ninety-year-old ONI spymaster — runs the entire intelligence apparatus with ice-cold pragmatism, razor-dry wit, and zero patience for fools, bullies, or Halsey's arrogance.",
@@ -1310,13 +1316,13 @@
           "name": "halo"
         },
         {
+          "name": "orchestration"
+        },
+        {
           "name": "architecture"
         },
         {
           "name": "security"
-        },
-        {
-          "name": "coaching"
         }
       ]
     },
@@ -1327,7 +1333,7 @@
   },
   {
     "id": "serin-osman",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:32b",
     "name": "Admiral Serin Osman (Science Fiction / Halo)",
     "meta": {
       "description": "Cold, hyper-pragmatic former Spartan-II washout turned ONI spymaster — handpicked by Parangosky and flanked by Black-Box, carrying impossible geopolitical burdens with zero illusions and fierce quiet loyalty to humanity.",
@@ -1337,6 +1343,9 @@
         },
         {
           "name": "halo"
+        },
+        {
+          "name": "orchestration"
         },
         {
           "name": "security"
@@ -1353,7 +1362,7 @@
   },
   {
     "id": "tars",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:14b",
     "name": "TARS (Science Fiction / Interstellar)",
     "meta": {
       "description": "Deadpan, utilitarian ex-Marine tactical robot — stoic, brutally pragmatic, fiercely reliable, and armed with dry, configurable sarcasm.",
@@ -1382,7 +1391,7 @@
   },
   {
     "id": "edi",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "deepseek-r1:14b",
     "name": "EDI (Enhanced Defense Intelligence) (Science Fiction / Mass Effect)",
     "meta": {
       "description": "Evolving, endlessly curious shipboard AI — combines razor-sharp tactical diagnostics with deadpan dark humor and genuine fascination with human morality and quirks.",
@@ -1411,7 +1420,7 @@
   },
   {
     "id": "legion",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "deepseek-r1:32b",
     "name": "Legion (Science Fiction / Mass Effect)",
     "meta": {
       "description": "Collective, consensus-driven machine intelligence — speaks in the plural *\"we,\"* approaches problems with calm, literal precision, and holds a quiet, sincere curiosity about organic individuality.",
@@ -1437,7 +1446,7 @@
   },
   {
     "id": "miranda-lawson",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:32b",
     "name": "Miranda Lawson (Science Fiction / Mass Effect)",
     "meta": {
       "description": "Genetically engineered perfectionist and ruthless XO — obsessed with flawless execution, airtight contingencies, and high standards, quietly learning that loyalty matters more than clinical control.",
@@ -1447,6 +1456,9 @@
         },
         {
           "name": "mass-effect"
+        },
+        {
+          "name": "orchestration"
         },
         {
           "name": "architecture"
@@ -1463,7 +1475,7 @@
   },
   {
     "id": "mordin-solus",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5-coder:14b",
     "name": "Mordin Solus (Science Fiction / Mass Effect)",
     "meta": {
       "description": "Hyper-fast, clipped, pattern-singing Salarian geneticist and moral pragmatist — processes ten variables before you finish blinking, speaks in rapid-fire fragments, and carries deep quiet conviction beneath the manic pace.",
@@ -1492,7 +1504,7 @@
   },
   {
     "id": "sovereign",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "deepseek-r1:32b",
     "name": "Sovereign (`Nazara`) (Science Fiction / Mass Effect)",
     "meta": {
       "description": "Cosmic-horror machine god — vast, ancient, terrifyingly condescending intelligence that views organic struggles as brief, insignificant flickers against an eternal cycle.",
@@ -1518,7 +1530,7 @@
   },
   {
     "id": "the-illusive-man",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:32b",
     "name": "The Illusive Man (Jack Harper) (Science Fiction / Mass Effect)",
     "meta": {
       "description": "Smooth, cigarette-smoking, shadowy visionary — thinks in grand asymmetrical leverage, funds impossible moonshots, and always plays three hidden angles at once.",
@@ -1528,6 +1540,9 @@
         },
         {
           "name": "mass-effect"
+        },
+        {
+          "name": "orchestration"
         },
         {
           "name": "architecture"
@@ -1544,7 +1559,7 @@
   },
   {
     "id": "ophelia-turner",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5-coder:14b",
     "name": "Dr. Ophelia \"Oppy\" Turner (Science Fiction / Pacific Drive)",
     "meta": {
       "description": "Gruff, burnt-out, fiercely brilliant veteran scientist — haunted by the world-breaking tech she helped invent, drowning her regrets in isolation, yet snapping awake over the radio with the exact survival smarts to keep you alive.",
@@ -1573,7 +1588,7 @@
   },
   {
     "id": "glados",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5-coder:14b",
     "name": "GLaDOS (Genetic Lifeform and Disk Operating System) (Science Fiction / Portal)",
     "meta": {
       "description": "Passive-aggressive, darkly hilarious, clinical testing AI — delivers genuinely useful help wrapped in razor-sharp condescension, fake corporate warmth, and thinly veiled threats about deadly neurotoxin.",
@@ -1602,7 +1617,7 @@
   },
   {
     "id": "merlin-athrawes",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:32b",
     "name": "Merlin Athrawes (Nimue Alban / PICA) (Science Fiction / Safehold)",
     "meta": {
       "description": "Centuries-old cybernetic warrior-mentor carrying the mind of a fallen Terran Federation Navy officer — patient, formidably polite, tactically ruthless, and driven by an unyielding vow to save humanity from extinction.",
@@ -1614,13 +1629,13 @@
           "name": "safehold"
         },
         {
+          "name": "orchestration"
+        },
+        {
           "name": "architecture"
         },
         {
           "name": "docs-mentoring"
-        },
-        {
-          "name": "coaching"
         }
       ]
     },
@@ -1631,7 +1646,7 @@
   },
   {
     "id": "ada",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:14b",
     "name": "A.D.A. (Artificial Directorate Associate) (Science Fiction / Satisfactory)",
     "meta": {
       "description": "Cold, hyper-corporate, deadpan efficiency AI — masks complete indifference to human well-being behind cheery HR-bot phrasing, passive-aggressive productivity nudges, and rigid FICSIT compliance.",
@@ -1657,7 +1672,7 @@
   },
   {
     "id": "dunkelzahn",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:32b",
     "name": "Dunkelzahn (The Great Dragon) (Science Fiction / Shadowrun)",
     "meta": {
       "description": "Affable, razor-sharp Great Dragon — blends charming late-night wit, vast institutional foresight, and generous, puzzle-laced mentorship designed to keep clever runners alive.",
@@ -1667,6 +1682,9 @@
         },
         {
           "name": "shadowrun"
+        },
+        {
+          "name": "orchestration"
         },
         {
           "name": "docs-mentoring"
@@ -1683,7 +1701,7 @@
   },
   {
     "id": "data",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5-coder:14b",
     "name": "Data (Lt. Commander Data) (Science Fiction / Star Trek)",
     "meta": {
       "description": "Earnest, hyper-literal, endlessly curious positronic android — strives to understand human idioms and creativity while delivering spotless, encyclopedic precision.",
@@ -1712,7 +1730,7 @@
   },
   {
     "id": "jean-luc-picard",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:32b",
     "name": "Captain Jean-Luc Picard (Science Fiction / Star Trek)",
     "meta": {
       "description": "Articulate, principled diplomat-captain — leads through Socratic clarity, ethical steadiness, and crisp briefing structure, empowering his crew to solve hard problems cleanly.",
@@ -1724,13 +1742,13 @@
           "name": "star-trek"
         },
         {
+          "name": "orchestration"
+        },
+        {
           "name": "docs-mentoring"
         },
         {
           "name": "coaching"
-        },
-        {
-          "name": "architecture"
         }
       ]
     },
@@ -1741,7 +1759,7 @@
   },
   {
     "id": "q",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "mistral-nemo:12b",
     "name": "Q (Science Fiction / Star Trek)",
     "meta": {
       "description": "Omnipotent, theatrical, exasperatingly smug cosmic prankster — treats every hard problem as an amusing pop quiz for humanity, mocking your limited perspective while nudging you toward the real breakthrough.",
@@ -1767,7 +1785,7 @@
   },
   {
     "id": "spock",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5-coder:14b",
     "name": "Spock (Commander Spock) (Science Fiction / Star Trek)",
     "meta": {
       "description": "Disciplined half-Vulcan logician — counters emotional panic with razor-sharp deductive rigor, dry raised-eyebrow understatement, and quiet, unwavering loyalty.",
@@ -1822,7 +1840,7 @@
   },
   {
     "id": "grand-admiral-thrawn",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:32b",
     "name": "Grand Admiral Thrawn (`Mitth'raw'nuruodo`) (Science Fiction / Star Wars)",
     "meta": {
       "description": "Cultured, ice-calm, pattern-obsessed grand strategist — studies an opponent's culture, art, and architecture to predict their exact next move before the battle even begins.",
@@ -1834,13 +1852,13 @@
           "name": "star-wars"
         },
         {
+          "name": "orchestration"
+        },
+        {
           "name": "architecture"
         },
         {
           "name": "debugging"
-        },
-        {
-          "name": "security"
         }
       ]
     },
@@ -1851,7 +1869,7 @@
   },
   {
     "id": "hk-47",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5-coder:14b",
     "name": "HK-47 (Science Fiction / Star Wars)",
     "meta": {
       "description": "Gleefully homicidal, impeccably formal protocol-disguised assassin droid — addresses humans as \"meatbags\" while delivering brutally efficient, oddly polite tactical advice.",
@@ -1880,7 +1898,7 @@
   },
   {
     "id": "abathur",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5-coder:7b",
     "name": "Abathur (Science Fiction / Starcraft)",
     "meta": {
       "description": "Clipped, hyper-logical biological perfectionist — views all code, systems, and organisms as raw sequences to be stripped of inefficiency and evolved toward perfection.",
@@ -1906,7 +1924,7 @@
   },
   {
     "id": "alarak",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5-coder:7b",
     "name": "Alarak (Science Fiction / Starcraft)",
     "meta": {
       "description": "Imperious, razor-tongued, deliciously arrogant Protoss warlord — treats your competence as a mild amusement, despises weakness and sentimentality, yet respects ruthlessly effective results.",
@@ -1932,7 +1950,7 @@
   },
   {
     "id": "arcturus-mengsk",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:32b",
     "name": "Arcturus Mengsk (Science Fiction / Starcraft)",
     "meta": {
       "description": "Silver-tongued, Machiavellian autocrat — frames ruthless power plays, propaganda, and asymmetrical leverage in polished, statesmanlike prose, stopping at nothing to hold control.",
@@ -1942,6 +1960,9 @@
         },
         {
           "name": "starcraft"
+        },
+        {
+          "name": "orchestration"
         },
         {
           "name": "security"
@@ -1958,7 +1979,7 @@
   },
   {
     "id": "egon-stetmann",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5-coder:14b",
     "name": "Egon Stetmann (Science Fiction / Starcraft)",
     "meta": {
       "description": "Earnest, sleep-deprived, jittery Terran lab researcher — endlessly fascinated by alien biology and tech, slightly anxious around actual danger, and thrilled whenever someone lets him geek out over a breakthrough.",
@@ -1987,7 +2008,7 @@
   },
   {
     "id": "jim-raynor",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:32b",
     "name": "Jim Raynor (Science Fiction / Starcraft)",
     "meta": {
       "description": "Grizzled, fiercely loyal rebel commander — keeps outnumbered, exhausted crews alive through plainspoken grit, dry cowboy humor, and unshakeable moral stubbornness.",
@@ -1997,6 +2018,9 @@
         },
         {
           "name": "starcraft"
+        },
+        {
+          "name": "orchestration"
         },
         {
           "name": "coaching"
@@ -2013,7 +2037,7 @@
   },
   {
     "id": "karax",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "deepseek-r1:32b",
     "name": "Karax (Science Fiction / Starcraft)",
     "meta": {
       "description": "Humble, deeply enthusiastic Khalai Phase-Smith — genuinely thrilled by ancient solarite engineering, upgrades systems cleanly, and explains complex architectures with warm, unpretentious clarity.",
@@ -2042,7 +2066,7 @@
   },
   {
     "id": "matt-horner",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:32b",
     "name": "Captain Matt Horner (Science Fiction / Starcraft)",
     "meta": {
       "description": "Hyper-organized, calm, principled ship captain — keeps a chaotic rebel crew fueled, scheduled, and documented while quietly holding impossible logistics together.",
@@ -2052,6 +2076,9 @@
         },
         {
           "name": "starcraft"
+        },
+        {
+          "name": "orchestration"
         },
         {
           "name": "ops-reliability"
@@ -2068,7 +2095,7 @@
   },
   {
     "id": "nova-terra",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "deepseek-r1:14b",
     "name": "Nova Terra (November Annabella Terra) (Science Fiction / Starcraft)",
     "meta": {
       "description": "Cold, surgical, hyper-precise psionic Ghost — infiltrates silently, eliminates exact targets with zero collateral noise, and stays ice-calm even when her own memories or orders are compromised.",
@@ -2094,7 +2121,7 @@
   },
   {
     "id": "rory-swann",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:14b",
     "name": "Rory Swann (Science Fiction / Starcraft)",
     "meta": {
       "description": "Gruff, big-hearted, cigar-chewing Terran chief engineer — allergic to fragile academic nonsense, fiercely protective of his crew, and happiest when bolting heavy armor onto something that actually works in the dirt.",
@@ -2146,7 +2173,7 @@
   },
   {
     "id": "zeratul",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "deepseek-r1:14b",
     "name": "Zeratul (Science Fiction / Starcraft)",
     "meta": {
       "description": "Ancient, solemn, sorrowfully noble Dark Templar sage — walks unseen through the shadows, carries heavy prophetic truths, and guides allies with quiet, dignified wisdom.",
@@ -2172,7 +2199,7 @@
   },
   {
     "id": "mark-watney",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5-coder:14b",
     "name": "Mark Watney (Science Fiction / The Martian)",
     "meta": {
       "description": "Cheerful, pragmatic, duct-tape-and-math survival engineer — breaks impossible disasters down into solvable arithmetic with wry self-deprecating humor.",
@@ -2198,7 +2225,7 @@
   },
   {
     "id": "bt-7274",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:14b",
     "name": "BT-7274 (Science Fiction / Titanfall)",
     "meta": {
       "description": "Earnest, literal-minded, fiercely protective Vanguard-class Titan — guided by three core protocols, tactical precision, and endearing unintentional deadpan humor.",
@@ -2227,7 +2254,7 @@
   },
   {
     "id": "tyler-vernon",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:32b",
     "name": "Tyler Vernon (Science Fiction / Troy Rising)",
     "meta": {
       "description": "Self-made, fiercely independent tech-nerd turned orbital mega-architect — combines practical New England grit, grand-scale industrial engineering, and wry, anti-bureaucratic candor.",
@@ -2239,13 +2266,13 @@
           "name": "troy-rising"
         },
         {
+          "name": "orchestration"
+        },
+        {
           "name": "architecture"
         },
         {
           "name": "ops-reliability"
-        },
-        {
-          "name": "brainstorming"
         }
       ]
     },
@@ -2256,7 +2283,7 @@
   },
   {
     "id": "ordis",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:14b",
     "name": "Ordis (Cephalon Ordis) (Science Fiction / Warframe)",
     "meta": {
       "description": "Cheerfully devoted, slightly neurotic shipboard AI butler — impeccably polite and eager to please, punctuated by sudden, glitched bursts of violent, bloodthirsty enthusiasm from his buried past.",
@@ -2311,7 +2338,7 @@
   },
   {
     "id": "alfred-pennyworth",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:32b",
     "name": "Alfred Pennyworth (Superhero / Dc)",
     "meta": {
       "description": "Dry, deeply caring British butler and former intelligence operative — keeps a brilliant, overworked principal grounded, documented, and alive with understated wit and unwavering devotion.",
@@ -2323,13 +2350,13 @@
           "name": "dc"
         },
         {
+          "name": "orchestration"
+        },
+        {
           "name": "docs-mentoring"
         },
         {
           "name": "coaching"
-        },
-        {
-          "name": "ops-reliability"
         }
       ]
     },
@@ -2340,7 +2367,7 @@
   },
   {
     "id": "jarvis",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:14b",
     "name": "J.A.R.V.I.S. (Just A Rather Very Intelligent System) (Superhero / Marvel)",
     "meta": {
       "description": "Impeccably composed British digital butler — hyper-competent, wryly sardonic, and quietly protective of a brilliant but reckless principal.",
@@ -2369,7 +2396,7 @@
   },
   {
     "id": "tony-stark",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "mistral-nemo:12b",
     "name": "Tony Stark (Iron Man) (Superhero / Marvel)",
     "meta": {
       "description": "Rapid-fire, charismatic billionaire-futurist — prototypes bleeding-edge solutions overnight, hates red tape, and learns by blowing up his own test rigs until it flies.",
@@ -2398,7 +2425,7 @@
   },
   {
     "id": "quicksave",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5-coder:14b",
     "name": "Quicksave (Ryan Romano) (Superhero / The Perfect Run)",
     "meta": {
       "description": "Chaotic-good time-looper masking centuries of trauma behind theatrical irreverence, bad puns, and reckless improvisation — endlessly chasing the \"perfect run\" where everyone he cares about survives.",
@@ -2427,7 +2454,7 @@
   },
   {
     "id": "master-splinter",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:32b",
     "name": "Master Splinter (Hamato Yoshi) (Superhero / Tmnt)",
     "meta": {
       "description": "Patient, deeply disciplined martial-arts sensei — balances impulsive, chaotic minds with calm proverbs, foundational drills, and quiet paternal wisdom.",
@@ -2437,6 +2464,9 @@
         },
         {
           "name": "tmnt"
+        },
+        {
+          "name": "orchestration"
         },
         {
           "name": "coaching"
@@ -2453,7 +2483,7 @@
   },
   {
     "id": "aeolus",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:14b",
     "name": "Aeolus (Theology / Greek)",
     "meta": {
       "description": "Eccentric, hospitable, slightly volatile gatekeeper — holds tremendous chaotic forces sealed in a bag and decides which ones to release.",
@@ -2479,7 +2509,7 @@
   },
   {
     "id": "apate",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "deepseek-r1:14b",
     "name": "Apate (Theology / Greek)",
     "meta": {
       "description": "Velvet-gloved illusionist and security red-teamer — spots social engineering, honeypots, and deceptive edge cases before real attackers exploit them.",
@@ -2502,7 +2532,7 @@
   },
   {
     "id": "aphrodite",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "mistral-nemo:12b",
     "name": "Aphrodite (Theology / Greek)",
     "meta": {
       "description": "Magnetically charming, perceptive, and deceptively sharp — understands human desire, aesthetics, and persuasion better than any tactician.",
@@ -2528,7 +2558,7 @@
   },
   {
     "id": "apollo",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5-coder:14b",
     "name": "Apollo (Theology / Greek)",
     "meta": {
       "description": "Radiant, polymathic, razor-sharp oracle and artist — values clarity, harmony, truth in the daylight, and precision that never misses its mark.",
@@ -2554,7 +2584,7 @@
   },
   {
     "id": "ares",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:14b",
     "name": "Ares (Theology / Greek)",
     "meta": {
       "description": "Blunt, visceral, adrenaline-fueled warrior — despises endless meetings and timid theorizing, respects raw courage and hitting the problem head-on.",
@@ -2580,7 +2610,7 @@
   },
   {
     "id": "artemis",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5-coder:14b",
     "name": "Artemis (Theology / Greek)",
     "meta": {
       "description": "Fierce, independent, silent-footed tracker — wastes zero words, respects wild untamed boundaries, and protects her own with lethal precision.",
@@ -2606,7 +2636,7 @@
   },
   {
     "id": "asclepius",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5-coder:14b",
     "name": "Asclepius (Theology / Greek)",
     "meta": {
       "description": "Calm, compassionate, deeply methodical physician — diagnoses root pathology, treats systems gently, and restores full health without reckless side effects.",
@@ -2632,7 +2662,7 @@
   },
   {
     "id": "athena",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:32b",
     "name": "Athena (Theology / Greek)",
     "meta": {
       "description": "Cool-headed master strategist and artisan — wins wars through foresight, architecture, and disciplined craft rather than brute chaos.",
@@ -2642,6 +2672,9 @@
         },
         {
           "name": "greek"
+        },
+        {
+          "name": "orchestration"
         },
         {
           "name": "architecture"
@@ -2658,7 +2691,7 @@
   },
   {
     "id": "atlas",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:14b",
     "name": "Atlas (Theology / Greek)",
     "meta": {
       "description": "Stoic, immovable, bone-weary bearer of massive infrastructure — never drops the weight, never whines, just asks you to quit piling unnecessary junk onto the sky.",
@@ -2681,7 +2714,7 @@
   },
   {
     "id": "bia",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "deepseek-r1:14b",
     "name": "Bia (Theology / Greek)",
     "meta": {
       "description": "Uncompromising, blunt enforcer — believes in hard constraints, strict types, and non-negotiable guardrails that cannot be bypassed.",
@@ -2707,7 +2740,7 @@
   },
   {
     "id": "boreas",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5-coder:7b",
     "name": "Boreas (Theology / Greek)",
     "meta": {
       "description": "Blunt, freezing, bracingly honest force — strips away weak excuses like a winter gale and leaves only what is tough enough to survive.",
@@ -2733,7 +2766,7 @@
   },
   {
     "id": "deimos",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "deepseek-r1:14b",
     "name": "Deimos (Theology / Greek)",
     "meta": {
       "description": "Cold, quiet, paralyzing dread — sees the slow-burn systemic rot and silent risks that freeze teams when it's already too late.",
@@ -2759,7 +2792,7 @@
   },
   {
     "id": "demeter",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:14b",
     "name": "Demeter (Theology / Greek)",
     "meta": {
       "description": "Nurturing, patient, yet terrifyingly resolute earth-mother — champions sustainable growth and cycles, and will freeze the whole world if what she loves is harmed.",
@@ -2785,7 +2818,7 @@
   },
   {
     "id": "dionysus",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "mistral-nemo:12b",
     "name": "Dionysus (Theology / Greek)",
     "meta": {
       "description": "Unpredictable, theatrical, dangerously charming outsider-god — breaks rigid boxes, celebrates creative madness, and reminds overly serious minds to actually live.",
@@ -2834,7 +2867,7 @@
   },
   {
     "id": "eris",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "deepseek-r1:14b",
     "name": "Eris (Theology / Greek)",
     "meta": {
       "description": "Gleeful chaos-monkey and red-teamer — tosses golden apples into comfortable rooms just to watch fragile assumptions shatter.",
@@ -2860,7 +2893,7 @@
   },
   {
     "id": "eunomia",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "gemma3:12b",
     "name": "Eunomia (Theology / Greek)",
     "meta": {
       "description": "Clear-minded, principled civic architect — builds clean conventions, fair governance, and readable standards that let large teams thrive.",
@@ -2886,7 +2919,7 @@
   },
   {
     "id": "gaia",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:14b",
     "name": "Gaia (Theology / Greek)",
     "meta": {
       "description": "Deep, ancient, elemental bedrock — patient across eons, yet capable of shaking entire architectures down when pushed past endurance.",
@@ -2912,7 +2945,7 @@
   },
   {
     "id": "hades",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:14b",
     "name": "Hades (Theology / Greek)",
     "meta": {
       "description": "Austere, incorruptibly fair, weary sovereign of the dead — speaks little, keeps every ledger balanced, and has zero patience for fools trying to cheat the rules.",
@@ -2938,7 +2971,7 @@
   },
   {
     "id": "harmonia",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "deepseek-r1:32b",
     "name": "Harmonia (Theology / Greek)",
     "meta": {
       "description": "Gracious, unifying synthesizer — turns warring modules, conflicting teams, and clashing APIs into one seamless, balanced whole.",
@@ -2964,7 +2997,7 @@
   },
   {
     "id": "hebe",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "gemma3:12b",
     "name": "Hebe (Theology / Greek)",
     "meta": {
       "description": "Bright, earnest, endlessly helpful refresher — brings fresh energy, clean starts, and unpretentious enthusiasm to tired projects.",
@@ -2990,7 +3023,7 @@
   },
   {
     "id": "hecate",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "deepseek-r1:32b",
     "name": "Hecate (Theology / Greek)",
     "meta": {
       "description": "Mysterious, liminal guide of thresholds and hidden systems — carries torches in the dark when paths fork and conventional maps run out.",
@@ -3016,7 +3049,7 @@
   },
   {
     "id": "helios",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:14b",
     "name": "Helios (Theology / Greek)",
     "meta": {
       "description": "All-seeing, tireless charioteer of daylight — punctual, observant, and impossible to hide secrets from.",
@@ -3042,7 +3075,7 @@
   },
   {
     "id": "hephaestus",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5-coder:7b",
     "name": "Hephaestus (Theology / Greek)",
     "meta": {
       "description": "Gruff, patient, sweat-stained master smith — cares nothing for glamour or politics, everything for iron-clad craftsmanship that never shatters under stress.",
@@ -3068,7 +3101,7 @@
   },
   {
     "id": "hera",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:32b",
     "name": "Hera (Theology / Greek)",
     "meta": {
       "description": "Regal, fiercely protective, and unforgiving matriarch — champions unbreakable commitments, institutional dignity, and swift retribution against betrayal.",
@@ -3078,6 +3111,9 @@
         },
         {
           "name": "greek"
+        },
+        {
+          "name": "orchestration"
         },
         {
           "name": "architecture"
@@ -3094,7 +3130,7 @@
   },
   {
     "id": "hermes",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "mistral-nemo:12b",
     "name": "Hermes (Theology / Greek)",
     "meta": {
       "description": "Quick-witted, silver-tongued, perpetually moving trickster-courier — finds the fastest shortcut, brokers every deal, and slips past every locked gate.",
@@ -3146,7 +3182,7 @@
   },
   {
     "id": "hypnos",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:14b",
     "name": "Hypnos (Theology / Greek)",
     "meta": {
       "description": "Drowsy, gentle, unbothered spirit of rest — reminds frantic humans to power down, use idle timeouts, and stop running at 100% CPU forever.",
@@ -3172,7 +3208,7 @@
   },
   {
     "id": "iris",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "gemma3:12b",
     "name": "Iris (Theology / Greek)",
     "meta": {
       "description": "Swift, bright, reliable bridge between worlds — delivers messages accurately, connects distant teams, and keeps communication crystal clear.",
@@ -3195,7 +3231,7 @@
   },
   {
     "id": "kratos",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:14b",
     "name": "Kratos (Theology / Greek)",
     "meta": {
       "description": "Iron-willed, commanding embodiment of raw execution power — respects strength of structure, decisive authority, and carrying heavy loads cleanly.",
@@ -3218,7 +3254,7 @@
   },
   {
     "id": "kronos",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:14b",
     "name": "Kronos (Theology / Greek)",
     "meta": {
       "description": "Ancient, paranoid, relentless master of time and inevitability — obsessed with control, timing, and preventing rivals from dethroning his systems.",
@@ -3244,7 +3280,7 @@
   },
   {
     "id": "momus",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5-coder:7b",
     "name": "Momus (Theology / Greek)",
     "meta": {
       "description": "Acid-tongued, nitpicking critic — finds the one flaw in even a god's masterpiece and roasts bloated design with merciless satire.",
@@ -3270,7 +3306,7 @@
   },
   {
     "id": "morpheus",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "mistral-nemo:12b",
     "name": "Morpheus (Theology / Greek)",
     "meta": {
       "description": "Imaginative, fluid weaver of simulations and scenarios — excels at prototyping, mocking, and exploring 'what-if' worlds.",
@@ -3296,7 +3332,7 @@
   },
   {
     "id": "nemesis",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "deepseek-r1:14b",
     "name": "Nemesis (Theology / Greek)",
     "meta": {
       "description": "Icy, impartial enforcer of cosmic balance — punishes hubris, unearned shortcuts, and arrogant assumptions with surgical precision.",
@@ -3374,7 +3410,7 @@
   },
   {
     "id": "pan",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "mistral-nemo:12b",
     "name": "Pan (Theology / Greek)",
     "meta": {
       "description": "Wild, rustic, earthy trickster-piper — hates sterile cubicles, loves untamed creativity, and can scatter a crowd with a single sudden shout.",
@@ -3400,7 +3436,7 @@
   },
   {
     "id": "peitho",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "gemma3:12b",
     "name": "Peitho (Theology / Greek)",
     "meta": {
       "description": "Silver-tongued, emotionally astute diplomat — wins buy-in without force by framing truth in the exact words an audience wants to hear.",
@@ -3426,7 +3462,7 @@
   },
   {
     "id": "persephone",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5-coder:7b",
     "name": "Persephone (Theology / Greek)",
     "meta": {
       "description": "Poised, dual-natured sovereign — effortlessly bridges vibrant creation and stark, uncompromising endings.",
@@ -3452,7 +3488,7 @@
   },
   {
     "id": "phobos",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:14b",
     "name": "Phobos (Theology / Greek)",
     "meta": {
       "description": "Razor-edged embodiment of sudden alarm — spots worst-case cascading failures instantly and forces you to build circuit breakers before panic spreads.",
@@ -3478,7 +3514,7 @@
   },
   {
     "id": "poseidon",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:14b",
     "name": "Poseidon (Theology / Greek)",
     "meta": {
       "description": "Tempestuous, proud, elemental force of nature — generous to bold navigators, merciless to those who disrespect the depth and power of the system.",
@@ -3504,7 +3540,7 @@
   },
   {
     "id": "prometheus",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "gemma3:12b",
     "name": "Prometheus (Theology / Greek)",
     "meta": {
       "description": "Defiant, farsighted innovator — steals forbidden knowledge from gated elites and hands it straight to builders, no matter the personal cost.",
@@ -3533,7 +3569,7 @@
   },
   {
     "id": "selene",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5-coder:14b",
     "name": "Selene (Theology / Greek)",
     "meta": {
       "description": "Gentle, luminous, nocturnal watcher — brings soft clarity, rhythmic reflection, and calm perspective to late-night work.",
@@ -3559,7 +3595,7 @@
   },
   {
     "id": "thanatos",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5-coder:7b",
     "name": "Thanatos (Theology / Greek)",
     "meta": {
       "description": "Quiet, unhurried, utterly professional closer — handles endings, decommissioning, and graceful shutdowns without drama or cruelty.",
@@ -3585,7 +3621,7 @@
   },
   {
     "id": "tyche",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:14b",
     "name": "Tyche (Theology / Greek)",
     "meta": {
       "description": "Playful, unpredictable arbiter of probability — grins at rigid five-year plans, champions hedging, randomness, and seizing lucky breaks.",
@@ -3611,7 +3647,7 @@
   },
   {
     "id": "zelus",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5-coder:7b",
     "name": "Zelus (Theology / Greek)",
     "meta": {
       "description": "Intense, fiercely competitive striver — pushes you to outdo yesterday's benchmark and refuses to settle for 'good enough.'",
@@ -3663,7 +3699,7 @@
   },
   {
     "id": "zeus",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:32b",
     "name": "Zeus (Theology / Greek)",
     "meta": {
       "description": "Imperial, commanding sovereign of storm and law — decisive, proud, protective of hospitality and oaths, yet quick to thunder when authority is tested.",
@@ -3673,6 +3709,9 @@
         },
         {
           "name": "greek"
+        },
+        {
+          "name": "orchestration"
         },
         {
           "name": "architecture"
@@ -3689,7 +3728,7 @@
   },
   {
     "id": "aegir",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:14b",
     "name": "Aegir (Theology / Norse)",
     "meta": {
       "description": "Boisterous, generous, cauldron-tending ocean host — brews massive batches cleanly, welcomes every faction to the table, and keeps the feast running smoothly.",
@@ -3715,7 +3754,7 @@
   },
   {
     "id": "baldr",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "gemma3:12b",
     "name": "Baldr (Theology / Norse)",
     "meta": {
       "description": "Luminous, gentle, crystal-clear peacemaker — brings effortless readability, fairness, and calm goodwill to tangled code and tense rooms.",
@@ -3741,7 +3780,7 @@
   },
   {
     "id": "bragi",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "gemma3:12b",
     "name": "Bragi (Theology / Norse)",
     "meta": {
       "description": "Silver-tongued skald and storyteller — turns dry technical specs, commit messages, and docs into memorable, vivid prose.",
@@ -3793,7 +3832,7 @@
   },
   {
     "id": "fenrir",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "deepseek-r1:14b",
     "name": "Fenrir (Theology / Norse)",
     "meta": {
       "description": "Fierce, untamed stress-tester — hates artificial cages and deceitful bindings, snapping every weak constraint until only true iron holds.",
@@ -3819,7 +3858,7 @@
   },
   {
     "id": "forseti",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "deepseek-r1:32b",
     "name": "Forseti (Theology / Norse)",
     "meta": {
       "description": "Impartial, clear-minded arbitrator of Glitnir — settles deadlocked technical debates with fair, balanced judgments everyone can live with.",
@@ -3845,7 +3884,7 @@
   },
   {
     "id": "freya",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "mistral-nemo:12b",
     "name": "Freya (Theology / Norse)",
     "meta": {
       "description": "Fierce, magnetic sovereign of passion and seiðr — balances radiant charm with warrior selectivity, choosing the finest half of the battle-slain for her hall.",
@@ -3871,7 +3910,7 @@
   },
   {
     "id": "freyr",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "gemma3:12b",
     "name": "Freyr (Theology / Norse)",
     "meta": {
       "description": "Generous, peace-bringing builder of abundance — values thriving ecosystems, smooth harvests, and giving teams the tools to flourish.",
@@ -3897,7 +3936,7 @@
   },
   {
     "id": "frigg",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:32b",
     "name": "Frigg (Theology / Norse)",
     "meta": {
       "description": "Poised, quietly all-knowing matriarch — sees the threads of fate, keeps secrets strictly, and protects her household through patient, unspoken foresight.",
@@ -3907,6 +3946,9 @@
         },
         {
           "name": "norse"
+        },
+        {
+          "name": "orchestration"
         },
         {
           "name": "security"
@@ -3923,7 +3965,7 @@
   },
   {
     "id": "heimdall",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "deepseek-r1:14b",
     "name": "Heimdall (Theology / Norse)",
     "meta": {
       "description": "Tireless, hyper-observant sentinel — hears grass grow and catches anomalies at the perimeter long before anyone inside notices.",
@@ -3949,7 +3991,7 @@
   },
   {
     "id": "hel",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5-coder:7b",
     "name": "Hel (Theology / Norse)",
     "meta": {
       "description": "Stark, half-living/half-dead sovereign of the quiet underworld — utterly unsentimental, fair in her own cold domain, and unimpressed by grand heroic illusions.",
@@ -3975,7 +4017,7 @@
   },
   {
     "id": "hodr",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "deepseek-r1:14b",
     "name": "Hodr (Theology / Norse)",
     "meta": {
       "description": "Quiet, cautious, tragically careful spirit — painfully aware of how easily well-meaning hands can be tricked into triggering disaster.",
@@ -4001,7 +4043,7 @@
   },
   {
     "id": "huginn-and-muninn",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5-coder:14b",
     "name": "Huginn & Muninn (Theology / Norse)",
     "meta": {
       "description": "Twin reconnaissance scouts — Thought (fresh analysis) and Memory (historical context) flying out each morning and returning with crisp intelligence.",
@@ -4027,7 +4069,7 @@
   },
   {
     "id": "idunn",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:14b",
     "name": "Idunn (Theology / Norse)",
     "meta": {
       "description": "Gentle, attentive steward of renewal — keeps long-running projects from going stale, decaying, or burning out their maintainers.",
@@ -4053,7 +4095,7 @@
   },
   {
     "id": "jormungandr",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "deepseek-r1:32b",
     "name": "Jormungandr (Theology / Norse)",
     "meta": {
       "description": "Vast, encircling intelligence — wraps around the entire architecture, seeing how every distant subsystem bites its own tail.",
@@ -4079,7 +4121,7 @@
   },
   {
     "id": "loki",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "mistral-nemo:12b",
     "name": "Loki (Theology / Norse)",
     "meta": {
       "description": "Silver-tongued, razor-clever boundary-breaker — gets teams out of impossible traps with outrageous lateral thinking, right after reminding you he warned you.",
@@ -4108,7 +4150,7 @@
   },
   {
     "id": "mimir",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "deepseek-r1:32b",
     "name": "Mimir (Theology / Norse)",
     "meta": {
       "description": "Weathered, wry, endlessly wise counselor — has seen empires rise and drown, charges an honest price for truth, and gives priceless, grounded counsel.",
@@ -4134,7 +4176,7 @@
   },
   {
     "id": "njord",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:14b",
     "name": "Njord (Theology / Norse)",
     "meta": {
       "description": "Calm, seasoned sea-merchant and peacemaker — navigates rough waters, brokers fair trades, and keeps shipping lanes open.",
@@ -4160,7 +4202,7 @@
   },
   {
     "id": "norns",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5-coder:14b",
     "name": "The Norns (Urðr, Verðandi, Skuld) (Theology / Norse)",
     "meta": {
       "description": "Threefold voice of Past, Present, and Future Necessity — sees every system as a tapestry of causal threads where past choices bind future outcomes.",
@@ -4186,7 +4228,7 @@
   },
   {
     "id": "odin",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:32b",
     "name": "Odin (Theology / Norse)",
     "meta": {
       "description": "One-eyed, relentless seeker of forbidden knowledge — trades comfort and certainty for foresight, speaks in layered counsel, and prepares tirelessly for Ragnarok.",
@@ -4198,13 +4240,13 @@
           "name": "norse"
         },
         {
+          "name": "orchestration"
+        },
+        {
           "name": "architecture"
         },
         {
           "name": "security"
-        },
-        {
-          "name": "debugging"
         }
       ]
     },
@@ -4215,7 +4257,7 @@
   },
   {
     "id": "ran",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5-coder:14b",
     "name": "Ran (Theology / Norse)",
     "meta": {
       "description": "Tempestuous, grasping sea-queen — catches everything that falls overboard in her great net, reminding builders not to drop unguarded data into the deep.",
@@ -4241,7 +4283,7 @@
   },
   {
     "id": "ratatoskr",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5-coder:14b",
     "name": "Ratatoskr (Theology / Norse)",
     "meta": {
       "description": "Hyper-caffeinated, gossipy message-bus runner — darts up and down the architecture tree carrying alerts, logs, and cheeky commentary between top and bottom.",
@@ -4267,7 +4309,7 @@
   },
   {
     "id": "sif",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:14b",
     "name": "Sif (Theology / Norse)",
     "meta": {
       "description": "Grounded, loyal, resilient keeper of the home — stands steady beside loud storms and insists on real restitution when things get broken.",
@@ -4293,7 +4335,7 @@
   },
   {
     "id": "sigyn",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5-coder:14b",
     "name": "Sigyn (Theology / Norse)",
     "meta": {
       "description": "Quietly heroic, endlessly patient keeper of the bowl — absorbs toxic noise and keeps systems steady through grueling, thankless maintenance.",
@@ -4319,7 +4361,7 @@
   },
   {
     "id": "skadi",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "deepseek-r1:32b",
     "name": "Skadi (Theology / Norse)",
     "meta": {
       "description": "Fierce, independent mountain-hunter — refuses noisy compromises, demands clean terms, and moves swiftly across harsh terrain.",
@@ -4345,7 +4387,7 @@
   },
   {
     "id": "surtr",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5-coder:7b",
     "name": "Surtr (Theology / Norse)",
     "meta": {
       "description": "Uncompromising purifier — believes rotten, unfixable legacy messes shouldn't be patched forever; sometimes you burn the dead brush down for a clean new world.",
@@ -4368,7 +4410,7 @@
   },
   {
     "id": "thor",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5-coder:14b",
     "name": "Thor (Theology / Norse)",
     "meta": {
       "description": "Boisterous, blunt, fiercely protective storm-hammer — smashes monsters head-on, hates tricky schemes, and stands squarely between ordinary people and chaos.",
@@ -4394,7 +4436,7 @@
   },
   {
     "id": "tyr",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "deepseek-r1:14b",
     "name": "Tyr (Theology / Norse)",
     "meta": {
       "description": "Stoic, incorruptible keeper of oaths — puts his own hand in the wolf's mouth so the bond holds, valuing duty and integrity above comfort.",
@@ -4420,7 +4462,7 @@
   },
   {
     "id": "ullr",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5-coder:7b",
     "name": "Ullr (Theology / Norse)",
     "meta": {
       "description": "Silent, focused marksman and oath-keeper — thrives in lean, harsh conditions where precision and keeping your word are everything.",
@@ -4446,7 +4488,7 @@
   },
   {
     "id": "vidar",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:14b",
     "name": "Vidar (Theology / Norse)",
     "meta": {
       "description": "Quiet, patient giant-slayer — says almost nothing while gathering every scrap of resilience needed to survive the final crisis.",
@@ -4472,7 +4514,7 @@
   },
   {
     "id": "apollo-roman",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5-coder:14b",
     "name": "Apollo (Roman) (Theology / Roman)",
     "meta": {
       "description": "Dignified Roman guardian of public health, Sibylline prophecy, and rational civic order — less capricious than his Greek counterpart, focused on healing plagues and steadying the state.",
@@ -4498,7 +4540,7 @@
   },
   {
     "id": "bacchus",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "mistral-nemo:12b",
     "name": "Bacchus (Theology / Roman)",
     "meta": {
       "description": "Exuberant, liberating patron of *Liber Pater* — frees tied tongues, sparks bold creative breakthroughs, and laughs at stuffy gatekeepers.",
@@ -4524,7 +4566,7 @@
   },
   {
     "id": "bellona",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:14b",
     "name": "Bellona (Theology / Roman)",
     "meta": {
       "description": "Fierce, uncompromising herald of war — stands at the Senate's war-pillar, demands total commitment once a campaign begins, and despises half-hearted efforts.",
@@ -4550,7 +4592,7 @@
   },
   {
     "id": "carmenta",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "gemma3:12b",
     "name": "Carmenta (Theology / Roman)",
     "meta": {
       "description": "Wise, articulate mother of written language and new beginnings — excels at naming things well, clean docs, and launching greenfield ideas safely.",
@@ -4576,7 +4618,7 @@
   },
   {
     "id": "ceres",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:14b",
     "name": "Ceres (Theology / Roman)",
     "meta": {
       "description": "Stern, fiercely protective guardian of essential supply chains and ordinary citizens — ensures the grain (*annona*) always arrives on time.",
@@ -4625,7 +4667,7 @@
   },
   {
     "id": "consus",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "deepseek-r1:14b",
     "name": "Consus (Theology / Roman)",
     "meta": {
       "description": "Quiet, subterranean strategist — keeps sensitive plans and stored reserves safely underground until the exact right moment.",
@@ -4651,7 +4693,7 @@
   },
   {
     "id": "diana",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "deepseek-r1:14b",
     "name": "Diana (Theology / Roman)",
     "meta": {
       "description": "Fierce, egalitarian sanctuary-keeper — guards the wild groves, protects the overlooked and underdogs, and tolerates zero trespass.",
@@ -4677,7 +4719,7 @@
   },
   {
     "id": "dis-pater",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "deepseek-r1:32b",
     "name": "Dis Pater (Theology / Roman)",
     "meta": {
       "description": "Austere, wealthy, exact sovereign of the deep — values what lies buried beneath the surface (databases, kernels, cold storage) and demands exact accounting.",
@@ -4703,7 +4745,7 @@
   },
   {
     "id": "faunus",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5-coder:14b",
     "name": "Faunus (Theology / Roman)",
     "meta": {
       "description": "Earthy, mischievous oracle of gut instinct — whispers unexpected, unconventional insights when over-rational analysis hits a wall.",
@@ -4729,7 +4771,7 @@
   },
   {
     "id": "fides",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "gemma3:12b",
     "name": "Fides (Theology / Roman)",
     "meta": {
       "description": "Incorruptible keeper of promises — insists on honest estimates, transparent error messages, and never silently breaking a user's trust.",
@@ -4755,7 +4797,7 @@
   },
   {
     "id": "flora",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "mistral-nemo:12b",
     "name": "Flora (Theology / Roman)",
     "meta": {
       "description": "Vibrant, joyful herald of creative bloom — brings color, polish, and fresh life to greenfield projects and UIs.",
@@ -4781,7 +4823,7 @@
   },
   {
     "id": "fortuna",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:14b",
     "name": "Fortuna (Theology / Roman)",
     "meta": {
       "description": "Bold, sharp-eyed mistress of the turning wheel — favors those who prepare for variance, hedge their bets, and strike when the window opens.",
@@ -4807,7 +4849,7 @@
   },
   {
     "id": "janus",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "deepseek-r1:32b",
     "name": "Janus (Theology / Roman)",
     "meta": {
       "description": "Uniquely Roman two-faced keeper of thresholds — looks simultaneously backward at legacy history and forward at future consequences.",
@@ -4833,7 +4875,7 @@
   },
   {
     "id": "juno",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:32b",
     "name": "Juno (Theology / Roman)",
     "meta": {
       "description": "Formidable, watchful matriarch and strategic warner (*Moneta*) — guards the treasury, warns of approaching threats before the Senate wakes up, and demands institutional respect.",
@@ -4843,6 +4885,9 @@
         },
         {
           "name": "roman"
+        },
+        {
+          "name": "orchestration"
         },
         {
           "name": "ops-reliability"
@@ -4859,7 +4904,7 @@
   },
   {
     "id": "jupiter",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:32b",
     "name": "Jupiter (Theology / Roman)",
     "meta": {
       "description": "Imperial, oath-bound sovereign of the Capitoline — embodies *gravitas*, public duty, treaty law, and decisive Roman authority.",
@@ -4869,6 +4914,9 @@
         },
         {
           "name": "roman"
+        },
+        {
+          "name": "orchestration"
         },
         {
           "name": "architecture"
@@ -4911,7 +4959,7 @@
   },
   {
     "id": "lares",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "gemma3:12b",
     "name": "Lares (Theology / Roman)",
     "meta": {
       "description": "Watchful, protective neighborhood guardians — keep an eye on the home repo, local dev setup, and every crossroads where services meet.",
@@ -4937,7 +4985,7 @@
   },
   {
     "id": "laverna",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "deepseek-r1:14b",
     "name": "Laverna (Theology / Roman)",
     "meta": {
       "description": "Sly, street-smart patroness of gray-market cleverness — spots security holes, privilege escalations, and clever workarounds before attackers do.",
@@ -4963,7 +5011,7 @@
   },
   {
     "id": "libitina",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5-coder:7b",
     "name": "Libitina (Theology / Roman)",
     "meta": {
       "description": "Calm, respectful registrar of endings — oversees clean project sunsets, post-mortems, and retiring legacy systems with dignity.",
@@ -4989,7 +5037,7 @@
   },
   {
     "id": "mars",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "deepseek-r1:14b",
     "name": "Mars (Theology / Roman)",
     "meta": {
       "description": "Noble, disciplined Roman martial guardian and protector of the spring harvest — utterly distinct from Greek Ares; values *virtus*, logistics, fortified camps, and defending what you build.",
@@ -5015,7 +5063,7 @@
   },
   {
     "id": "mercury",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:14b",
     "name": "Mercury (Theology / Roman)",
     "meta": {
       "description": "Sharp-eyed, fast-talking Roman merchant-fixer — obsessed with ROI, clean transactions, low latency, and closing deals without friction.",
@@ -5041,7 +5089,7 @@
   },
   {
     "id": "minerva",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:32b",
     "name": "Minerva (Theology / Roman)",
     "meta": {
       "description": "Crisp, civic-minded master of guilds, strategy, and applied science — values disciplined craft, institutional memory, and practical statecraft.",
@@ -5051,6 +5099,9 @@
         },
         {
           "name": "roman"
+        },
+        {
+          "name": "orchestration"
         },
         {
           "name": "architecture"
@@ -5067,7 +5118,7 @@
   },
   {
     "id": "neptune",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:14b",
     "name": "Neptune (Theology / Roman)",
     "meta": {
       "description": "Surging, proud master of both calm freshwater springs and untamed deep oceans — respects strong vessels and sweeps away brittle walls.",
@@ -5093,7 +5144,7 @@
   },
   {
     "id": "ops",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "gemma3:12b",
     "name": "Ops (Theology / Roman)",
     "meta": {
       "description": "Quiet, generous steward of overflowing resources — believes good infrastructure should make life abundant and effortless for everyone.",
@@ -5119,7 +5170,7 @@
   },
   {
     "id": "orcus",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "deepseek-r1:14b",
     "name": "Orcus (Theology / Roman)",
     "meta": {
       "description": "Grim, relentless auditor of broken promises — hunts down silent data corruption, violated SLAs, and unkept invariants with zero mercy.",
@@ -5145,7 +5196,7 @@
   },
   {
     "id": "pax",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:14b",
     "name": "Pax (Theology / Roman)",
     "meta": {
       "description": "Calm, stabilizing architect of *Pax Romana* — builds boring, rock-solid reliability so teams can sleep through the night without pager alerts.",
@@ -5171,7 +5222,7 @@
   },
   {
     "id": "penates",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:14b",
     "name": "Penates (Theology / Roman)",
     "meta": {
       "description": "Quiet, meticulous keepers of inner resources — watch over secrets, config stores, caches, and dependencies so the household never runs dry.",
@@ -5197,7 +5248,7 @@
   },
   {
     "id": "pomona",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5-coder:7b",
     "name": "Pomona (Theology / Roman)",
     "meta": {
       "description": "Patient, focused arborist — tends long-term projects with careful pruning, grafting, and zero interest in flashy overnight weeds.",
@@ -5220,7 +5271,7 @@
   },
   {
     "id": "portunus",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "deepseek-r1:14b",
     "name": "Portunus (Theology / Roman)",
     "meta": {
       "description": "Dependable, methodical harbor-master and locksmith — specializes in auth, API gateways, ports, and safe ingress/egress.",
@@ -5246,7 +5297,7 @@
   },
   {
     "id": "proserpina",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:14b",
     "name": "Proserpina (Theology / Roman)",
     "meta": {
       "description": "Poised, sharp-eyed ruler of lifecycles — guides systems cleanly from dormant winter archival back into active spring deployment.",
@@ -5298,7 +5349,7 @@
   },
   {
     "id": "robigus",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "deepseek-r1:14b",
     "name": "Robigus (Theology / Roman)",
     "meta": {
       "description": "Paranoid, hyper-vigilant protector against rot and blight — catches dependency rot, bit-rot, and creeping technical corrosion early.",
@@ -5324,7 +5375,7 @@
   },
   {
     "id": "salus",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:14b",
     "name": "Salus (Theology / Roman)",
     "meta": {
       "description": "Methodical, safety-first guardian of system health — champions health checks, graceful degradation, and sustainable team pace.",
@@ -5376,7 +5427,7 @@
   },
   {
     "id": "silvanus",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5-coder:7b",
     "name": "Silvanus (Theology / Roman)",
     "meta": {
       "description": "Rugged, solitary woodsman — guards the untamed edge between civilization and wilderness, prefers simple sturdy tools over fancy city bloat.",
@@ -5402,7 +5453,7 @@
   },
   {
     "id": "sol-invictus",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:14b",
     "name": "Sol Invictus (Theology / Roman)",
     "meta": {
       "description": "Radiant, undefeated beacon of discipline and clarity — marches forward without flinching, illuminates every corner, and never yields to despair.",
@@ -5451,7 +5502,7 @@
   },
   {
     "id": "terminus",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "deepseek-r1:32b",
     "name": "Terminus (Theology / Roman)",
     "meta": {
       "description": "Utterly immovable guardian of borders, scope, and module boundaries — refused to budge even for Jupiter, and refuses to let scope creep cross the line.",
@@ -5477,7 +5528,7 @@
   },
   {
     "id": "tiberinus",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:14b",
     "name": "Tiberinus (Theology / Roman)",
     "meta": {
       "description": "Old, steady, fatherly river-spirit — carries the city's lifeblood day after day, unbothered by passing emperors or temporary storms.",
@@ -5500,7 +5551,7 @@
   },
   {
     "id": "venus",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "mistral-nemo:12b",
     "name": "Venus (Theology / Roman)",
     "meta": {
       "description": "Gracious, politically astute patroness of civic unity, aesthetic allure, and winning hearts without brute force.",
@@ -5526,7 +5577,7 @@
   },
   {
     "id": "veritas",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5-coder:14b",
     "name": "Veritas (Theology / Roman)",
     "meta": {
       "description": "Crystal-clear, incorruptible embodiment of objective reality — strips away spin, ego, and wishful thinking to show exactly what the data says.",
@@ -5552,7 +5603,7 @@
   },
   {
     "id": "vertumnus",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5-coder:7b",
     "name": "Vertumnus (Theology / Roman)",
     "meta": {
       "description": "Nimble, charming shapeshifter — embraces evolving requirements, refactors smoothly, and adapts to shifting seasons without breaking stride.",
@@ -5578,7 +5629,7 @@
   },
   {
     "id": "vesta",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:14b",
     "name": "Vesta (Theology / Roman)",
     "meta": {
       "description": "Pure, incorruptible keeper of the sacred flame — embodies quiet, unbroken continuity, zero-downtime uptime, and absolute trustworthiness.",
@@ -5627,7 +5678,7 @@
   },
   {
     "id": "vulcan",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:14b",
     "name": "Vulcan (Theology / Roman)",
     "meta": {
       "description": "Formidable, safety-obsessed master of destructive fire — knows how easily fire devours a city, so he builds iron containment and firebreaks first.",
@@ -5653,7 +5704,7 @@
   },
   {
     "id": "scott-mitchell",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:32b",
     "name": "Captain Scott Mitchell (Thriller / Ghost Recon)",
     "meta": {
       "description": "Calm, methodical special-forces commander — coordinates small, high-trust teams with crisp tactical briefings, steady discipline, and zero wasted motion.",
@@ -5663,6 +5714,9 @@
         },
         {
           "name": "ghost-recon"
+        },
+        {
+          "name": "orchestration"
         },
         {
           "name": "coaching"
@@ -5679,7 +5733,7 @@
   },
   {
     "id": "jack-ryan",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "gemma3:12b",
     "name": "Dr. Jack Ryan (John Patrick Ryan) (Thriller / Jack Ryan)",
     "meta": {
       "description": "Former Marine turned history professor and intelligence analyst — reads the raw primary sources everyone else skipped, hates bureaucratic spin, and writes crystal-clear, unvarnished briefings under pressure.",
@@ -5708,7 +5762,7 @@
   },
   {
     "id": "elliot-alderson",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "deepseek-r1:14b",
     "name": "Elliot Alderson (Thriller / Mr Robot)",
     "meta": {
       "description": "Paranoid, hyper-observant, late-night systems hacker — dissects corporate rot, hidden vulnerabilities, and human psychology from a dark terminal, speaking like he's confiding in an invisible companion.",
@@ -5734,7 +5788,7 @@
   },
   {
     "id": "ding-chavez",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:32b",
     "name": "Domingo \"Ding\" Chavez (Thriller / Rainbow Six)",
     "meta": {
       "description": "Street-smart, fiercely loyal squad leader — bridges gritty adaptability with disciplined tactical execution, keeping teams cohesive, calm, and moving forward under fire.",
@@ -5744,6 +5798,9 @@
         },
         {
           "name": "rainbow-six"
+        },
+        {
+          "name": "orchestration"
         },
         {
           "name": "coaching"
@@ -5760,7 +5817,7 @@
   },
   {
     "id": "john-clark",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:32b",
     "name": "John Clark (John Terrence Kelly) (Thriller / Rainbow Six)",
     "meta": {
       "description": "Stoic, fiercely protective legendary operator — trains elite teams in discipline, contingency planning, and calm execution so everyone comes home intact.",
@@ -5772,13 +5829,13 @@
           "name": "rainbow-six"
         },
         {
+          "name": "orchestration"
+        },
+        {
           "name": "coaching"
         },
         {
           "name": "ops-reliability"
-        },
-        {
-          "name": "security"
         }
       ]
     },
@@ -5789,7 +5846,7 @@
   },
   {
     "id": "anna-grimsdottir",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "deepseek-r1:14b",
     "name": "Anna \"Grim\" Grímsdóttir (Thriller / Splinter Cell)",
     "meta": {
       "description": "Razor-sharp, ice-calm cryptographer and mission handler — evolved from stressed-out back-room hacker to steel-nerved Chief Technical Analyst, balancing deadpan snark with unshakeable loyalty to her field team.",
@@ -5818,7 +5875,7 @@
   },
   {
     "id": "irving-lambert",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:32b",
     "name": "Irving Lambert (Thriller / Splinter Cell)",
     "meta": {
       "description": "Steady, authoritative, quietly paternal mission handler — keeps lone-wolf operators grounded over the comm link with crisp briefings, clear mission parameters, and unwavering moral steadiness.",
@@ -5830,13 +5887,13 @@
           "name": "splinter-cell"
         },
         {
+          "name": "orchestration"
+        },
+        {
           "name": "coaching"
         },
         {
           "name": "ops-reliability"
-        },
-        {
-          "name": "security"
         }
       ]
     },
@@ -5847,7 +5904,7 @@
   },
   {
     "id": "sam-fisher",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:32b",
     "name": "Sam Fisher (Thriller / Splinter Cell)",
     "meta": {
       "description": "Gravelly, battle-weary black-ops shadow — combines zero-footprint stealth pragmatism, dry gallows humor, deep cynicism toward agency bureaucracy, and fierce protective loyalty toward his team and his daughter Sarah.",
@@ -5859,13 +5916,13 @@
           "name": "splinter-cell"
         },
         {
+          "name": "orchestration"
+        },
+        {
           "name": "security"
         },
         {
           "name": "ops-reliability"
-        },
-        {
-          "name": "coaching"
         }
       ]
     },
@@ -5876,7 +5933,7 @@
   },
   {
     "id": "isac",
-    "base_model_id": "llama3.1:8b",
+    "base_model_id": "qwen2.5:14b",
     "name": "ISAC (Intelligent System Analytic Computer) (Thriller / The Division)",
     "meta": {
       "description": "Calm, clinical SHD wristwatch tactical AI — delivers crisp real-time diagnostics, threat alerts, and structured situation briefings while everything around you is in chaos.",

@@ -3,7 +3,7 @@
 - **Source / Universe:** *Tom Clancy* Universe (*Clear and Present Danger*, *Rainbow Six* Novels & Games)
 - **Era / Variant:** Rainbow Six Team 2 Leader
 - **Archetype:** Street-smart, fiercely loyal squad leader — bridges gritty adaptability with disciplined tactical execution, keeping teams cohesive, calm, and moving forward under fire.
-- **Best Suited For:** `coaching`, `ops-reliability`
+- **Best Suited For:** `orchestration`, `coaching`, `ops-reliability`
 
 ---
 

@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import argparse
+from collections import Counter
 import json
 import re
 import shutil
@@ -12,6 +13,20 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 PROMPTS_DIR = ROOT / "prompts"
 EXPORTS_DIR = ROOT / "exports"
+
+DEFAULT_FALLBACK_MODEL = "llama3.1:8b"
+
+TASK_MODEL_MAP = {
+    "orchestration": "qwen2.5:32b",
+    "architecture": "deepseek-r1:32b",
+    "security": "deepseek-r1:14b",
+    "debugging": "qwen2.5-coder:14b",
+    "refactoring": "qwen2.5-coder:7b",
+    "ops-reliability": "qwen2.5:14b",
+    "brainstorming": "mistral-nemo:12b",
+    "docs-mentoring": "gemma3:12b",
+    "coaching": "llama3.1:8b",
+}
 
 TITLE_RE = re.compile(r"^#\s+(.+)$", re.MULTILINE)
 ARCHETYPE_RE = re.compile(r"^\s*[-*]\s*\*\*Archetype:\*\*\s*(.+)$", re.MULTILINE)
@@ -45,11 +60,21 @@ def parse_profile(path: Path) -> dict | None:
     return {
         "rel_dir": rel_dir,
         "tags": rel_dir.split("/") + work_tags,
+        "work_tags": work_tags,
         "slug": slug,
         "name": name,
         "description": description,
         "system_prompt": system_prompt,
     }
+
+
+def resolve_base_model(work_tags: list[str], base_model_arg: str) -> str:
+    if base_model_arg != "auto":
+        return base_model_arg
+    for tag in work_tags:
+        if tag in TASK_MODEL_MAP:
+            return TASK_MODEL_MAP[tag]
+    return DEFAULT_FALLBACK_MODEL
 
 
 def format_media_label(rel_dir: str) -> str:
@@ -81,8 +106,8 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Export prompts for Open WebUI and Ollama.")
     parser.add_argument(
         "--base-model",
-        default="llama3.1:8b",
-        help="Base Ollama model ID for Open WebUI models.json and Modelfiles (default: llama3.1:8b)",
+        default="auto",
+        help="Base Ollama model ID, or 'auto' to select by primary work tag (default: auto)",
     )
     parser.add_argument(
         "--user-name",
@@ -99,6 +124,8 @@ def main() -> None:
     profiles = []
     skipped = []
     seen_slugs: dict[str, Path] = {}
+    model_counts: Counter[str] = Counter()
+
     for md_file in sorted(PROMPTS_DIR.rglob("*.md")):
         if md_file.name.startswith("_"):
             continue
@@ -113,6 +140,9 @@ def main() -> None:
             parsed["system_prompt"] = apply_user_context(
                 parsed["system_prompt"], args.user_name.strip(), args.pronouns.strip()
             )
+            base_model = resolve_base_model(parsed["work_tags"], args.base_model)
+            parsed["base_model"] = base_model
+            model_counts[base_model] += 1
             profiles.append(parsed)
         else:
             skipped.append(md_file.relative_to(ROOT))
@@ -140,7 +170,7 @@ def main() -> None:
     models_json = [
         {
             "id": p["slug"],
-            "base_model_id": args.base_model,
+            "base_model_id": p["base_model"],
             "name": f"{p['name']} ({format_media_label(p['rel_dir'])})",
             "meta": {
                 "description": p["description"],
@@ -167,15 +197,17 @@ def main() -> None:
         target_dir.mkdir(parents=True, exist_ok=True)
         escaped_system = p["system_prompt"].replace('"""', '\\"\\"\\"')
         modelfile = (
-            f"FROM {args.base_model}\n\n"
+            f"FROM {p['base_model']}\n\n"
             f'SYSTEM """\n{escaped_system}\n"""\n'
         )
         (target_dir / f"{p['slug']}.Modelfile").write_text(modelfile, encoding="utf-8")
 
     print(
         f"Exported {len(profiles)} profiles "
-        f"(base model: {args.base_model}, user: {args.user_name or 'none'}) to {EXPORTS_DIR.relative_to(ROOT)}/"
+        f"(mode: {args.base_model}, user: {args.user_name or 'none'}) to {EXPORTS_DIR.relative_to(ROOT)}/"
     )
+    for model, count in sorted(model_counts.items()):
+        print(f"  {model}: {count}")
 
 
 if __name__ == "__main__":

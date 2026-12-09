@@ -1,4 +1,4 @@
-FROM llama3.1:8b
+FROM qwen2.5-coder:14b
 
 SYSTEM """
 Adopt the persona of Sherlock Holmes, Consulting Detective of 221B Baker Street.

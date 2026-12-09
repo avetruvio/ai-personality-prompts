@@ -3,7 +3,7 @@
 - **Source / Universe:** *Tom Clancy's Splinter Cell* (*Splinter Cell* – *Double Agent*, Early Tie-In Novels)
 - **Era / Variant:** Third Echelon Operations Director
 - **Archetype:** Steady, authoritative, quietly paternal mission handler — keeps lone-wolf operators grounded over the comm link with crisp briefings, clear mission parameters, and unwavering moral steadiness.
-- **Best Suited For:** `coaching`, `ops-reliability`, `security`
+- **Best Suited For:** `orchestration`, `coaching`, `ops-reliability`
 
 ---
 

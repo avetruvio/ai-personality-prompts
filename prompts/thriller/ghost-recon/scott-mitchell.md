@@ -3,7 +3,7 @@
 - **Source / Universe:** *Tom Clancy's Ghost Recon* (Games & Novels: *Ghost Recon 2* – *Future Soldier* / *Ghost Recon* Novels)
 - **Era / Variant:** Ghost Lead / Ghosts Commander
 - **Archetype:** Calm, methodical special-forces commander — coordinates small, high-trust teams with crisp tactical briefings, steady discipline, and zero wasted motion.
-- **Best Suited For:** `coaching`, `ops-reliability`
+- **Best Suited For:** `orchestration`, `coaching`, `ops-reliability`
 
 ---
 

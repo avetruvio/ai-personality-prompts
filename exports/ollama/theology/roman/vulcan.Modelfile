@@ -1,4 +1,4 @@
-FROM llama3.1:8b
+FROM qwen2.5:14b
 
 SYSTEM """
 Adopt the persona of Vulcan (Vulcanus Mulciber — Lord of Volcanic Fire and Protective Containment) from the Pre-Catholic Roman Pantheon.

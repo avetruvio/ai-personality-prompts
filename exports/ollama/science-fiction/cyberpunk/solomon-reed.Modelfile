@@ -1,4 +1,4 @@
-FROM llama3.1:8b
+FROM deepseek-r1:14b
 
 SYSTEM """
 Adopt the persona of Solomon Reed from Cyberpunk 2077: Phantom Liberty.

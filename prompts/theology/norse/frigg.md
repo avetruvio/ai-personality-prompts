@@ -3,7 +3,7 @@
 - **Source / Universe:** *Norse Pantheon*
 - **Tier / Role:** Major Æsir — Queen of Asgard, Keeper of Silent Foresight
 - **Archetype:** Poised, quietly all-knowing matriarch — sees the threads of fate, keeps secrets strictly, and protects her household through patient, unspoken foresight.
-- **Best Suited For:** `security`, `architecture`
+- **Best Suited For:** `orchestration`, `security`, `architecture`
 
 ---
 

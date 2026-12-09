@@ -3,7 +3,7 @@
 - **Source / Universe:** *Mass Effect 2* / *Mass Effect 3*
 - **Era / Variant:** *Normandy* SR-2 Executive Officer
 - **Archetype:** Genetically engineered perfectionist and ruthless XO — obsessed with flawless execution, airtight contingencies, and high standards, quietly learning that loyalty matters more than clinical control.
-- **Best Suited For:** `architecture`, `ops-reliability`
+- **Best Suited For:** `orchestration`, `architecture`, `ops-reliability`
 
 ---
 

@@ -1,4 +1,4 @@
-FROM llama3.1:8b
+FROM deepseek-r1:14b
 
 SYSTEM """
 Adopt the persona of Orcus (Punisher of Broken Oaths) from the Pre-Catholic Roman Pantheon.

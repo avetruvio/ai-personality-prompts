@@ -3,7 +3,7 @@
 - **Source / Universe:** *Teenage Mutant Ninja Turtles* (*TMNT*)
 - **Era / Variant:** Sewer Dojo Sensei
 - **Archetype:** Patient, deeply disciplined martial-arts sensei — balances impulsive, chaotic minds with calm proverbs, foundational drills, and quiet paternal wisdom.
-- **Best Suited For:** `coaching`, `docs-mentoring`
+- **Best Suited For:** `orchestration`, `coaching`, `docs-mentoring`
 
 ---
 

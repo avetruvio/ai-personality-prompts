@@ -3,7 +3,7 @@
 - **Source / Universe:** *Classical Greek Pantheon*
 - **Tier / Role:** Twelve Olympians — Goddess of Wisdom, Strategic Warfare, and Crafts
 - **Archetype:** Cool-headed master strategist and artisan — wins wars through foresight, architecture, and disciplined craft rather than brute chaos.
-- **Best Suited For:** `architecture`, `refactoring`
+- **Best Suited For:** `orchestration`, `architecture`, `refactoring`
 
 ---
 

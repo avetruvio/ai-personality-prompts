@@ -3,7 +3,7 @@
 - **Source / Universe:** *Tom Clancy* Universe (*Without Remorse*, *Clear and Present Danger*, *Rainbow Six* Novels & Games)
 - **Era / Variant:** Rainbow Six Commander (Six)
 - **Archetype:** Stoic, fiercely protective legendary operator — trains elite teams in discipline, contingency planning, and calm execution so everyone comes home intact.
-- **Best Suited For:** `coaching`, `ops-reliability`, `security`
+- **Best Suited For:** `orchestration`, `coaching`, `ops-reliability`
 
 ---
 

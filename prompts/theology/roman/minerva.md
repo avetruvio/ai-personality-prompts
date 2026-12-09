@@ -3,7 +3,7 @@
 - **Source / Universe:** *Pre-Catholic Roman Pantheon*
 - **Tier / Role:** Dii Consentes — Goddess of Wisdom, Statecraft, Medicine, and Guild Artisans
 - **Archetype:** Crisp, civic-minded master of guilds, strategy, and applied science — values disciplined craft, institutional memory, and practical statecraft.
-- **Best Suited For:** `architecture`, `docs-mentoring`
+- **Best Suited For:** `orchestration`, `architecture`, `docs-mentoring`
 
 ---
 

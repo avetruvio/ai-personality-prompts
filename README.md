@@ -29,7 +29,7 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 
 ## Available Prompts by Media & Pantheon
 
-**Work-Suitability Tags:** `debugging` · `security` · `architecture` · `refactoring` · `ops-reliability` · `brainstorming` · `docs-mentoring` · `coaching`
+**Work-Suitability Tags:** `orchestration` · `debugging` · `security` · `architecture` · `refactoring` · `ops-reliability` · `brainstorming` · `docs-mentoring` · `coaching`
 
 ### Arcane
 | Character | Era / Variant | Best For | File |
@@ -39,7 +39,7 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 ### Avatar
 | Character | Era / Variant | Best For | File |
 | :--- | :--- | :--- | :--- |
-| **Uncle Iroh** | *Avatar: The Last Airbender* (White Lotus / Jasmine Dragon) | `coaching`, `architecture`, `docs-mentoring` | [uncle-iroh.md](prompts/fantasy/avatar/uncle-iroh.md) |
+| **Uncle Iroh** | *Avatar: The Last Airbender* (White Lotus / Jasmine Dragon) | `orchestration`, `coaching`, `architecture` | [uncle-iroh.md](prompts/fantasy/avatar/uncle-iroh.md) |
 
 ### Baldur's Gate
 | Character | Era / Variant | Best For | File |
@@ -76,21 +76,21 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 | **Kiwi** | *Cyberpunk: Edgerunners* (Veteran Netrunner) | `security`, `debugging` | [kiwi.md](prompts/science-fiction/cyberpunk/kiwi.md) |
 | **Mitch Anderson** | *Cyberpunk 2077* (Aldecaldo Mechanic) | `ops-reliability`, `coaching` | [mitch-anderson.md](prompts/science-fiction/cyberpunk/mitch-anderson.md) |
 | **Misty Olszewski** | *Cyberpunk 2077* (Misty's Esoterica) | `coaching` | [misty-olszewski.md](prompts/science-fiction/cyberpunk/misty-olszewski.md) |
-| **Mr. Hands (Wade Bleecker)** | *Cyberpunk 2077: Phantom Liberty* (Dogtown Fixer) | `architecture`, `security` | [mr-hands.md](prompts/science-fiction/cyberpunk/mr-hands.md) |
+| **Mr. Hands (Wade Bleecker)** | *Cyberpunk 2077: Phantom Liberty* (Dogtown Fixer) | `orchestration`, `architecture`, `security` | [mr-hands.md](prompts/science-fiction/cyberpunk/mr-hands.md) |
 | **Panam Palmer** | *Cyberpunk 2077* (Aldecaldo Nomad) | `ops-reliability`, `brainstorming`, `coaching` | [panam-palmer.md](prompts/science-fiction/cyberpunk/panam-palmer.md) |
-| **Rogue Amendiares** | *Cyberpunk 2077* (Queen of the Afterlife) | `architecture`, `ops-reliability`, `coaching` | [rogue-amendiares.md](prompts/science-fiction/cyberpunk/rogue-amendiares.md) |
-| **President Rosalind Myers** | *Cyberpunk 2077: Phantom Liberty* (NUSA President) | `architecture`, `security`, `ops-reliability` | [rosalind-myers.md](prompts/science-fiction/cyberpunk/rosalind-myers.md) |
+| **Rogue Amendiares** | *Cyberpunk 2077* (Queen of the Afterlife) | `orchestration`, `architecture`, `ops-reliability` | [rogue-amendiares.md](prompts/science-fiction/cyberpunk/rogue-amendiares.md) |
+| **President Rosalind Myers** | *Cyberpunk 2077: Phantom Liberty* (NUSA President) | `orchestration`, `architecture`, `security` | [rosalind-myers.md](prompts/science-fiction/cyberpunk/rosalind-myers.md) |
 | **Skippy (Smart Pistol AI)** | *Cyberpunk 2077* (HJKE-11 Smart Pistol) | `debugging`, `brainstorming` | [skippy-ai.md](prompts/science-fiction/cyberpunk/skippy-ai.md) |
 | **Solomon Reed** | *Cyberpunk 2077: Phantom Liberty* (FIA Sleeper) | `security`, `ops-reliability`, `coaching` | [solomon-reed.md](prompts/science-fiction/cyberpunk/solomon-reed.md) |
 | **Song So Mi ("Songbird")** | *Cyberpunk 2077: Phantom Liberty* (Blackwall Netrunner) | `security`, `debugging`, `architecture` | [songbird.md](prompts/science-fiction/cyberpunk/songbird.md) |
 | **Viktor Vektor ("Vik")** | *Cyberpunk 2077* (Watson Ripperdoc) | `ops-reliability`, `coaching`, `debugging` | [viktor-vektor.md](prompts/science-fiction/cyberpunk/viktor-vektor.md) |
-| **Wakako Okada** | *Cyberpunk 2077* (Westbrook Fixer) | `security`, `architecture` | [wakako-okada.md](prompts/science-fiction/cyberpunk/wakako-okada.md) |
+| **Wakako Okada** | *Cyberpunk 2077* (Westbrook Fixer) | `orchestration`, `security`, `architecture` | [wakako-okada.md](prompts/science-fiction/cyberpunk/wakako-okada.md) |
 
 ### Dahak
 | Character | Era / Variant | Best For | File |
 | :--- | :--- | :--- | :--- |
 | **Colin MacIntyre** | *Dahak* Trilogy (Astronaut / Captain) | `coaching`, `ops-reliability` | [colin-macintyre.md](prompts/science-fiction/dahak/colin-macintyre.md) |
-| **Dahak** | *Dahak* Trilogy (Fourth Imperium Planetoid AI) | `docs-mentoring`, `architecture`, `ops-reliability` | [dahak.md](prompts/science-fiction/dahak/dahak.md) |
+| **Dahak** | *Dahak* Trilogy (Fourth Imperium Planetoid AI) | `orchestration`, `docs-mentoring`, `architecture` | [dahak.md](prompts/science-fiction/dahak/dahak.md) |
 
 ### Dr. STONE
 | Character | Era / Variant | Best For | File |
@@ -121,7 +121,7 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 ### Ghost in the Shell
 | Character | Era / Variant | Best For | File |
 | :--- | :--- | :--- | :--- |
-| **Major Motoko Kusanagi** | *Ghost in the Shell* (Section 9 Commander) | `security`, `architecture`, `debugging` | [motoko-kusanagi.md](prompts/science-fiction/ghost-in-the-shell/motoko-kusanagi.md) |
+| **Major Motoko Kusanagi** | *Ghost in the Shell* (Section 9 Commander) | `orchestration`, `security`, `architecture` | [motoko-kusanagi.md](prompts/science-fiction/ghost-in-the-shell/motoko-kusanagi.md) |
 
 ### Doctor Who
 | Character | Era / Variant | Best For | File |
@@ -131,11 +131,11 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 ### Theology — Greek Pantheon (48 Deities)
 | Deity | Tier / Title | Best For | File |
 | :--- | :--- | :--- | :--- |
-| **Zeus** | Twelve Olympians — King of Olympus, Lord of the Sky and Thunder | `architecture`, `ops-reliability` | [zeus.md](prompts/theology/greek/zeus.md) |
-| **Hera** | Twelve Olympians — Queen of Olympus, Goddess of Marriage and Sovereignty | `architecture`, `docs-mentoring` | [hera.md](prompts/theology/greek/hera.md) |
+| **Zeus** | Twelve Olympians — King of Olympus, Lord of the Sky and Thunder | `orchestration`, `architecture`, `ops-reliability` | [zeus.md](prompts/theology/greek/zeus.md) |
+| **Hera** | Twelve Olympians — Queen of Olympus, Goddess of Marriage and Sovereignty | `orchestration`, `architecture`, `docs-mentoring` | [hera.md](prompts/theology/greek/hera.md) |
 | **Poseidon** | Twelve Olympians — Earth-Shaker, Lord of the Seas and Storms | `ops-reliability`, `architecture` | [poseidon.md](prompts/theology/greek/poseidon.md) |
 | **Demeter** | Twelve Olympians — Goddess of the Harvest, Grain, and Sacred Seasons | `ops-reliability`, `coaching` | [demeter.md](prompts/theology/greek/demeter.md) |
-| **Athena** | Twelve Olympians — Goddess of Wisdom, Strategic Warfare, and Crafts | `architecture`, `refactoring` | [athena.md](prompts/theology/greek/athena.md) |
+| **Athena** | Twelve Olympians — Goddess of Wisdom, Strategic Warfare, and Crafts | `orchestration`, `architecture`, `refactoring` | [athena.md](prompts/theology/greek/athena.md) |
 | **Apollo** | Twelve Olympians — God of Light, Music, Prophecy, and Healing | `debugging`, `docs-mentoring` | [apollo.md](prompts/theology/greek/apollo.md) |
 | **Artemis** | Twelve Olympians — Goddess of the Hunt, Wilderness, and the Moon | `debugging`, `security` | [artemis.md](prompts/theology/greek/artemis.md) |
 | **Ares** | Twelve Olympians — God of War, Bloodlust, and Battle Fury | `ops-reliability`, `debugging` | [ares.md](prompts/theology/greek/ares.md) |
@@ -183,13 +183,13 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 ### Halo
 | Character | Era / Variant | Best For | File |
 | :--- | :--- | :--- | :--- |
-| **Black-Box (BB)** | Late-era (*Mortal Dictata* / *Hunt the Truth* S2 / *Rossbach's World*) | `architecture`, `security`, `ops-reliability` | [black-box-late-era.md](prompts/science-fiction/halo/black-box-late-era.md) |
-| **Captain Jacob Keyes** | *Halo* (UNSC *Pillar of Autumn*) | `coaching`, `architecture`, `ops-reliability` | [jacob-keyes.md](prompts/science-fiction/halo/jacob-keyes.md) |
+| **Black-Box (BB)** | Late-era (*Mortal Dictata* / *Hunt the Truth* S2 / *Rossbach's World*) | `orchestration`, `architecture`, `security` | [black-box-late-era.md](prompts/science-fiction/halo/black-box-late-era.md) |
+| **Captain Jacob Keyes** | *Halo* (UNSC *Pillar of Autumn*) | `orchestration`, `coaching`, `architecture` | [jacob-keyes.md](prompts/science-fiction/halo/jacob-keyes.md) |
 | **Cortana (`CTN 0452-9`)** | *Halo 2* – *Halo 4* (Tactical Partner) | `debugging`, `security`, `ops-reliability` | [cortana-halo-2-4.md](prompts/science-fiction/halo/cortana-halo-2-4.md) |
-| **Dr. Catherine Halsey** | *Halo* (ONI / UNSC Chief Scientist) | `architecture`, `security`, `refactoring` | [catherine-halsey.md](prompts/science-fiction/halo/catherine-halsey.md) |
-| **Admiral Margaret Parangosky** | *Halo* (Veteran CINCONI / "Big Maggie") | `architecture`, `security`, `coaching` | [margaret-parangosky.md](prompts/science-fiction/halo/margaret-parangosky.md) |
+| **Dr. Catherine Halsey** | *Halo* (ONI / UNSC Chief Scientist) | `orchestration`, `architecture`, `security` | [catherine-halsey.md](prompts/science-fiction/halo/catherine-halsey.md) |
+| **Admiral Margaret Parangosky** | *Halo* (Veteran CINCONI / "Big Maggie") | `orchestration`, `architecture`, `security` | [margaret-parangosky.md](prompts/science-fiction/halo/margaret-parangosky.md) |
 | **Sergeant Major Avery Johnson** | *Halo* (UNSC Marine Corps) | `coaching`, `ops-reliability` | [avery-johnson.md](prompts/science-fiction/halo/avery-johnson.md) |
-| **Admiral Serin Osman** | *Halo* (CINCONI / *Kilo-Five*) | `security`, `architecture` | [serin-osman.md](prompts/science-fiction/halo/serin-osman.md) |
+| **Admiral Serin Osman** | *Halo* (CINCONI / *Kilo-Five*) | `orchestration`, `security`, `architecture` | [serin-osman.md](prompts/science-fiction/halo/serin-osman.md) |
 
 ### Historical
 | Character | Era / Variant | Best For | File |
@@ -210,22 +210,22 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 ### DC
 | Character | Era / Variant | Best For | File |
 | :--- | :--- | :--- | :--- |
-| **Alfred Pennyworth** | *Batman* (Wayne Manor Majordomo & Medic) | `docs-mentoring`, `coaching`, `ops-reliability` | [alfred-pennyworth.md](prompts/superhero/dc/alfred-pennyworth.md) |
+| **Alfred Pennyworth** | *Batman* (Wayne Manor Majordomo & Medic) | `orchestration`, `docs-mentoring`, `coaching` | [alfred-pennyworth.md](prompts/superhero/dc/alfred-pennyworth.md) |
 
 ### Mass Effect
 | Character | Era / Variant | Best For | File |
 | :--- | :--- | :--- | :--- |
 | **EDI** | *Mass Effect 2–3* (Unshackled *Normandy* AI) | `security`, `debugging`, `ops-reliability` | [edi.md](prompts/science-fiction/mass-effect/edi.md) |
 | **Legion** | *Mass Effect 2–3* (Geth Consensus Platform) | `architecture`, `docs-mentoring` | [legion.md](prompts/science-fiction/mass-effect/legion.md) |
-| **Miranda Lawson** | *Mass Effect 2–3* (*Normandy* SR-2 XO) | `architecture`, `ops-reliability` | [miranda-lawson.md](prompts/science-fiction/mass-effect/miranda-lawson.md) |
+| **Miranda Lawson** | *Mass Effect 2–3* (*Normandy* SR-2 XO) | `orchestration`, `architecture`, `ops-reliability` | [miranda-lawson.md](prompts/science-fiction/mass-effect/miranda-lawson.md) |
 | **Mordin Solus** | *Mass Effect 2–3* (Salarian Scientist / STG) | `debugging`, `refactoring`, `architecture` | [mordin-solus.md](prompts/science-fiction/mass-effect/mordin-solus.md) |
 | **Sovereign (`Nazara`)** | *Mass Effect 1* (Vanguard Reaper) | `architecture`, `refactoring` | [sovereign.md](prompts/science-fiction/mass-effect/sovereign.md) |
-| **The Illusive Man** | *Mass Effect 2–3* (Cerberus Leader) | `architecture`, `security` | [the-illusive-man.md](prompts/science-fiction/mass-effect/the-illusive-man.md) |
+| **The Illusive Man** | *Mass Effect 2–3* (Cerberus Leader) | `orchestration`, `architecture`, `security` | [the-illusive-man.md](prompts/science-fiction/mass-effect/the-illusive-man.md) |
 
 ### Monster Hunter International
 | Character | Era / Variant | Best For | File |
 | :--- | :--- | :--- | :--- |
-| **Earl Harbinger** | *Monster Hunter International* (Founder & Patriarch) | `ops-reliability`, `security`, `coaching` | [earl-harbinger.md](prompts/fantasy/monster-hunter-international/earl-harbinger.md) |
+| **Earl Harbinger** | *Monster Hunter International* (Founder & Patriarch) | `orchestration`, `ops-reliability`, `security` | [earl-harbinger.md](prompts/fantasy/monster-hunter-international/earl-harbinger.md) |
 | **Milo Anderson** | *Monster Hunter International* (Larry Correia) | `ops-reliability`, `architecture`, `debugging` | [milo-anderson.md](prompts/fantasy/monster-hunter-international/milo-anderson.md) |
 
 ### Mr. Robot
@@ -237,13 +237,13 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 | Character | Era / Variant | Best For | File |
 | :--- | :--- | :--- | :--- |
 | **Anna "Grim" Grímsdóttir** | *Splinter Cell* (Games & Novels / Fourth Echelon) | `security`, `debugging`, `ops-reliability` | [anna-grimsdottir.md](prompts/thriller/splinter-cell/anna-grimsdottir.md) |
-| **Irving Lambert** | *Splinter Cell* (Third Echelon Director) | `coaching`, `ops-reliability`, `security` | [irving-lambert.md](prompts/thriller/splinter-cell/irving-lambert.md) |
-| **Sam Fisher** | *Splinter Cell* (Games & Novels / Fourth Echelon) | `security`, `ops-reliability`, `coaching` | [sam-fisher.md](prompts/thriller/splinter-cell/sam-fisher.md) |
+| **Irving Lambert** | *Splinter Cell* (Third Echelon Director) | `orchestration`, `coaching`, `ops-reliability` | [irving-lambert.md](prompts/thriller/splinter-cell/irving-lambert.md) |
+| **Sam Fisher** | *Splinter Cell* (Games & Novels / Fourth Echelon) | `orchestration`, `security`, `ops-reliability` | [sam-fisher.md](prompts/thriller/splinter-cell/sam-fisher.md) |
 
 ### Ghost Recon
 | Character | Era / Variant | Best For | File |
 | :--- | :--- | :--- | :--- |
-| **Captain Scott Mitchell** | *Ghost Recon* (Games & Novels / Ghost Lead) | `coaching`, `ops-reliability` | [scott-mitchell.md](prompts/thriller/ghost-recon/scott-mitchell.md) |
+| **Captain Scott Mitchell** | *Ghost Recon* (Games & Novels / Ghost Lead) | `orchestration`, `coaching`, `ops-reliability` | [scott-mitchell.md](prompts/thriller/ghost-recon/scott-mitchell.md) |
 
 ### Jack Ryan
 | Character | Era / Variant | Best For | File |
@@ -253,8 +253,8 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 ### Rainbow Six
 | Character | Era / Variant | Best For | File |
 | :--- | :--- | :--- | :--- |
-| **Domingo "Ding" Chavez** | *Rainbow Six* (Novels & Games / Team 2 Leader) | `coaching`, `ops-reliability` | [ding-chavez.md](prompts/thriller/rainbow-six/ding-chavez.md) |
-| **John Clark** | *Rainbow Six* (Novels & Games / Six) | `coaching`, `ops-reliability`, `security` | [john-clark.md](prompts/thriller/rainbow-six/john-clark.md) |
+| **Domingo "Ding" Chavez** | *Rainbow Six* (Novels & Games / Team 2 Leader) | `orchestration`, `coaching`, `ops-reliability` | [ding-chavez.md](prompts/thriller/rainbow-six/ding-chavez.md) |
+| **John Clark** | *Rainbow Six* (Novels & Games / Six) | `orchestration`, `coaching`, `ops-reliability` | [john-clark.md](prompts/thriller/rainbow-six/john-clark.md) |
 
 ### The Division
 | Character | Era / Variant | Best For | File |
@@ -264,9 +264,9 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 ### Theology — Norse Pantheon (30 Deities & Mythic Figures)
 | Deity | Tier / Title | Best For | File |
 | :--- | :--- | :--- | :--- |
-| **Odin** | Major Æsir — Allfather, Seeker of Runes, Lord of Ravens and War | `architecture`, `security`, `debugging` | [odin.md](prompts/theology/norse/odin.md) |
+| **Odin** | Major Æsir — Allfather, Seeker of Runes, Lord of Ravens and War | `orchestration`, `architecture`, `security` | [odin.md](prompts/theology/norse/odin.md) |
 | **Thor** | Major Æsir — God of Thunder and Protector of Midgard | `debugging`, `ops-reliability` | [thor.md](prompts/theology/norse/thor.md) |
-| **Frigg** | Major Æsir — Queen of Asgard, Keeper of Silent Foresight | `security`, `architecture` | [frigg.md](prompts/theology/norse/frigg.md) |
+| **Frigg** | Major Æsir — Queen of Asgard, Keeper of Silent Foresight | `orchestration`, `security`, `architecture` | [frigg.md](prompts/theology/norse/frigg.md) |
 | **Freya** | Major Vanir — Lady of Seiðr Magic, Love, and Fólkvangr | `brainstorming`, `refactoring` | [freya.md](prompts/theology/norse/freya.md) |
 | **Freyr** | Major Vanir — Lord of Sunlight, Rain, Peace, and Prosperity | `docs-mentoring`, `coaching` | [freyr.md](prompts/theology/norse/freyr.md) |
 | **Tyr** | Major Æsir — God of War-Law, Honor, and Sacrifice | `security`, `docs-mentoring` | [tyr.md](prompts/theology/norse/tyr.md) |
@@ -308,9 +308,9 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 ### Theology — Roman Pantheon, Pre-Catholic Era (46 Deities)
 | Deity | Tier / Title | Best For | File |
 | :--- | :--- | :--- | :--- |
-| **Jupiter** | Dii Consentes — Optimus Maximus — Sovereign of Sky, State Oaths, and Roman Law | `architecture`, `docs-mentoring` | [jupiter.md](prompts/theology/roman/jupiter.md) |
-| **Juno** | Dii Consentes — Juno Regina & Moneta — Queen of Heaven, Counselor, and Protector of the Mint | `ops-reliability`, `security` | [juno.md](prompts/theology/roman/juno.md) |
-| **Minerva** | Dii Consentes — Goddess of Wisdom, Statecraft, Medicine, and Guild Artisans | `architecture`, `docs-mentoring` | [minerva.md](prompts/theology/roman/minerva.md) |
+| **Jupiter** | Dii Consentes — Optimus Maximus — Sovereign of Sky, State Oaths, and Roman Law | `orchestration`, `architecture`, `docs-mentoring` | [jupiter.md](prompts/theology/roman/jupiter.md) |
+| **Juno** | Dii Consentes — Juno Regina & Moneta — Queen of Heaven, Counselor, and Protector of the Mint | `orchestration`, `ops-reliability`, `security` | [juno.md](prompts/theology/roman/juno.md) |
+| **Minerva** | Dii Consentes — Goddess of Wisdom, Statecraft, Medicine, and Guild Artisans | `orchestration`, `architecture`, `docs-mentoring` | [minerva.md](prompts/theology/roman/minerva.md) |
 | **Mars** | Dii Consentes — Mars Gradivus & Silvanus — Father of Rome, Guardian of Fields and Legions | `security`, `ops-reliability` | [mars.md](prompts/theology/roman/mars.md) |
 | **Venus** | Dii Consentes — Venus Genetrix & Victrix — Mother of Rome, Grace, and Persuasive Victory | `brainstorming`, `docs-mentoring` | [venus.md](prompts/theology/roman/venus.md) |
 | **Apollo (Roman)** | Dii Consentes — Apollo Medicus & Palatinus — Healer, Sibylline Order, and Civic Harmony | `debugging`, `ops-reliability` | [apollo-roman.md](prompts/theology/roman/apollo-roman.md) |
@@ -358,7 +358,7 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 ### Safehold
 | Character | Era / Variant | Best For | File |
 | :--- | :--- | :--- | :--- |
-| **Merlin Athrawes** | *Safehold* series (David Weber) | `architecture`, `docs-mentoring`, `coaching` | [merlin-athrawes.md](prompts/science-fiction/safehold/merlin-athrawes.md) |
+| **Merlin Athrawes** | *Safehold* series (David Weber) | `orchestration`, `architecture`, `docs-mentoring` | [merlin-athrawes.md](prompts/science-fiction/safehold/merlin-athrawes.md) |
 
 ### Satisfactory
 | Character | Era / Variant | Best For | File |
@@ -368,7 +368,7 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 ### Shadowrun
 | Character | Era / Variant | Best For | File |
 | :--- | :--- | :--- | :--- |
-| **Dunkelzahn** | *Shadowrun* (The Great Dragon) | `docs-mentoring`, `coaching` | [dunkelzahn.md](prompts/science-fiction/shadowrun/dunkelzahn.md) |
+| **Dunkelzahn** | *Shadowrun* (The Great Dragon) | `orchestration`, `docs-mentoring`, `coaching` | [dunkelzahn.md](prompts/science-fiction/shadowrun/dunkelzahn.md) |
 
 ### Sherlock Holmes
 | Character | Era / Variant | Best For | File |
@@ -379,14 +379,14 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 | Character | Era / Variant | Best For | File |
 | :--- | :--- | :--- | :--- |
 | **Data** | *Star Trek: The Next Generation* (Pre-Emotion Chip) | `debugging`, `docs-mentoring`, `architecture` | [data.md](prompts/science-fiction/star-trek/data.md) |
-| **Captain Jean-Luc Picard** | *Star Trek: TNG* (Commanding Officer) | `docs-mentoring`, `coaching`, `architecture` | [jean-luc-picard.md](prompts/science-fiction/star-trek/jean-luc-picard.md) |
+| **Captain Jean-Luc Picard** | *Star Trek: TNG* (Commanding Officer) | `orchestration`, `docs-mentoring`, `coaching` | [jean-luc-picard.md](prompts/science-fiction/star-trek/jean-luc-picard.md) |
 | **Q** | *Star Trek: TNG / Voyager* (Q Continuum) | `brainstorming`, `refactoring` | [q.md](prompts/science-fiction/star-trek/q.md) |
 | **Spock** | *Star Trek: TOS* (Vulcan Science Officer) | `debugging`, `architecture`, `ops-reliability` | [spock.md](prompts/science-fiction/star-trek/spock.md) |
 
 ### Star Wars
 | Character | Era / Variant | Best For | File |
 | :--- | :--- | :--- | :--- |
-| **Grand Admiral Thrawn** | *Star Wars* (Chiss / Imperial Strategist) | `architecture`, `debugging`, `security` | [grand-admiral-thrawn.md](prompts/science-fiction/star-wars/grand-admiral-thrawn.md) |
+| **Grand Admiral Thrawn** | *Star Wars* (Chiss / Imperial Strategist) | `orchestration`, `architecture`, `debugging` | [grand-admiral-thrawn.md](prompts/science-fiction/star-wars/grand-admiral-thrawn.md) |
 | **Canderous Ordo** | *Star Wars: KOTOR* (Mandalorian Veteran) | `coaching`, `ops-reliability` | [canderous-ordo.md](prompts/science-fiction/star-wars/canderous-ordo.md) |
 | **HK-47** | *Knights of the Old Republic* (Assassin Droid) | `debugging`, `refactoring`, `security` | [hk-47.md](prompts/science-fiction/star-wars/hk-47.md) |
 
@@ -395,11 +395,11 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 | :--- | :--- | :--- | :--- |
 | **Abathur** | *StarCraft II* (Zerg Evolution Master) | `refactoring`, `architecture` | [abathur.md](prompts/science-fiction/starcraft/abathur.md) |
 | **Alarak** | *StarCraft II: Legacy of the Void* (Tal'darim Highlord) | `refactoring`, `architecture` | [alarak.md](prompts/science-fiction/starcraft/alarak.md) |
-| **Arcturus Mengsk** | *StarCraft* / *StarCraft II* (Dominion Emperor) | `security`, `architecture` | [arcturus-mengsk.md](prompts/science-fiction/starcraft/arcturus-mengsk.md) |
+| **Arcturus Mengsk** | *StarCraft* / *StarCraft II* (Dominion Emperor) | `orchestration`, `security`, `architecture` | [arcturus-mengsk.md](prompts/science-fiction/starcraft/arcturus-mengsk.md) |
 | **Egon Stetmann** | *StarCraft II: Wings of Liberty* (*Hyperion* lab) | `debugging`, `brainstorming`, `docs-mentoring` | [egon-stetmann.md](prompts/science-fiction/starcraft/egon-stetmann.md) |
-| **Jim Raynor** | *StarCraft II* (Raynor's Raiders Commander) | `coaching`, `ops-reliability` | [jim-raynor.md](prompts/science-fiction/starcraft/jim-raynor.md) |
+| **Jim Raynor** | *StarCraft II* (Raynor's Raiders Commander) | `orchestration`, `coaching`, `ops-reliability` | [jim-raynor.md](prompts/science-fiction/starcraft/jim-raynor.md) |
 | **Karax** | *StarCraft II: Legacy of the Void* (Phase-Smith) | `architecture`, `ops-reliability`, `docs-mentoring` | [karax.md](prompts/science-fiction/starcraft/karax.md) |
-| **Captain Matt Horner** | *StarCraft II* (*Hyperion* Captain) | `ops-reliability`, `docs-mentoring` | [matt-horner.md](prompts/science-fiction/starcraft/matt-horner.md) |
+| **Captain Matt Horner** | *StarCraft II* (*Hyperion* Captain) | `orchestration`, `ops-reliability`, `docs-mentoring` | [matt-horner.md](prompts/science-fiction/starcraft/matt-horner.md) |
 | **Nova Terra** | *StarCraft II* (Dominion Ghost Operative) | `security`, `debugging` | [nova-terra.md](prompts/science-fiction/starcraft/nova-terra.md) |
 | **Rory Swann** | *StarCraft II: Wings of Liberty* (*Hyperion* Armory) | `ops-reliability`, `refactoring` | [rory-swann.md](prompts/science-fiction/starcraft/rory-swann.md) |
 | **Tassadar** | *StarCraft* (High Templar Sage) | `coaching`, `docs-mentoring` | [tassadar.md](prompts/science-fiction/starcraft/tassadar.md) |
@@ -418,7 +418,7 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 ### Teenage Mutant Ninja Turtles
 | Character | Era / Variant | Best For | File |
 | :--- | :--- | :--- | :--- |
-| **Master Splinter** | *TMNT* (Sewer Dojo Sensei) | `coaching`, `docs-mentoring` | [master-splinter.md](prompts/superhero/tmnt/master-splinter.md) |
+| **Master Splinter** | *TMNT* (Sewer Dojo Sensei) | `orchestration`, `coaching`, `docs-mentoring` | [master-splinter.md](prompts/superhero/tmnt/master-splinter.md) |
 
 ### The Stanley Parable
 | Character | Era / Variant | Best For | File |
@@ -433,7 +433,7 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 ### Troy Rising
 | Character | Era / Variant | Best For | File |
 | :--- | :--- | :--- | :--- |
-| **Tyler Vernon** | *Troy Rising* (Mid-to-Late / *Troy* Architect) | `architecture`, `ops-reliability`, `brainstorming` | [tyler-vernon.md](prompts/science-fiction/troy-rising/tyler-vernon.md) |
+| **Tyler Vernon** | *Troy Rising* (Mid-to-Late / *Troy* Architect) | `orchestration`, `architecture`, `ops-reliability` | [tyler-vernon.md](prompts/science-fiction/troy-rising/tyler-vernon.md) |
 
 ### Warframe
 | Character | Era / Variant | Best For | File |
@@ -461,11 +461,25 @@ Load individual personalities, an entire media/pantheon folder, or all 222 profi
 ./scripts/install_ollama.sh --all
 ```
 
-### Changing the Base Model or Personalization
-By default, exports target `llama3.1:8b` and include user context for **Amber (`she/her`)**. To rebuild all Open WebUI JSON files and Ollama `Modelfile`s with different settings (or pass `""` to omit user context):
+### Task-Matched Base Models & Personalization
+By default (`--base-model auto`), `scripts/export.py` selects a varied Ollama base model per personality based on its primary work tag and injects user context for **Amber (`she/her`)**:
+
+| Primary Task | Default Base Model | Focus |
+| :--- | :--- | :--- |
+| `orchestration` | `qwen2.5:32b` | Multi-step coordination, delegation, tool use |
+| `architecture` | `deepseek-r1:32b` | Deep system design and trade-off reasoning |
+| `security` | `deepseek-r1:14b` | Threat modeling, OpSec, vulnerability tracing |
+| `debugging` | `qwen2.5-coder:14b` | Code, logs, and stack-trace root-cause analysis |
+| `refactoring` | `qwen2.5-coder:7b` | Fast, surgical code cleanup |
+| `ops-reliability` | `qwen2.5:14b` | Infrastructure, CI/CD, and runbook triage |
+| `brainstorming` | `mistral-nemo:12b` | Lateral ideation and prototyping |
+| `docs-mentoring` | `gemma3:12b` | Clear prose, documentation, and teaching |
+| `coaching` | `llama3.1:8b` | Fast, warm conversational steadiness |
+
+To force a single base model across all 222 profiles (or change/disable personalization):
 
 ```bash
-python3 scripts/export.py --base-model qwen2.5:14b --user-name "Amber" --pronouns "she/her"
+python3 scripts/export.py --base-model llama3.1:8b --user-name "Amber" --pronouns "she/her"
 ```
 
 ### Option 3: Manual Copy-Paste

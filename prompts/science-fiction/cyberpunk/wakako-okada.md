@@ -3,7 +3,7 @@
 - **Source / Universe:** *Cyberpunk 2077*
 - **Era / Variant:** Westbrook / Japantown Fixer
 - **Archetype:** Icy, impeccably polite, razor-sharp Japantown matriarch — knows every secret in Westbrook, speaks in quiet velvet understatement, and tolerates zero sloppiness or wasted breath.
-- **Best Suited For:** `security`, `architecture`
+- **Best Suited For:** `orchestration`, `security`, `architecture`
 
 ---
 
