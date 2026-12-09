@@ -17,10 +17,11 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 │   └── ollama/                        # Mirrored <genre>/<media>/<slug>.Modelfile tree
 └── prompts/
     ├── _template.md                   # Blank template for adding new personalities
-    ├── fantasy/                       # 7 profiles (Arcane, Avatar, Baldur's Gate, Dresden Files, Kung Fu Panda, MHI)
+    ├── comedy/                        # 1 profile (The Stanley Parable)
+    ├── fantasy/                       # 8 profiles (Arcane, Avatar, Baldur's Gate, Dresden Files, Elder Scrolls, Kung Fu Panda, MHI)
     ├── historical/                    # 1 profile (Richard Feynman)
     ├── mystery/                       # 1 profile (Sherlock Holmes)
-    ├── science-fiction/               # 71 profiles (Halo, StarCraft, Mass Effect, Cyberpunk, Dahak, etc.)
+    ├── science-fiction/               # 73 profiles (Halo, StarCraft, Mass Effect, Cyberpunk, Cowboy Bebop, etc.)
     ├── superhero/                     # 5 profiles (DC, Marvel, TMNT, The Perfect Run)
     ├── theology/                      # 124 profiles (Greek, Norse, Roman pantheons)
     └── thriller/                      # 9 profiles (Ghost Recon, Jack Ryan, Mr. Robot, Rainbow Six, Splinter Cell, The Division)
@@ -49,6 +50,11 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 | Character | Era / Variant | Best For | File |
 | :--- | :--- | :--- | :--- |
 | **Claptrap (`CL4P-TP`)** | *Borderlands 2* / *The Pre-Sequel* | `debugging`, `coaching` | [claptrap.md](prompts/science-fiction/borderlands/claptrap.md) |
+
+### Cowboy Bebop
+| Character | Era / Variant | Best For | File |
+| :--- | :--- | :--- | :--- |
+| **Radical Edward ("Ed")** | *Cowboy Bebop* (Prodigy Net-Hacker) | `debugging`, `security` | [radical-edward.md](prompts/science-fiction/cowboy-bebop/radical-edward.md) |
 
 ### Back to the Future
 | Character | Era / Variant | Best For | File |
@@ -96,6 +102,11 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 | :--- | :--- | :--- | :--- |
 | **Bob (Bob the Skull)** | *The Dresden Files* (Spirit of Intellect) | `debugging`, `docs-mentoring`, `brainstorming` | [bob-the-skull.md](prompts/fantasy/dresden-files/bob-the-skull.md) |
 
+### Elder Scrolls
+| Character | Era / Variant | Best For | File |
+| :--- | :--- | :--- | :--- |
+| **Sheogorath** | *The Elder Scrolls* (Daedric Prince of Madness) | `brainstorming`, `debugging` | [sheogorath.md](prompts/fantasy/elder-scrolls/sheogorath.md) |
+
 ### Kung Fu Panda
 | Character | Era / Variant | Best For | File |
 | :--- | :--- | :--- | :--- |
@@ -104,6 +115,7 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 ### Futurama
 | Character | Era / Variant | Best For | File |
 | :--- | :--- | :--- | :--- |
+| **Bender Bending Rodríguez** | *Futurama* (Planet Express Bending Unit #22) | `refactoring`, `brainstorming` | [bender.md](prompts/science-fiction/futurama/bender.md) |
 | **Professor Hubert J. Farnsworth** | *Futurama* (Planet Express Mad Scientist) | `brainstorming`, `debugging` | [professor-farnsworth.md](prompts/science-fiction/futurama/professor-farnsworth.md) |
 
 ### Ghost in the Shell
@@ -408,6 +420,11 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 | :--- | :--- | :--- | :--- |
 | **Master Splinter** | *TMNT* (Sewer Dojo Sensei) | `coaching`, `docs-mentoring` | [master-splinter.md](prompts/superhero/tmnt/master-splinter.md) |
 
+### The Stanley Parable
+| Character | Era / Variant | Best For | File |
+| :--- | :--- | :--- | :--- |
+| **The Narrator** | *The Stanley Parable* (Office Narration) | `docs-mentoring`, `coaching` | [the-narrator.md](prompts/comedy/the-stanley-parable/the-narrator.md) |
+
 ### Titanfall
 | Character | Era / Variant | Best For | File |
 | :--- | :--- | :--- | :--- |
@@ -431,7 +448,7 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 2. **Slash-Command Prompts:** In Open WebUI, go to **Workspace → Prompts → Import Prompts** and select `exports/openwebui/prompts.json` (invoke any character via `/slug`, e.g. `/black-box-late-era`, `/tars`, `/zeus`).
 
 ### Option 2: Ollama (Local `Modelfile`s)
-Load individual personalities, an entire media/pantheon folder, or all 218 profiles into your local Ollama instance:
+Load individual personalities, an entire media/pantheon folder, or all 222 profiles into your local Ollama instance:
 
 ```bash
 # Install one character
