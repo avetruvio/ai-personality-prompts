@@ -13,7 +13,7 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 │   ├── export.py                      # Build Open WebUI JSONs & Ollama Modelfiles
 │   └── install_ollama.sh              # Batch-load Modelfiles into local Ollama
 ├── exports/
-│   ├── openwebui/                     # 1-click models.json & prompts.json
+│   ├── openwebui/                     # models.json, routers.json (38 routers), prompts.json
 │   └── ollama/                        # Mirrored <genre>/<media>/<slug>.Modelfile tree
 └── prompts/
     ├── _template.md                   # Blank template for adding new personalities
@@ -444,8 +444,9 @@ Each personality lives in its own file under `prompts/<media-or-pantheon>/`:
 ## How to Use
 
 ### Option 1: Open WebUI (1-Click Import)
-1. **Model Presets:** In Open WebUI, go to **Workspace → Models → Import Models** and select `exports/openwebui/models.json`.
-2. **Slash-Command Prompts:** In Open WebUI, go to **Workspace → Prompts → Import Prompts** and select `exports/openwebui/prompts.json` (invoke any character via `/slug`, e.g. `/black-box-late-era`, `/tars`, `/zeus`).
+1. **All Model Presets:** In Open WebUI, go to **Workspace → Models → Import Models** and select `exports/openwebui/models.json`.
+2. **Router Presets Only:** To import just the **38** `orchestration` models configured as task routers (tagged `router`), select `exports/openwebui/routers.json`.
+3. **Slash-Command Prompts:** In Open WebUI, go to **Workspace → Prompts → Import Prompts** and select `exports/openwebui/prompts.json` (invoke any character via `/slug`, e.g. `/black-box-late-era`, `/tars`, `/zeus`).
 
 ### Option 2: Ollama (Local `Modelfile`s)
 Load individual personalities, an entire media/pantheon folder, or all 222 profiles into your local Ollama instance:
